@@ -1,0 +1,52 @@
+# Premium Subscription Terms
+
+Last updated: 28 December 2026
+
+These terms apply when you buy a Premium subscription in the Music Journey app. They add to our Terms of Service. Plans for music schools are in the School Terms.
+
+In a free version of Music Journey (see the Terms of Service), there is no Premium and nothing to buy. The app shows when this is the case.
+
+## 1. What Premium is
+
+- Music Journey has free features that everyone can use.
+- Premium unlocks extra features. The app shows which features are part of Premium before you buy.
+- Premium is linked to your account, not to one device. Student Premium covers Learn and Family and the children you manage in Family. Teacher Premium also covers Teach.
+- **Free Premium for students with a teacher or a school:** if a teacher with Teacher Premium or a school with a paid plan confirms that you learn with them, you get Premium for free. It stays free while you learn with them and their plan is active. When that ends, free Premium continues for 14 more days and then stops; you can then buy Premium yourself. You or your parent can stop it at any time in Settings.
+- **Free Teacher Premium from a school:** if you teach at a school with the School Team plan, the school can give you Teacher Premium for free. It stays free while you teach there and the school's plan is active, then continues for 14 more days.
+
+## 2. Price and period
+
+- Premium is available as a monthly or yearly subscription.
+- The app shows the price, including VAT, and the period before you buy. Prices can differ per country and currency.
+- If we offer a free trial, the app shows how long it lasts. If you do not cancel before the trial ends, the paid subscription starts.
+
+## 3. Automatic renewal
+
+- Your subscription **renews automatically** at the end of each period, for the same period and at the price shown at that time, unless you cancel at least 24 hours before the end of the current period.
+- You will be charged within 24 hours before the new period starts.
+- If we raise the price, we tell you in advance. Where the store or the law requires it, you must agree to the new price, otherwise the subscription ends at the end of the current period.
+
+## 4. How to cancel
+
+- **iPhone and iPad:** Settings, your name, Subscriptions, Music Journey. Or in the app: Settings, Premium, Manage subscription.
+- **Android:** Google Play, Profile, Payments and subscriptions, Subscriptions, Music Journey.
+- Deleting the app or your account does not cancel a subscription bought through the App Store or Google Play. Please cancel it in the store too.
+- After you cancel, you keep Premium until the end of the period you paid for. Then your account goes back to the free features. Your data stays.
+
+## 5. Payment and refunds
+
+- Purchases in the app are made through the Apple App Store or Google Play. Their terms for payment and refunds apply, and refund requests are handled by them:
+  - Apple: reportaproblem.apple.com
+  - Google: through Google Play, Order history
+
+## 6. Right of withdrawal
+
+In many countries, including the European Union and Türkiye, consumers normally have 14 days to withdraw from an online purchase. Because Premium is digital content that starts right away, you ask us to start immediately when you buy and you agree that you lose the right of withdrawal once the service starts. This does not affect your right to a refund if Premium does not work as promised, or your rights under the store's refund rules.
+
+## 7. If something is wrong
+
+If a Premium feature does not work, tell us at support@musicjourney.app. We will fix it, or offer a fair solution. Your legal rights as a consumer always apply.
+
+## 8. Changes to Premium
+
+We may change which features are part of Premium. If we take away an important feature that you are paying for, we tell you in advance and you can cancel. If you paid for a year and cancel for this reason, we give a refund for the remaining full months where we handled the payment, or help you ask the store for one.

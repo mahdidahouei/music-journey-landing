@@ -1,0 +1,52 @@
+# Voorwaarden Premium-abonnement
+
+Laatst bijgewerkt: 28 december 2026
+
+Deze voorwaarden gelden als je een Premium-abonnement koopt in de Music Journey-app. Ze zijn een aanvulling op onze Gebruiksvoorwaarden. Abonnementen voor muziekscholen staan in de Voorwaarden voor scholen.
+
+In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) is er geen Premium en valt er niets te kopen. De app laat zien wanneer dat het geval is.
+
+## 1. Wat Premium is
+
+- Music Journey heeft gratis functies die iedereen kan gebruiken.
+- Premium geeft toegang tot extra functies. De app laat zien welke functies bij Premium horen voordat je iets koopt.
+- Premium is gekoppeld aan je account, niet aan één apparaat. Student Premium geldt voor Leren en Gezin en voor de kinderen die je in Gezin beheert. Teacher Premium geldt ook voor Lesgeven.
+- **Gratis Premium voor leerlingen met een docent of een school:** als een docent met Teacher Premium of een school met een betaald abonnement bevestigt dat u bij hen leert, krijgt u Premium gratis. Het blijft gratis zolang u bij hen leert en hun abonnement actief is. Als dat stopt, loopt het gratis Premium nog 14 dagen door en stopt het daarna; u kunt dan zelf Premium kopen. U of uw ouder kan het op elk moment stoppen in Instellingen.
+- **Gratis Teacher Premium van een school:** als u lesgeeft op een school met het School Team-abonnement, kan de school u gratis Teacher Premium geven. Het blijft gratis zolang u daar lesgeeft en het abonnement van de school actief is, en loopt daarna nog 14 dagen door.
+
+## 2. Prijs en periode
+
+- Premium is beschikbaar als maandabonnement of jaarabonnement.
+- De app toont de prijs, inclusief btw, en de periode voordat je koopt. Prijzen kunnen per land en valuta verschillen.
+- Als we een gratis proefperiode aanbieden, laat de app zien hoe lang die duurt. Als je niet opzegt voordat de proefperiode afloopt, begint het betaalde abonnement.
+
+## 3. Automatische verlenging
+
+- Je abonnement wordt aan het einde van elke periode **automatisch verlengd**, voor dezelfde periode en tegen de prijs die op dat moment wordt getoond, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt.
+- Er wordt binnen 24 uur voordat de nieuwe periode begint een bedrag in rekening gebracht.
+- Als we de prijs verhogen, laten we je dat vooraf weten. Als de store of de wet dat vereist, moet je akkoord gaan met de nieuwe prijs, anders stopt het abonnement aan het einde van de huidige periode.
+
+## 4. Hoe je opzegt
+
+- **iPhone en iPad:** Instellingen, je naam, Abonnementen, Music Journey. Of in de app: Instellingen, Premium, Abonnement beheren.
+- **Android:** Google Play, Profiel, Betalingen en abonnementen, Abonnementen, Music Journey.
+- Als je de app of je account verwijdert, wordt een abonnement dat je via de App Store of Google Play hebt gekocht niet opgezegd. Zeg het ook in de store op.
+- Na het opzeggen houd je Premium tot het einde van de periode waarvoor je hebt betaald. Daarna gaat je account terug naar de gratis functies. Je gegevens blijven bewaard.
+
+## 5. Betaling en terugbetaling
+
+- Aankopen in de app verlopen via de Apple App Store of Google Play. Hun voorwaarden voor betaling en terugbetaling zijn van toepassing, en verzoeken om terugbetaling worden door hen behandeld:
+  - Apple: reportaproblem.apple.com
+  - Google: via Google Play, Bestelgeschiedenis
+
+## 6. Herroepingsrecht
+
+In veel landen, waaronder de Europese Unie en Turkije, hebben consumenten normaal gesproken 14 dagen om een online aankoop te herroepen. Omdat Premium digitale inhoud is die direct begint, vraag je ons bij de aankoop om meteen te beginnen en ga je ermee akkoord dat je je herroepingsrecht verliest zodra de dienst begint. Dit heeft geen invloed op je recht op terugbetaling als Premium niet werkt zoals beloofd, of op je rechten onder de terugbetalingsregels van de store.
+
+## 7. Als er iets mis is
+
+Als een Premium-functie niet werkt, laat het ons weten via support@musicjourney.app. We lossen het op of bieden een eerlijke oplossing. Je wettelijke rechten als consument blijven altijd gelden.
+
+## 8. Wijzigingen in Premium
+
+We kunnen wijzigen welke functies bij Premium horen. Als we een belangrijke functie weghalen waarvoor je betaalt, laten we je dat vooraf weten en kun je opzeggen. Als je voor een jaar hebt betaald en om deze reden opzegt, betalen we de resterende volle maanden terug als wij de betaling hebben verwerkt, of helpen we je de store om terugbetaling te vragen.

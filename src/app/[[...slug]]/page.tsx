@@ -1,0 +1,105 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { Header } from '@/components/Header';
+import { Footer } from '@/components/Footer';
+import { Contact, Help, Article, Questions } from '@/components/pages/Help';
+import { LegalDoc, LegalIndex, Metronome, MetronomeDoc } from '@/components/pages/Legal';
+import { GetApp, Home, NotFound, Pricing, Schools, Students, Teachers } from '@/components/pages/Marketing';
+import { localePath, locales } from '@/i18n/locales';
+import { messages, type Messages } from '@/i18n/messages';
+import { legalHtml } from '@/lib/legal';
+import type { PageKey } from '@/site/pages';
+import { allParams, resolve, type Resolved } from '@/site/resolve';
+
+export const dynamicParams = false;
+export const generateStaticParams = allParams;
+
+type Params = { params: Promise<{ slug?: string[] }> };
+
+const site = 'https://musicjourney.app';
+
+const metaKey: Record<PageKey, keyof Omit<Messages['meta'], 'siteName'>> = {
+  home: 'home',
+  students: 'students',
+  teachers: 'teachers',
+  schools: 'schools',
+  pricing: 'pricing',
+  help: 'help',
+  article: 'help',
+  questions: 'questions',
+  contact: 'contact',
+  getApp: 'getApp',
+  legal: 'legal',
+  metronome: 'metronome',
+  notFound: 'notFound',
+};
+
+function titleOf(r: Resolved, t: Messages): { title: string; description: string } {
+  if (r.route.kind === 'legal') {
+    const d = t.legal.docs[r.route.doc.key];
+    return { title: d.title, description: d.text };
+  }
+  if (r.route.kind === 'metronomeLegal') {
+    return { title: legalHtml('legal-metronome', r.locale, r.route.doc.file).title, description: t.meta.metronome.description };
+  }
+  if (r.route.key === 'article') return { title: t.article.title, description: t.article.intro };
+  return t.meta[metaKey[r.route.key]];
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const r = resolve((await params).slug);
+  if (!r) return {};
+  const t = messages(r.locale);
+  const { title, description } = titleOf(r, t);
+  const isHome = r.route.kind === 'page' && r.route.key === 'home';
+  const isNotFound = r.route.kind === 'page' && r.route.key === 'notFound';
+  return {
+    metadataBase: new URL(site),
+    title: isHome ? title : `${title} | ${t.meta.siteName}`,
+    description,
+    robots: isNotFound ? { index: false } : undefined,
+    alternates: isNotFound
+      ? undefined
+      : {
+          canonical: localePath(r.locale, r.path),
+          languages: Object.fromEntries([...locales.map((l) => [l, localePath(l, r.path)]), ['x-default', localePath('en', r.path)]]),
+        },
+    icons: { icon: '/favicon.png', apple: '/apple-touch-icon.png' },
+    openGraph: { title, description, siteName: t.meta.siteName, images: ['/images/hero-small.jpg'], locale: r.locale, type: 'website' },
+  };
+}
+
+export default async function Page({ params }: Params) {
+  const r = resolve((await params).slug);
+  if (!r) notFound();
+  const t = messages(r.locale);
+  const props = { locale: r.locale, t };
+  let body: React.ReactNode;
+  if (r.route.kind === 'legal') body = <LegalDoc {...props} slug={r.route.doc.slug} file={r.route.doc.file} />;
+  else if (r.route.kind === 'metronomeLegal') body = <MetronomeDoc {...props} slug={r.route.doc.slug} file={r.route.doc.file} />;
+  else {
+    const pages: Record<PageKey, (p: typeof props) => React.ReactNode> = {
+      home: Home,
+      students: Students,
+      teachers: Teachers,
+      schools: Schools,
+      pricing: Pricing,
+      help: Help,
+      article: Article,
+      questions: Questions,
+      contact: Contact,
+      getApp: GetApp,
+      legal: LegalIndex,
+      metronome: Metronome,
+      notFound: NotFound,
+    };
+    body = pages[r.route.key](props);
+  }
+  return (
+    <>
+      <Header locale={r.locale} path={r.path} t={t} />
+      <main id="main">{body}</main>
+      <Footer locale={r.locale} path={r.path} t={t} />
+    </>
+  );
+}

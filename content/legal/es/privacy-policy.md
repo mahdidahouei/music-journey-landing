@@ -1,0 +1,210 @@
+# Política de Privacidad
+
+Última actualización: 28 de diciembre de 2026
+
+Esta política explica qué datos personales recopila Music Journey, por qué, durante cuánto tiempo los conservamos y cuáles son sus derechos. La hemos redactado con palabras sencillas. Si algo no está claro, escriba a privacy@musicjourney.app.
+
+## 1. Quién es el responsable
+
+Music Journey está gestionado por **Mahdi Arabpour Dahouei**, un desarrollador individual que vive en Türkiye ("nosotros"). Como operador, Mahdi Arabpour Dahouei es responsable de sus datos personales en Music Journey (el "responsable del tratamiento", en turco "veri sorumlusu").
+
+Dirección postal: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
+Correo electrónico para preguntas sobre privacidad: privacy@musicjourney.app
+
+Cumplimos las leyes de protección de datos de los países en los que ofrecemos Music Journey. Entre ellas se encuentran la Ley turca de Protección de Datos Personales n.º 6698 (KVKK) y, para los usuarios de la Unión Europea y del Espacio Económico Europeo, el Reglamento General de Protección de Datos (RGPD).
+
+Cuando una escuela de música utiliza Music Journey para gestionar a sus propios alumnos, su personal y sus clases, la escuela decide sobre esos datos y es su responsable del tratamiento. Nosotros tratamos esos datos por cuenta de la escuela como su encargado del tratamiento. Consulte la sección 9.
+
+Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en el responsable del tratamiento. Se lo comunicaremos con antelación (consulte la sección 14).
+
+## 2. La versión breve
+
+- Solo recopilamos lo que necesitamos para hacer funcionar Music Journey.
+- No vendemos sus datos. No mostramos publicidad. No utilizamos sus datos para crear perfiles publicitarios.
+- Los perfiles de los niños nunca son públicos. Los padres aprueban las cuentas de los usuarios jóvenes.
+- Puede ver, descargar y eliminar sus datos en la aplicación.
+
+## 3. Qué datos recopilamos
+
+**Datos de la cuenta**
+- Dirección de correo electrónico, nombre, fecha de nacimiento, idioma, país y zona horaria.
+- Si inicia sesión con Google o Apple: un identificador de ese proveedor y la dirección de correo electrónico que comparte con nosotros. Apple puede facilitarnos una dirección de reenvío privada en lugar de su correo electrónico real.
+- Número de teléfono, solo si lo añade. Lo verificamos enviando un código por SMS.
+- Los espacios que ha añadido en la aplicación (Learn, Family, Teach, School), que son sus funciones (alumno, padre o madre, profesor, personal de escuela), y sus preferencias, como los correos de marketing (desactivados salvo que usted los active).
+- Cuándo aceptó nuestras condiciones y qué versión.
+
+**Datos familiares**
+- Los vínculos entre padres e hijos, quién gestiona el perfil de un niño, y quién aprobó la cuenta de un niño y cuándo.
+- Para un perfil que un padre o una madre crea para un niño pequeño: el nombre del niño, su fecha de nacimiento y la información que añade el padre o la madre.
+- Vista infantil: un padre o una madre que gestiona el perfil de un niño puede abrir la aplicación como ese niño en su propio teléfono. En ese caso creamos una sesión independiente para el niño, vinculada a la sesión del padre o la madre. Lo que se hace en la vista infantil se guarda como datos del niño, y nuestro registro de seguridad anota que el padre o la madre abrió la vista infantil y cuándo. La vista infantil termina cuando el padre o la madre cierra la sesión o deja de ser un tutor gestor del niño.
+
+**Datos de aprendizaje**
+- Registros de práctica: fecha, hora, duración, instrumento, elementos de práctica y notas.
+- Grabaciones, fotos y archivos que adjunte.
+- Objetivos, deberes, comentarios, puntuaciones y clasificaciones dentro de una clase.
+- Clases, inscripciones, horarios y asistencia cuando aprende o enseña en una escuela y, si su escuela los utiliza, los registros de entrada en el edificio de la escuela, las reservas de salas, los instrumentos que se le prestan, sus paquetes de clases (clases usadas y restantes, recuperaciones, pausas) y los pagos que hizo en la escuela.
+
+**Datos de perfil de profesores y escuelas**
+- Perfil de profesor: nombre, foto, biografía, instrumentos, experiencia y, si solicita un empleo, los datos que envíe (por ejemplo, un currículum).
+- Ficha de escuela: nombre, dirección, ubicación en el mapa, datos de contacto, fotos, cursos e información sobre horarios de apertura.
+
+**Datos de pago**
+- Qué plan tiene, cuándo se renueva y las facturas. Los pagos los tramitan App Store, Google Play o nuestro proveedor de pagos. Nunca vemos ni almacenamos el número completo de su tarjeta.
+- Premium gratis de un profesor o una escuela: quién lo da, desde cuándo y controles contra el abuso (por ejemplo, si las dos cuentas usan el mismo dispositivo). El profesor o la escuela ve que usted tiene Premium gratis de su parte.
+
+**Datos del dispositivo y de seguridad**
+- Sus dispositivos con la sesión iniciada: tipo de dispositivo, aplicación y versión, dirección IP, el país que deducimos de ella y cuándo se utilizó el dispositivo por última vez.
+- Varias cuentas en un dispositivo: puede iniciar sesión en hasta 5 cuentas en el mismo teléfono o tableta. Cada cuenta tiene su propia sesión y su propia lista de dispositivos con la sesión iniciada. Cerrar la sesión de una cuenta no cierra la de las demás.
+- Un registro de seguridad de eventos importantes, como los inicios de sesión, los códigos fallidos, los cambios en los métodos de inicio de sesión, las aprobaciones de los padres, la apertura de la vista infantil por un padre o una madre y la eliminación de la cuenta. Nunca guardamos sus códigos en este registro.
+- Informes de errores: cuando la aplicación, el panel o nuestro servidor se encuentran con un error, se envía un informe técnico a nuestro servicio de supervisión de errores (qué ha fallado, la aplicación o el panel y su versión, el tipo de dispositivo y el sistema operativo, y un número de usuario interno). Nunca contiene su nombre, dirección de correo electrónico, número de teléfono, mensajes, notas ni grabaciones, y nunca grabamos su pantalla.
+
+**Ubicación**
+- Utilizamos su dirección IP o la configuración de su dispositivo para deducir su país, por ejemplo para elegir el idioma, la moneda y las normas de edad adecuados.
+- Si usted lo permite, la aplicación utiliza la ubicación de su dispositivo para mostrar escuelas de música cercanas. Solo la utilizamos para buscar en el mapa y no guardamos un historial de los lugares en los que ha estado.
+
+**Comunicación**
+- Los correos electrónicos que nos envía y nuestras respuestas.
+- Las denuncias que envía sobre contenidos o usuarios.
+
+**Información comercial pública**
+- Para completar nuestro mapa, recopilamos información pública sobre escuelas de música, como el nombre, la dirección, el número de teléfono, el sitio web y fotos, de fuentes públicas como sitios web, mapas y directorios de empresas. Si una escuela la dirige una sola persona, esto puede incluir su nombre. Consulte la sección 6.
+
+## 4. Por qué utilizamos sus datos y nuestra base jurídica
+
+| Finalidad | Base jurídica |
+|---|---|
+| Crear su cuenta, iniciar su sesión y mantenerla segura | Contrato, interés legítimo (seguridad) |
+| Prestar las funciones que utiliza (práctica, clases, familia, mapa) | Contrato |
+| Solicitar y registrar la aprobación de un padre o una madre para un usuario joven | Obligación legal, consentimiento del padre o la madre |
+| Prevenir el fraude, el abuso y el daño a los niños, y mantener un registro de seguridad | Interés legítimo, obligación legal |
+| Enviar correos del servicio (códigos de inicio de sesión, aprobaciones, invitaciones, cambios importantes) | Contrato |
+| Enviar correos de marketing | Consentimiento (puede desactivarlos en cualquier momento) |
+| Tramitar pagos y conservar facturas | Contrato, obligación legal (legislación fiscal) |
+| Mostrar escuelas de música en el mapa a partir de fuentes públicas | Interés legítimo (ayudar a los alumnos a encontrar escuelas) |
+| Mejorar nuestros productos mediante estadísticas que no le identifican | Interés legítimo |
+| Atender sus preguntas y denuncias | Contrato, interés legítimo |
+
+Conforme al artículo 5 de la KVKK, estas bases jurídicas son: el tratamiento necesario para celebrar y ejecutar un contrato, para cumplir una obligación legal o para nuestros intereses legítimos sin perjudicar sus derechos y libertades fundamentales, y su consentimiento explícito cuando sea necesario.
+
+No tomamos decisiones sobre usted basadas únicamente en un tratamiento automatizado que produzcan efectos jurídicos o efectos similarmente importantes.
+
+## 5. Quién puede ver sus datos
+
+**Dentro de Music Journey**
+- Sus **padres o tutores** ven sus datos de aprendizaje si usted es su hijo, como se explica en nuestro documento Niños y Padres. Los adolescentes pueden marcar algunas notas y grabaciones como "Solo para mí".
+- Sus **profesores** y el **personal de su escuela** ven lo que necesitan para sus clases: su nombre, sus clases, su asistencia y la práctica y los deberes que comparte con ellos.
+- **Otros alumnos** de la misma clase pueden ver su nombre de pila y la primera letra de su apellido en una clasificación de clase.
+- **Público**: solo lo que usted decida hacer público, como un perfil de profesor o una ficha de escuela. Los perfiles de los usuarios menores de la edad de consentimiento digital nunca son públicos ni se pueden buscar.
+- **Nuestro equipo**: un número reducido de personas que trabajan para Music Journey puede ver los datos de la cuenta (por ejemplo, su nombre, correo electrónico, estado y membresía) cuando es necesario para el soporte, la seguridad o la ley. Lo que puede ver cada persona está limitado por su función, cada cambio y cada consulta de los datos de contacto se registran con un motivo, y nunca leen sus notas de práctica, grabaciones, mensajes ni nada marcado como "Solo para mí". Si nuestro equipo cambia algo en su cuenta, aparece en su registro de seguridad y en la descarga de sus datos.
+
+**Proveedores de servicios** que nos ayudan a hacer funcionar Music Journey. Solo pueden utilizar sus datos por cuenta nuestra y deben mantenerlos seguros:
+
+| Proveedor | Para qué | Dónde |
+|---|---|---|
+| Hetzner Online GmbH | Servidores y bases de datos | Unión Europea (Alemania) |
+| Zoho Corporation (Zoho Mail) | Envío de correos electrónicos | Estados Unidos |
+| Sentry (Functional Software, Inc.) | Informes de errores de la aplicación, el panel y los servidores, sin nombres ni datos de contacto | Unión Europea (Alemania) |
+| Twilio | Envío de códigos por SMS para verificar números de teléfono | Estados Unidos |
+| Google (inicio de sesión, Firebase Cloud Messaging) | Iniciar sesión con Google, notificaciones push | Estados Unidos y UE |
+| Apple (Iniciar sesión con Apple, notificaciones push) | Iniciar sesión con Apple, notificaciones push | Estados Unidos y UE |
+| Mapbox | Mostrar mapas | Estados Unidos |
+| Apple App Store y Google Play | Venta y gestión de las suscripciones Premium en la aplicación | Estados Unidos y UE |
+
+**Otros**, solo cuando sea necesario:
+- las autoridades, cuando la ley lo exija o para proteger a alguien en peligro, en particular a un niño;
+- la empresa que asuma Music Journey (consulte la sección 14), con los mismos compromisos que en esta política.
+
+Nunca vendemos datos personales.
+
+## 6. Información pública sobre escuelas de música
+
+Nuestro mapa muestra escuelas de música, incluidas escuelas que todavía no utilizan Music Journey. Recopilamos esta información de fuentes públicas y solo utilizamos información comercial. Si usted dirige una escuela o aparece nombrado en una ficha, puede:
+
+- reclamar la ficha y gestionarla usted mismo;
+- pedirnos que la corrijamos;
+- oponerse y pedirnos que la retiremos, escribiendo a privacy@musicjourney.app.
+
+## 7. Dónde se almacenan sus datos y transferencias
+
+- Sus datos se almacenan en servidores en la Unión Europea (Alemania).
+- Estamos establecidos en Türkiye y gestionamos el servicio desde allí. Algunos proveedores de servicios se encuentran en otros países, como los Estados Unidos.
+- Cuando los datos personales de usuarios de la Unión Europea o del Espacio Económico Europeo se transfieren a un país sin una decisión de adecuación de la Comisión Europea, aplicamos las garantías exigidas por el RGPD, como las Cláusulas Contractuales Tipo.
+- Cuando los datos personales de usuarios de Türkiye se transfieren al extranjero, cumplimos el artículo 9 de la KVKK, por ejemplo firmando los contratos tipo publicados por la Junta de Protección de Datos Personales y notificándolo a la Junta cuando sea necesario.
+- Para otros países, cumplimos las normas sobre transferencias de la ley que se le aplique.
+- Si utiliza una versión local de Music Journey para su país, sus datos se almacenan en el servidor propio de esa versión, según se indica en su copia de esta política. La versión principal y las versiones locales no comparten cuentas ni datos.
+
+## 8. Durante cuánto tiempo conservamos los datos
+
+| Datos | Cuánto tiempo |
+|---|---|
+| Su cuenta y su contenido | Mientras tenga una cuenta |
+| Después de eliminar su cuenta | Se eliminan después de 30 días. Durante esos 30 días todavía puede recuperar la cuenta volviendo a iniciar sesión |
+| Cuenta de un usuario joven que ningún padre o madre ha aprobado | Se elimina después de 14 días |
+| Cuenta de un niño después de que un padre o una madre retire la aprobación | Se cierra de inmediato y no se puede recuperar iniciando sesión; se elimina después de 30 días |
+| Dispositivos con la sesión iniciada | Hasta que cierre la sesión, o 60 días sin uso. El registro del dispositivo se elimina 90 días después |
+| Registro de seguridad | 1 año |
+| Informes de errores | Como máximo 90 días |
+| Códigos y enlaces de inicio de sesión | 15 minutos, y solo funcionan una vez |
+| Invitaciones y solicitudes de aprobación | Son válidas durante 7 días y se eliminan 90 días después de haberse utilizado o de haber caducado |
+| Solicitudes para reclamar la ficha de una escuela | Solicitudes rechazadas: 1 año. Solicitudes aprobadas: mientras exista la ficha de la escuela, como prueba de quién la gestiona |
+| Facturas y registros de pago | El tiempo que exija la legislación fiscal (en Türkiye 5 años, en algunos países hasta 10 años) |
+| Paquetes de clases y pagos registrados en una escuela | Mientras la escuela los conserve; se eliminan 30 días después de que se elimine la escuela (son registros propios de la escuela) |
+| Registros de Premium gratis finalizado | 1 año |
+| Copias de seguridad | Hasta que se sustituyan, como máximo 30 días |
+
+Algunos datos pueden conservarse durante más tiempo si la ley lo exige o si son necesarios para un procedimiento judicial en curso.
+
+## 9. Datos que gestionan las escuelas
+
+Cuando su escuela utiliza Music Journey for Schools (el panel o el espacio School de la aplicación), añade y gestiona datos sobre sus alumnos, padres, profesores y personal, como listas, cursos, horarios, asistencia, registros de entrada, reservas de salas, préstamos de instrumentos y pagos. Respecto de estos datos:
+
+- la escuela es el responsable del tratamiento, y nosotros tratamos los datos por cuenta de la escuela en virtud de un acuerdo de tratamiento de datos;
+- las preguntas sobre estos datos pueden enviarse a la escuela; ayudaremos a la escuela a responderlas;
+- si nos escribe sobre estos datos, trasladaremos su solicitud a la escuela.
+
+## 10. Seguridad
+
+Protegemos sus datos, entre otras cosas, con: conexiones cifradas (HTTPS), sin contraseñas, códigos de inicio de sesión de un solo uso que caducan rápidamente, cifrado de los datos sensibles como los números de teléfono, límites a los intentos repetidos, un registro de seguridad y un número limitado de personas con acceso. Ningún sistema es completamente seguro. Si se produce una violación de datos que le ponga en riesgo, se lo comunicaremos a usted y a las autoridades según lo exija la ley.
+
+## 11. Sus derechos
+
+Usted tiene derecho a:
+
+- **ver** sus datos y obtener una copia (en la aplicación: Ajustes, Descargar mis datos);
+- **corregir** sus datos (en la aplicación, o solicitándonoslo);
+- **eliminar** sus datos (en la aplicación: Ajustes, Eliminar cuenta);
+- **limitar** algunos usos u **oponerse** a ellos, por ejemplo al marketing;
+- **llevarse sus datos** a otro servicio (portabilidad de los datos);
+- **retirar su consentimiento** en cualquier momento, sin que ello afecte a lo que hicimos antes.
+
+Conforme al artículo 11 de la KVKK, también tiene derecho a saber si se tratan datos sobre usted, a conocer la finalidad, a saber con quién se comparten en Türkiye o en el extranjero, a oponerse a un resultado que le sea desfavorable y que proceda únicamente de un tratamiento automatizado, y a solicitar una indemnización por los daños causados por un tratamiento ilícito.
+
+Envíe su solicitud a privacy@musicjourney.app o por correo postal a nuestra dirección. Respondemos en un plazo de 30 días. Es posible que le pidamos que acredite su identidad. Los padres pueden ejercer estos derechos en nombre de sus hijos.
+
+Si no está satisfecho con nuestra respuesta, puede presentar una reclamación ante la autoridad de protección de datos de su país, por ejemplo:
+
+- Türkiye: Autoridad de Protección de Datos Personales (KVKK), kvkk.gov.tr
+- Países Bajos: Autoriteit Persoonsgegevens, autoriteitpersoonsgegevens.nl
+- Austria: Datenschutzbehörde, dsb.gv.at
+
+## 12. Niños
+
+Nuestras normas para niños y padres figuran en el documento independiente Niños y Padres. En resumen: los usuarios jóvenes necesitan la aprobación de un padre o una madre, los perfiles de los niños nunca son públicos, los padres pueden ver, descargar y eliminar los datos de su hijo, y un padre o una madre que gestiona el perfil de un niño puede abrir la aplicación como el niño en su propio teléfono (vista infantil).
+
+## 13. Cookies
+
+Nuestro sitio web y Music Journey for Schools solo utilizan las cookies necesarias para el inicio de sesión y la seguridad. Consulte nuestra Política de Cookies.
+
+## 14. Si Music Journey pasa a una empresa
+
+Tenemos previsto constituir más adelante una empresa para Music Journey. La empresa se convertirá entonces en el responsable del tratamiento de sus datos. Se lo comunicaremos con al menos 30 días de antelación, indicando el nombre y la dirección de la empresa. Solo utilizará sus datos para las mismas finalidades y con las mismas protecciones que en esta política. Si no está de acuerdo, puede eliminar su cuenta antes de la transferencia.
+
+## 15. Cambios en esta política
+
+Cuando cambiamos esta política, actualizamos la fecha que figura al principio. Si un cambio es importante, se lo comunicaremos en la aplicación o por correo electrónico antes de que entre en vigor.
+
+## 16. Contacto
+
+Mahdi Arabpour Dahouei (Music Journey)
+Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
+Correo electrónico: privacy@musicjourney.app

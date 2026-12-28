@@ -1,0 +1,52 @@
+# Condiciones de la Suscripción Premium
+
+Última actualización: 28 de diciembre de 2026
+
+Estas condiciones se aplican cuando usted compra una suscripción Premium en la aplicación Music Journey. Complementan nuestras Condiciones del Servicio. Los planes para escuelas de música figuran en las Condiciones para Escuelas.
+
+En una versión gratuita de Music Journey (consulte las Condiciones del Servicio), no existe Premium y no hay nada que comprar. La aplicación indica cuándo es así.
+
+## 1. Qué es Premium
+
+- Music Journey tiene funciones gratuitas que todo el mundo puede usar.
+- Premium desbloquea funciones adicionales. La aplicación muestra qué funciones forman parte de Premium antes de que usted compre.
+- Premium está vinculado a su cuenta, no a un dispositivo. Student Premium abarca Learn y Family y a los niños que usted gestiona en Family. Teacher Premium también abarca Teach.
+- **Premium gratis para estudiantes con un profesor o una escuela:** si un profesor con Teacher Premium o una escuela con un plan de pago confirma que usted aprende con ellos, recibe Premium gratis. Sigue siendo gratis mientras aprenda con ellos y su plan esté activo. Cuando esto termina, el Premium gratis continúa 14 días más y después se detiene; entonces puede comprar Premium usted mismo. Usted o su madre, padre o tutor pueden detenerlo en cualquier momento en Ajustes.
+- **Teacher Premium gratis de una escuela:** si enseña en una escuela con el plan School Team, la escuela puede darle Teacher Premium gratis. Sigue siendo gratis mientras enseñe allí y el plan de la escuela esté activo, y después continúa 14 días más.
+
+## 2. Precio y periodo
+
+- Premium está disponible como suscripción mensual o anual.
+- La aplicación muestra el precio, con el IVA incluido, y el periodo antes de que usted compre. Los precios pueden variar según el país y la moneda.
+- Si ofrecemos una prueba gratuita, la aplicación indica cuánto dura. Si no cancela antes de que termine la prueba, comienza la suscripción de pago.
+
+## 3. Renovación automática
+
+- Su suscripción **se renueva automáticamente** al final de cada periodo, por el mismo periodo y al precio indicado en ese momento, salvo que la cancele al menos 24 horas antes del final del periodo en curso.
+- Se le cobrará en las 24 horas anteriores al inicio del nuevo periodo.
+- Si subimos el precio, se lo comunicamos con antelación. Cuando la tienda o la ley lo exijan, usted deberá aceptar el nuevo precio; de lo contrario, la suscripción termina al final del periodo en curso.
+
+## 4. Cómo cancelar
+
+- **iPhone y iPad:** Ajustes, su nombre, Suscripciones, Music Journey. O en la aplicación: Ajustes, Premium, Gestionar suscripción.
+- **Android:** Google Play, Perfil, Pagos y suscripciones, Suscripciones, Music Journey.
+- Eliminar la aplicación o su cuenta no cancela una suscripción comprada a través de App Store o Google Play. Cancélela también en la tienda.
+- Después de cancelar, conserva Premium hasta el final del periodo que ha pagado. Después, su cuenta vuelve a las funciones gratuitas. Sus datos se conservan.
+
+## 5. Pago y reembolsos
+
+- Las compras en la aplicación se realizan a través de Apple App Store o Google Play. Se aplican sus condiciones de pago y reembolso, y las solicitudes de reembolso las tramitan ellos:
+  - Apple: reportaproblem.apple.com
+  - Google: a través de Google Play, Historial de pedidos
+
+## 6. Derecho de desistimiento
+
+En muchos países, incluidos la Unión Europea y Türkiye, los consumidores disponen normalmente de 14 días para desistir de una compra en línea. Como Premium es un contenido digital que comienza de inmediato, al comprar usted nos pide que empecemos inmediatamente y acepta que pierde el derecho de desistimiento una vez que el servicio comienza. Esto no afecta a su derecho a un reembolso si Premium no funciona como se prometió, ni a sus derechos conforme a las normas de reembolso de la tienda.
+
+## 7. Si algo no funciona
+
+Si una función Premium no funciona, comuníquenoslo en support@musicjourney.app. La corregiremos u ofreceremos una solución justa. Sus derechos legales como consumidor se aplican siempre.
+
+## 8. Cambios en Premium
+
+Podemos cambiar qué funciones forman parte de Premium. Si retiramos una función importante por la que usted está pagando, se lo comunicamos con antelación y puede cancelar. Si pagó un año y cancela por este motivo, le reembolsamos los meses completos restantes cuando hayamos tramitado nosotros el pago, o le ayudamos a solicitar el reembolso a la tienda.
