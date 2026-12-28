@@ -1,68 +1,68 @@
-# Metronome Privacy Policy
+# Privacybeleid van de Metronoom
 
-Last updated: 28 December 2026
+Laatst bijgewerkt: 28 december 2026
 
-This policy is for the app "Metronome" by Music Journey (the "Metronome"). It is short because the Metronome collects almost nothing.
+Dit beleid geldt voor de app "Metronoom" van Music Journey (de "Metronoom"). Het is kort, want de Metronoom verzamelt bijna niets.
 
-## 1. Who we are
+## 1. Wie we zijn
 
-The Metronome is made by Mahdi Arabpour Dahouei, an individual developer living in Türkiye, who also runs Music Journey ("we").
+De Metronoom is gemaakt door Mahdi Arabpour Dahouei, een individuele ontwikkelaar die in Turkije woont en ook Music Journey beheert ("we").
 
-Postal address: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
-Email for privacy questions: privacy@musicjourney.app
+Postadres: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
+E-mail voor privacyvragen: privacy@musicjourney.app
 
-## 2. The short version
+## 2. Kort gezegd
 
-- No account, no sign-in, no ads, no tracking.
-- Your settings and presets stay on your device.
-- If something goes wrong, the app may send us a technical error report without your name, contact details or IP address, so we can fix the problem.
-- We never sell data and never use it for advertising.
+- Geen account, geen inloggen, geen advertenties, geen tracking.
+- Je instellingen en presets blijven op je apparaat.
+- Als er iets misgaat, kan de app ons een technisch foutrapport sturen zonder je naam, contactgegevens of IP-adres, zodat we het probleem kunnen oplossen.
+- We verkopen nooit gegevens en gebruiken ze nooit voor reclame.
 
-## 3. What stays on your device
+## 3. Wat op je apparaat blijft
 
-Your tempo, sounds, time signatures, presets, theme, language and other settings are saved only on your device. We cannot see them. They are deleted when you uninstall the app or clear its data.
+Je tempo, geluiden, maatsoorten, presets, thema, taal en andere instellingen worden alleen op je apparaat bewaard. Wij kunnen ze niet zien. Ze worden verwijderd als je de app verwijdert of de gegevens van de app wist.
 
-## 4. Error reports
+## 4. Foutrapporten
 
-To find and fix crashes and errors, the Metronome uses Sentry, an error monitoring service. When the app crashes or an error happens, it sends a report with:
+Om crashes en fouten te vinden en op te lossen, gebruikt de Metronoom Sentry, een dienst voor foutbewaking. Als de app crasht of er een fout optreedt, stuurt hij een rapport met:
 
-- what went wrong (the error message and where in the app's code it happened);
-- the app version, the device model and the operating system version;
-- the screens you opened just before the error;
-- for a small share of app starts, how long screens took to open (performance data);
-- whether a session of the app ended normally or with a crash.
+- wat er misging (de foutmelding en waar in de code van de app het gebeurde);
+- de versie van de app, het model van het apparaat en de versie van het besturingssysteem;
+- de schermen die je vlak voor de fout opende;
+- bij een klein deel van de keren dat de app start, hoe lang het duurde voordat schermen openden (prestatiegegevens);
+- of een sessie van de app normaal eindigde of met een crash.
 
-On iPhone and iPad, when an error happens, the report can also contain a short recording of the app's own screen around the error, so we can see what went wrong. It shows only the Metronome, never other apps.
+Op iPhone en iPad kan het rapport bij een fout ook een korte opname van het scherm van de app zelf rond de fout bevatten, zodat we kunnen zien wat er misging. Daarop is alleen de Metronoom te zien, nooit andere apps.
 
-The reports contain no name, no email address, no account and no advertising identifier. The app tells Sentry not to store your IP address. We use the reports only to fix problems and improve the app. Legal basis: our legitimate interest in a working, secure app (GDPR Article 6(1)(f) and KVKK Article 5(2)(f)).
+De rapporten bevatten geen naam, geen e-mailadres, geen account en geen advertentie-ID. De app vraagt Sentry om je IP-adres niet op te slaan. We gebruiken de rapporten alleen om problemen op te lossen en de app te verbeteren. Rechtsgrond: ons gerechtvaardigd belang bij een goed werkende, veilige app (artikel 6(1)(f) AVG en artikel 5(2)(f) KVKK).
 
-| Service | Purpose | Location |
+| Dienst | Waarvoor | Waar |
 |---|---|---|
-| Sentry (Functional Software, Inc.) | Error and crash reports | European Union (Germany) |
+| Sentry (Functional Software, Inc.) | Fout- en crashrapporten | Europese Unie (Duitsland) |
 
-Reports are deleted automatically after at most 90 days.
+Rapporten worden na hoogstens 90 dagen automatisch verwijderd.
 
-## 5. Permissions
+## 5. Toestemmingen
 
-The only permission the Metronome asks for is **Internet access**, and only to send error reports. Everything else works fully offline. The haptic tick, the optional vibration on each beat and keeping the screen on need no extra permission.
+De enige toestemming die de Metronoom vraagt is **internettoegang**, en alleen om foutrapporten te sturen. Al het andere werkt volledig offline. De haptische tik, de optionele trilling op elke tel en het aan houden van het scherm hebben geen extra toestemming nodig.
 
-The Metronome does not use your microphone, camera, location, contacts or files.
+De Metronoom gebruikt je microfoon, camera, locatie, contacten of bestanden niet.
 
-## 6. Sharing
+## 6. Delen
 
-We do not sell, rent or share data with anyone, except with Sentry as described above, which processes the reports for us under a data processing agreement.
+We verkopen, verhuren of delen geen gegevens met wie dan ook, behalve met Sentry zoals hierboven beschreven, dat de rapporten voor ons verwerkt op basis van een verwerkersovereenkomst.
 
-## 7. Children
+## 7. Kinderen
 
-The Metronome can be used by people of all ages. It does not ask for or collect personal data from anyone, including children.
+De Metronoom kan door mensen van alle leeftijden worden gebruikt. Hij vraagt of verzamelt van niemand persoonsgegevens, ook niet van kinderen.
 
-## 8. Your rights
+## 8. Je rechten
 
-Depending on where you live (for example under the KVKK in Türkiye or the GDPR in the European Union), you have the right to ask what data we have about you, to have it corrected or deleted, to object to its use, and to complain to a data protection authority. Because error reports contain no name or contact details, we usually cannot link a report to you; write to privacy@musicjourney.app and we will help as far as we can. Uninstalling the app deletes everything stored on your device.
+Afhankelijk van waar je woont (bijvoorbeeld onder de KVKK in Turkije of de AVG in de Europese Unie) heb je het recht om te vragen welke gegevens we over je hebben, ze te laten corrigeren of verwijderen, bezwaar te maken tegen het gebruik ervan en een klacht in te dienen bij een toezichthouder voor gegevensbescherming. Omdat foutrapporten geen naam of contactgegevens bevatten, kunnen we een rapport meestal niet aan jou koppelen; schrijf naar privacy@musicjourney.app en we helpen je zo goed als we kunnen. Als je de app verwijdert, wordt alles wat op je apparaat is opgeslagen verwijderd.
 
-## 9. Changes
+## 9. Wijzigingen
 
-If we change this policy, we update the date at the top and show the new version on this page. If the Metronome ever starts to collect more data, we will tell you in the app before it does.
+Als we dit beleid wijzigen, passen we de datum bovenaan aan en tonen we de nieuwe versie op deze pagina. Als de Metronoom ooit meer gegevens gaat verzamelen, laten we je dat in de app weten voordat dat gebeurt.
 
 ## 10. Contact
 

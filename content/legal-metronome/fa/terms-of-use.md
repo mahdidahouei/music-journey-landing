@@ -1,46 +1,46 @@
-# Metronome Terms of Use
+# شرایط استفاده از مترونوم
 
-Last updated: 28 December 2026
+آخرین به‌روزرسانی: 28 دسامبر 2026
 
-These terms apply when you use the app "Metronome" by Music Journey (the "Metronome"), made by Mahdi Arabpour Dahouei, an individual developer living in Türkiye ("we"). By using the Metronome, you agree to them. The terms of the store you downloaded it from (for example Google Play) also apply.
+این شرایط هنگامی اعمال می‌شود که از برنامه "مترونوم" از Music Journey (از این پس "مترونوم") استفاده می‌کنید، که Mahdi Arabpour Dahouei، یک توسعه‌دهنده مستقل ساکن ترکیه ("ما")، آن را ساخته است. با استفاده از مترونوم، این شرایط را می‌پذیرید. شرایط فروشگاهی که برنامه را از آن دانلود کرده‌اید (برای مثال Google Play) نیز اعمال می‌شود.
 
-## 1. Free to use
+## 1. استفاده رایگان
 
-The Metronome is free. There are no ads, no purchases and no account. We give you a personal, non-exclusive right to install and use it on your devices for any lawful purpose, including teaching and performing.
+مترونوم رایگان است. تبلیغات، خرید و حساب ندارد. ما به شما حقی شخصی و غیرانحصاری می‌دهیم که آن را روی دستگاه‌های خود نصب کنید و برای هر هدف قانونی، از جمله تدریس و اجرا، از آن استفاده کنید.
 
-## 2. What you may not do
+## 2. کارهایی که نباید انجام دهید
 
-Do not copy, sell or redistribute the app, its sounds or its artwork, and do not try to break its security or reverse engineer it, except where the law allows it.
+برنامه، صداها یا طرح‌های گرافیکی آن را کپی نکنید، نفروشید یا دوباره توزیع نکنید، و برای شکستن امنیت آن یا مهندسی معکوس آن تلاش نکنید، مگر جایی که قانون اجازه می‌دهد.
 
-## 3. Our content
+## 3. محتوای ما
 
-The app, its design, its sounds and the names "Music Journey" and "Metronome by Music Journey" belong to us. These terms do not give you any rights to them other than using the app.
+برنامه، طراحی، صداها و نام‌های "Music Journey" و "Metronome by Music Journey" متعلق به ما هستند. این شرایط جز استفاده از برنامه، هیچ حقی نسبت به آنها به شما نمی‌دهد.
 
-## 4. Changes and availability
+## 4. تغییرات و در دسترس بودن
 
-We may update the Metronome, change or remove features, or stop offering it. We try to keep it working on current devices, but we cannot promise that it always works on every device without interruptions.
+ممکن است مترونوم را به‌روزرسانی کنیم، امکاناتی را تغییر دهیم یا حذف کنیم، یا ارائه آن را متوقف کنیم. تلاش می‌کنیم روی دستگاه‌های امروزی کار کند، اما نمی‌توانیم قول دهیم که همیشه و روی هر دستگاهی بدون وقفه کار کند.
 
-## 5. No warranty
+## 5. بدون ضمانت
 
-We make the Metronome with care and test its timing, but it is provided as it is, without any guarantee that it is free of errors or fits a particular purpose. Nothing in these terms limits rights you have as a consumer under the law of your country.
+ما مترونوم را با دقت می‌سازیم و زمان‌بندی آن را آزمایش می‌کنیم، اما آن را همان‌طور که هست ارائه می‌کنیم، بدون هیچ ضمانتی که بی‌خطا باشد یا برای هدف خاصی مناسب باشد. هیچ چیز در این شرایط، حقوقی را که به‌عنوان مصرف‌کننده طبق قانون کشورتان دارید محدود نمی‌کند.
 
-## 6. Liability
+## 6. مسئولیت
 
-As far as the law allows, we are not liable for indirect damage or loss of profit from using the Metronome. This does not apply to damage caused on purpose or by gross negligence, or to injury, or where the law does not allow a limit.
+تا جایی که قانون اجازه می‌دهد، ما مسئول خسارت غیرمستقیم یا عدم‌النفع ناشی از استفاده از مترونوم نیستیم. این موضوع شامل خسارتی که عمدا یا بر اثر سهل‌انگاری شدید وارد شده، آسیب جسمی، یا مواردی که قانون محدود کردن مسئولیت را اجازه نمی‌دهد نمی‌شود.
 
-## 7. Privacy
+## 7. حریم خصوصی
 
-How the Metronome handles data is explained in the Metronome Privacy Policy.
+نحوه برخورد مترونوم با داده‌ها در سیاست حفظ حریم خصوصی مترونوم توضیح داده شده است.
 
-## 8. If Music Journey moves to a company
+## 8. اگر Music Journey به یک شرکت منتقل شود
 
-We plan to set up a company for Music Journey later. The company may then take over these terms and the app. We will tell you on this page.
+قصد داریم بعدا یک شرکت برای Music Journey تأسیس کنیم. آن شرکت ممکن است در آن زمان این شرایط و برنامه را بر عهده بگیرد. این را در همین صفحه به شما اطلاع می‌دهیم.
 
-## 9. Law and court
+## 9. قانون حاکم و دادگاه صالح
 
-The law of the Republic of Türkiye applies. If you are a consumer, you keep the protection of the law of your country and can go to the courts there. For users who are not consumers, the courts of Istanbul, Türkiye, are competent.
+قانون جمهوری ترکیه حاکم است. اگر مصرف‌کننده هستید، حمایت قانون کشور خود را حفظ می‌کنید و می‌توانید به دادگاه‌های همان کشور مراجعه کنید. برای کاربرانی که مصرف‌کننده نیستند، دادگاه‌های استانبول، ترکیه، صالح هستند.
 
-## 10. Contact
+## 10. تماس
 
 support@musicjourney.app
 Mahdi Arabpour Dahouei (Music Journey), Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye

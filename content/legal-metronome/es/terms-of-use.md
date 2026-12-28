@@ -1,46 +1,46 @@
-# Metronome Terms of Use
+# Condiciones de Uso del Metrónomo
 
-Last updated: 28 December 2026
+Última actualización: 28 de diciembre de 2026
 
-These terms apply when you use the app "Metronome" by Music Journey (the "Metronome"), made by Mahdi Arabpour Dahouei, an individual developer living in Türkiye ("we"). By using the Metronome, you agree to them. The terms of the store you downloaded it from (for example Google Play) also apply.
+Estas condiciones se aplican cuando usted usa la aplicación "Metrónomo" de Music Journey (el "Metrónomo"), creada por Mahdi Arabpour Dahouei, un desarrollador individual que vive en Türkiye ("nosotros"). Al usar el Metrónomo, usted las acepta. También se aplican las condiciones de la tienda desde la que lo descargó (por ejemplo, Google Play).
 
-## 1. Free to use
+## 1. De uso gratuito
 
-The Metronome is free. There are no ads, no purchases and no account. We give you a personal, non-exclusive right to install and use it on your devices for any lawful purpose, including teaching and performing.
+El Metrónomo es gratuito. No tiene anuncios, ni compras, ni cuenta. Le concedemos un derecho personal y no exclusivo a instalarlo y usarlo en sus dispositivos para cualquier fin lícito, incluidos la enseñanza y la interpretación.
 
-## 2. What you may not do
+## 2. Lo que no puede hacer
 
-Do not copy, sell or redistribute the app, its sounds or its artwork, and do not try to break its security or reverse engineer it, except where the law allows it.
+No copie, venda ni redistribuya la aplicación, sus sonidos ni sus ilustraciones, y no intente vulnerar su seguridad ni aplicarle ingeniería inversa, salvo cuando la ley lo permita.
 
-## 3. Our content
+## 3. Nuestro contenido
 
-The app, its design, its sounds and the names "Music Journey" and "Metronome by Music Journey" belong to us. These terms do not give you any rights to them other than using the app.
+La aplicación, su diseño, sus sonidos y los nombres "Music Journey" y "Metronome by Music Journey" nos pertenecen. Estas condiciones no le dan ningún derecho sobre ellos aparte de usar la aplicación.
 
-## 4. Changes and availability
+## 4. Cambios y disponibilidad
 
-We may update the Metronome, change or remove features, or stop offering it. We try to keep it working on current devices, but we cannot promise that it always works on every device without interruptions.
+Podemos actualizar el Metrónomo, cambiar o eliminar funciones o dejar de ofrecerlo. Intentamos que funcione en los dispositivos actuales, pero no podemos prometer que funcione siempre en todos los dispositivos sin interrupciones.
 
-## 5. No warranty
+## 5. Sin garantía
 
-We make the Metronome with care and test its timing, but it is provided as it is, without any guarantee that it is free of errors or fits a particular purpose. Nothing in these terms limits rights you have as a consumer under the law of your country.
+Hacemos el Metrónomo con cuidado y probamos su precisión, pero se ofrece tal cual, sin ninguna garantía de que esté libre de errores o sea adecuado para un fin concreto. Nada de estas condiciones limita los derechos que usted tenga como consumidor según la ley de su país.
 
-## 6. Liability
+## 6. Responsabilidad
 
-As far as the law allows, we are not liable for indirect damage or loss of profit from using the Metronome. This does not apply to damage caused on purpose or by gross negligence, or to injury, or where the law does not allow a limit.
+En la medida en que la ley lo permita, no somos responsables de daños indirectos ni de lucro cesante derivados del uso del Metrónomo. Esto no se aplica a los daños causados intencionadamente o por negligencia grave, a los daños personales, ni cuando la ley no permita una limitación.
 
-## 7. Privacy
+## 7. Privacidad
 
-How the Metronome handles data is explained in the Metronome Privacy Policy.
+Cómo trata los datos el Metrónomo se explica en la Política de Privacidad del Metrónomo.
 
-## 8. If Music Journey moves to a company
+## 8. Si Music Journey pasa a una empresa
 
-We plan to set up a company for Music Journey later. The company may then take over these terms and the app. We will tell you on this page.
+Tenemos previsto crear más adelante una empresa para Music Journey. Esa empresa podrá entonces asumir estas condiciones y la aplicación. Se lo indicaremos en esta página.
 
-## 9. Law and court
+## 9. Ley y tribunales
 
-The law of the Republic of Türkiye applies. If you are a consumer, you keep the protection of the law of your country and can go to the courts there. For users who are not consumers, the courts of Istanbul, Türkiye, are competent.
+Se aplica la ley de la República de Türkiye. Si usted es consumidor, conserva la protección de la ley de su país y puede acudir a los tribunales de su país. Para los usuarios que no son consumidores, son competentes los tribunales de Estambul, Türkiye.
 
-## 10. Contact
+## 10. Contacto
 
 support@musicjourney.app
 Mahdi Arabpour Dahouei (Music Journey), Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye

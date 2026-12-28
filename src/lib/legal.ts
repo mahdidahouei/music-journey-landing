@@ -8,7 +8,7 @@ export function legalHtml(folder: 'legal' | 'legal-metronome', locale: Locale, f
   const md = readFileSync(join(process.cwd(), 'content', folder, locale, `${file}.md`), 'utf8');
   const title = md.match(/^# (.+)$/m)?.[1]?.trim() ?? file;
   const body = md.replace(/^# .+\n/m, '');
-  let html = marked.parse(body, { async: false, gfm: true }) as string;
+  let html = marked.parse(body, { async: false, gfm: true, breaks: true }) as string;
   html = html.replace(/<table>([\s\S]*?)<\/table>/g, (_, inner: string) => {
     const heads = [...inner.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').replace(/"/g, '&quot;'));
     const withLabels = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row: string, cells: string) => {

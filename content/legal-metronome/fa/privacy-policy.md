@@ -1,70 +1,70 @@
-# Metronome Privacy Policy
+# سیاست حفظ حریم خصوصی مترونوم
 
-Last updated: 28 December 2026
+آخرین به‌روزرسانی: 28 دسامبر 2026
 
-This policy is for the app "Metronome" by Music Journey (the "Metronome"). It is short because the Metronome collects almost nothing.
+این سیاست مربوط به برنامه "مترونوم" از Music Journey (از این پس "مترونوم") است. کوتاه است، چون مترونوم تقریبا هیچ داده‌ای جمع نمی‌کند.
 
-## 1. Who we are
+## 1. ما چه کسی هستیم
 
-The Metronome is made by Mahdi Arabpour Dahouei, an individual developer living in Türkiye, who also runs Music Journey ("we").
+مترونوم را Mahdi Arabpour Dahouei ساخته است، یک توسعه‌دهنده مستقل که در ترکیه زندگی می‌کند و Music Journey را هم اداره می‌کند ("ما").
 
-Postal address: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
-Email for privacy questions: privacy@musicjourney.app
+نشانی پستی: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
+ایمیل برای پرسش‌های حریم خصوصی: privacy@musicjourney.app
 
-## 2. The short version
+## 2. به طور خلاصه
 
-- No account, no sign-in, no ads, no tracking.
-- Your settings and presets stay on your device.
-- If something goes wrong, the app may send us a technical error report without your name, contact details or IP address, so we can fix the problem.
-- We never sell data and never use it for advertising.
+- بدون حساب، بدون ورود، بدون تبلیغات، بدون ردیابی.
+- تنظیمات و پیش‌تنظیم‌های شما روی دستگاه خودتان می‌ماند.
+- اگر مشکلی پیش بیاید، برنامه ممکن است یک گزارش فنی خطا بدون نام، اطلاعات تماس یا نشانی IP شما برای ما بفرستد تا بتوانیم مشکل را برطرف کنیم.
+- ما هرگز داده نمی‌فروشیم و هرگز از آن برای تبلیغات استفاده نمی‌کنیم.
 
-## 3. What stays on your device
+## 3. آنچه روی دستگاه شما می‌ماند
 
-Your tempo, sounds, time signatures, presets, theme, language and other settings are saved only on your device. We cannot see them. They are deleted when you uninstall the app or clear its data.
+تمپو، صداها، میزان‌نماها، پیش‌تنظیم‌ها، پوسته، زبان و دیگر تنظیمات شما فقط روی دستگاه خودتان ذخیره می‌شود. ما آنها را نمی‌بینیم. وقتی برنامه را حذف کنید یا داده‌های آن را پاک کنید، این‌ها هم حذف می‌شوند.
 
-## 4. Error reports
+## 4. گزارش‌های خطا
 
-To find and fix crashes and errors, the Metronome uses Sentry, an error monitoring service. When the app crashes or an error happens, it sends a report with:
+برای پیدا کردن و رفع از کار افتادن‌ها و خطاها، مترونوم از Sentry، یک سرویس پایش خطا، استفاده می‌کند. وقتی برنامه از کار می‌افتد یا خطایی رخ می‌دهد، گزارشی با این اطلاعات می‌فرستد:
 
-- what went wrong (the error message and where in the app's code it happened);
-- the app version, the device model and the operating system version;
-- the screens you opened just before the error;
-- for a small share of app starts, how long screens took to open (performance data);
-- whether a session of the app ended normally or with a crash.
+- چه چیزی اشتباه پیش رفت (پیام خطا و جایی از کد برنامه که خطا در آن رخ داد)؛
+- نسخه برنامه، مدل دستگاه و نسخه سیستم‌عامل؛
+- صفحه‌هایی که درست پیش از خطا باز کرده‌اید؛
+- در بخش کوچکی از دفعات اجرای برنامه، مدت زمان باز شدن صفحه‌ها (داده‌های کارایی)؛
+- اینکه یک جلسه استفاده از برنامه به‌طور عادی تمام شد یا با از کار افتادن.
 
-On iPhone and iPad, when an error happens, the report can also contain a short recording of the app's own screen around the error, so we can see what went wrong. It shows only the Metronome, never other apps.
+در iPhone و iPad، هنگام خطا، گزارش ممکن است یک ضبط کوتاه از صفحه خود برنامه در حوالی لحظه خطا هم داشته باشد تا ببینیم چه چیزی اشتباه پیش رفته است. این ضبط فقط مترونوم را نشان می‌دهد، هرگز برنامه‌های دیگر را.
 
-The reports contain no name, no email address, no account and no advertising identifier. The app tells Sentry not to store your IP address. We use the reports only to fix problems and improve the app. Legal basis: our legitimate interest in a working, secure app (GDPR Article 6(1)(f) and KVKK Article 5(2)(f)).
+گزارش‌ها هیچ نام، نشانی ایمیل، حساب یا شناسه تبلیغاتی ندارند. برنامه به Sentry اعلام می‌کند که نشانی IP شما را ذخیره نکند. ما از گزارش‌ها فقط برای رفع مشکلات و بهتر کردن برنامه استفاده می‌کنیم. مبنای قانونی: منافع مشروع ما در داشتن برنامه‌ای که درست و امن کار کند (ماده 6(1)(f) GDPR و ماده 5(2)(f) KVKK).
 
-| Service | Purpose | Location |
+| ارائه‌دهنده | برای چه | کجا |
 |---|---|---|
-| Sentry (Functional Software, Inc.) | Error and crash reports | European Union (Germany) |
+| Sentry (Functional Software, Inc.) | گزارش‌های خطا و از کار افتادن | اتحادیه اروپا (آلمان) |
 
-Reports are deleted automatically after at most 90 days.
+گزارش‌ها حداکثر پس از 90 روز به‌طور خودکار حذف می‌شوند.
 
-## 5. Permissions
+## 5. مجوزها
 
-The only permission the Metronome asks for is **Internet access**, and only to send error reports. Everything else works fully offline. The haptic tick, the optional vibration on each beat and keeping the screen on need no extra permission.
+تنها مجوزی که مترونوم درخواست می‌کند **دسترسی به اینترنت** است، و فقط برای فرستادن گزارش‌های خطا. همه چیزهای دیگر کاملا آفلاین کار می‌کند. تیک لمسی، لرزش اختیاری روی هر ضرب و روشن نگه داشتن صفحه به هیچ مجوز اضافه‌ای نیاز ندارند.
 
-The Metronome does not use your microphone, camera, location, contacts or files.
+مترونوم از میکروفون، دوربین، موقعیت مکانی، مخاطبان یا فایل‌های شما استفاده نمی‌کند.
 
-## 6. Sharing
+## 6. اشتراک‌گذاری
 
-We do not sell, rent or share data with anyone, except with Sentry as described above, which processes the reports for us under a data processing agreement.
+ما داده‌ها را به هیچ کس نمی‌فروشیم، اجاره نمی‌دهیم و با کسی به اشتراک نمی‌گذاریم، جز با Sentry به شرحی که در بالا آمد، که گزارش‌ها را بر اساس یک قرارداد پردازش داده‌ها از طرف ما پردازش می‌کند.
 
-## 7. Children
+## 7. کودکان
 
-The Metronome can be used by people of all ages. It does not ask for or collect personal data from anyone, including children.
+افراد در هر سنی می‌توانند از مترونوم استفاده کنند. مترونوم از هیچ کس، از جمله کودکان، داده شخصی نمی‌خواهد و جمع نمی‌کند.
 
-## 8. Your rights
+## 8. حقوق شما
 
-Depending on where you live (for example under the KVKK in Türkiye or the GDPR in the European Union), you have the right to ask what data we have about you, to have it corrected or deleted, to object to its use, and to complain to a data protection authority. Because error reports contain no name or contact details, we usually cannot link a report to you; write to privacy@musicjourney.app and we will help as far as we can. Uninstalling the app deletes everything stored on your device.
+بسته به جایی که زندگی می‌کنید (برای مثال بر اساس KVKK در ترکیه یا GDPR در اتحادیه اروپا)، حق دارید بپرسید چه داده‌هایی از شما داریم، اصلاح یا حذف آنها را بخواهید، به استفاده از آنها اعتراض کنید و به یک مرجع حفاظت از داده‌ها شکایت کنید. چون گزارش‌های خطا هیچ نام یا اطلاعات تماسی ندارند، معمولا نمی‌توانیم یک گزارش را به شما ربط دهیم؛ به privacy@musicjourney.app بنویسید تا تا جایی که بتوانیم کمک کنیم. حذف برنامه همه چیزهایی را که روی دستگاه شما ذخیره شده پاک می‌کند.
 
-## 9. Changes
+## 9. تغییرات
 
-If we change this policy, we update the date at the top and show the new version on this page. If the Metronome ever starts to collect more data, we will tell you in the app before it does.
+اگر این سیاست را تغییر دهیم، تاریخ بالای صفحه را به‌روز می‌کنیم و نسخه تازه را در همین صفحه نشان می‌دهیم. اگر مترونوم روزی شروع به جمع‌آوری داده‌های بیشتری کند، پیش از آن در خود برنامه به شما اطلاع می‌دهیم.
 
-## 10. Contact
+## 10. تماس
 
 privacy@musicjourney.app
 Mahdi Arabpour Dahouei (Music Journey), Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye

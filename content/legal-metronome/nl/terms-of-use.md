@@ -1,44 +1,44 @@
-# Metronome Terms of Use
+# Gebruiksvoorwaarden van de Metronoom
 
-Last updated: 28 December 2026
+Laatst bijgewerkt: 28 december 2026
 
-These terms apply when you use the app "Metronome" by Music Journey (the "Metronome"), made by Mahdi Arabpour Dahouei, an individual developer living in Türkiye ("we"). By using the Metronome, you agree to them. The terms of the store you downloaded it from (for example Google Play) also apply.
+Deze voorwaarden gelden als je de app "Metronoom" van Music Journey (de "Metronoom") gebruikt, gemaakt door Mahdi Arabpour Dahouei, een individuele ontwikkelaar die in Turkije woont ("we"). Door de Metronoom te gebruiken, ga je ermee akkoord. De voorwaarden van de store waar je hem hebt gedownload (bijvoorbeeld Google Play) gelden ook.
 
-## 1. Free to use
+## 1. Gratis te gebruiken
 
-The Metronome is free. There are no ads, no purchases and no account. We give you a personal, non-exclusive right to install and use it on your devices for any lawful purpose, including teaching and performing.
+De Metronoom is gratis. Er zijn geen advertenties, geen aankopen en geen account. We geven je een persoonlijk, niet-exclusief recht om hem op je apparaten te installeren en te gebruiken voor elk wettig doel, ook voor lesgeven en optreden.
 
-## 2. What you may not do
+## 2. Wat niet mag
 
-Do not copy, sell or redistribute the app, its sounds or its artwork, and do not try to break its security or reverse engineer it, except where the law allows it.
+Kopieer, verkoop of verspreid de app, de geluiden of de afbeeldingen niet, en probeer de beveiliging niet te omzeilen of de app niet te reverse-engineeren, behalve waar de wet dat toestaat.
 
-## 3. Our content
+## 3. Onze inhoud
 
-The app, its design, its sounds and the names "Music Journey" and "Metronome by Music Journey" belong to us. These terms do not give you any rights to them other than using the app.
+De app, het ontwerp, de geluiden en de namen "Music Journey" en "Metronome by Music Journey" zijn van ons. Deze voorwaarden geven je geen andere rechten daarop dan het gebruik van de app.
 
-## 4. Changes and availability
+## 4. Wijzigingen en beschikbaarheid
 
-We may update the Metronome, change or remove features, or stop offering it. We try to keep it working on current devices, but we cannot promise that it always works on every device without interruptions.
+We kunnen de Metronoom bijwerken, functies wijzigen of verwijderen, of stoppen met het aanbieden ervan. We proberen hem werkend te houden op actuele apparaten, maar we kunnen niet beloven dat hij altijd en op elk apparaat zonder onderbrekingen werkt.
 
-## 5. No warranty
+## 5. Geen garantie
 
-We make the Metronome with care and test its timing, but it is provided as it is, without any guarantee that it is free of errors or fits a particular purpose. Nothing in these terms limits rights you have as a consumer under the law of your country.
+We maken de Metronoom met zorg en testen de timing, maar hij wordt geleverd zoals hij is, zonder garantie dat hij foutloos is of geschikt is voor een bepaald doel. Niets in deze voorwaarden beperkt de rechten die je als consument hebt onder het recht van je land.
 
-## 6. Liability
+## 6. Aansprakelijkheid
 
-As far as the law allows, we are not liable for indirect damage or loss of profit from using the Metronome. This does not apply to damage caused on purpose or by gross negligence, or to injury, or where the law does not allow a limit.
+Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor indirecte schade of gederfde winst door het gebruik van de Metronoom. Dit geldt niet voor schade die opzettelijk of door grove nalatigheid is veroorzaakt, voor letsel, of waar de wet geen beperking toestaat.
 
 ## 7. Privacy
 
-How the Metronome handles data is explained in the Metronome Privacy Policy.
+Hoe de Metronoom met gegevens omgaat, staat in het Privacybeleid van de Metronoom.
 
-## 8. If Music Journey moves to a company
+## 8. Als Music Journey overgaat naar een bedrijf
 
-We plan to set up a company for Music Journey later. The company may then take over these terms and the app. We will tell you on this page.
+We zijn van plan later een bedrijf voor Music Journey op te richten. Dat bedrijf kan dan deze voorwaarden en de app overnemen. We laten het je weten op deze pagina.
 
-## 9. Law and court
+## 9. Recht en rechter
 
-The law of the Republic of Türkiye applies. If you are a consumer, you keep the protection of the law of your country and can go to the courts there. For users who are not consumers, the courts of Istanbul, Türkiye, are competent.
+Het recht van de Republiek Turkije is van toepassing. Als je consument bent, houd je de bescherming van het recht van je land en kun je naar de rechter in dat land stappen. Voor gebruikers die geen consument zijn, zijn de rechtbanken van Istanbul, Turkije, bevoegd.
 
 ## 10. Contact
 
