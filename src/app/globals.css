@@ -303,11 +303,11 @@ a.card:hover { border-color: var(--outline); }
 .center-page .actions { justify-content: center; }
 .big-code { font-size: 96px; line-height: 1; font-weight: 600; color: var(--primary); }
 
-/* Metronome page */
-.metro-hero { background: radial-gradient(120% 90% at 80% 10%, var(--tertiary-container) 0%, var(--surface) 60%); }
+/* Metronome page (Figma: Metronome file, page Website, W40) */
+.metro-hero { background: var(--tertiary-container); color: var(--on-tertiary-container); }
 .metro-hero .split { padding-block: 56px; }
+.metro-hero .muted { color: var(--on-tertiary-container); }
 .metro-hero .preview { background: transparent; padding: 0; }
-.metro-hero .preview img { width: 340px; border-radius: 40px; }
-.wood { background: var(--tertiary-container); color: var(--on-tertiary-container); }
+.metro-hero .preview img { width: 300px; border-radius: 28px; }
 .metro .bubble { background: var(--tertiary-container); color: var(--on-tertiary-container); }
-.metro .eyebrow { color: var(--tertiary); }
+.metro-hero .eyebrow { color: var(--tertiary); }

@@ -144,7 +144,7 @@ export function Metronome({ locale, t }: P) {
             </div>
           </div>
           <div className="preview">
-            <img src="/images/metronome-app.png" alt={m.imageAlt} width={680} height={1400} />
+            <img src="/images/metronome-app.png" alt={m.imageAlt} width={786} height={1704} />
           </div>
         </div>
       </section>
@@ -156,7 +156,7 @@ export function Metronome({ locale, t }: P) {
           <FeatureGrid items={m.features} cols="four" />
         </div>
       </section>
-      <section className="section wood">
+      <section className="section alt">
         <div className="wrap split">
           <div>
             <h2 className="headline-s">{m.privacyTitle}</h2>
