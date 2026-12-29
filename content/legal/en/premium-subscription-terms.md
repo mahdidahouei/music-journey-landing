@@ -1,6 +1,6 @@
 # Premium Subscription Terms
 
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 These terms apply when you buy a Premium subscription in the Music Journey app. They add to our Terms of Service. Plans for music schools are in the School Terms.
 
@@ -16,7 +16,7 @@ In a free version of Music Journey (see the Terms of Service), there is no Premi
 
 ## 2. Price and period
 
-- Premium is available as a monthly or yearly subscription.
+- Premium is available as a monthly, 3-month or yearly subscription.
 - The app shows the price, including VAT, and the period before you buy. Prices can differ per country and currency.
 - If we offer a free trial, the app shows how long it lasts. If you do not cancel before the trial ends, the paid subscription starts.
 

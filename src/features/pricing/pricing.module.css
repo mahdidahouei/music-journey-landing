@@ -1,0 +1,76 @@
+/* Pricing: Material 3 primary tabs for the audience, a segmented button for the period, plan cards. */
+
+.root { display: grid; gap: 32px; }
+
+.controls { display: grid; gap: 20px; justify-items: center; }
+
+/* Primary tabs with an active indicator that grows in */
+.tabs {
+  display: flex; width: 100%; max-width: 720px; overflow-x: auto; scrollbar-width: none;
+  border-bottom: 1px solid var(--outline-variant);
+}
+.tab {
+  flex: 1 0 auto; min-height: 48px; padding: 12px 16px; border: 0; background: none; cursor: pointer;
+  font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0.1px; color: var(--on-surface-variant);
+  border-radius: var(--radius-s) var(--radius-s) 0 0; white-space: nowrap;
+  transition: color var(--motion-short) var(--ease-standard);
+}
+.tab::after {
+  content: ''; position: absolute; inset-inline: 16px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0;
+  background: var(--primary); transform: scaleX(0); transition: transform var(--motion-medium) var(--ease-emphasized-decelerate);
+}
+.tab[aria-selected='true'] { color: var(--primary); }
+.tab[aria-selected='true']::after { transform: scaleX(1); }
+
+/* Segmented button: the chosen segment fills and shows a check */
+.segmented { display: inline-flex; border: 1px solid var(--outline); border-radius: var(--radius-full); overflow: hidden; max-width: 100%; }
+.segment {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 16px;
+  border: 0; background: none; cursor: pointer; color: var(--on-surface); font-size: 14px; font-weight: 600; letter-spacing: 0.1px; white-space: nowrap;
+  transition: background-color var(--motion-medium) var(--ease-standard), color var(--motion-medium) var(--ease-standard);
+}
+.segment + .segment { border-inline-start: 1px solid var(--outline); }
+.segment[aria-checked='true'] { background: var(--secondary-container); color: var(--on-secondary-container); }
+.check { width: 0; height: 18px; fill: currentColor; opacity: 0; transform: scale(0.4); transition: width var(--motion-medium) var(--ease-standard), opacity var(--motion-short) var(--ease-standard), transform var(--motion-medium) var(--ease-standard); }
+.segment[aria-checked='true'] .check { width: 18px; opacity: 1; transform: none; }
+.chip { font-size: 11px; line-height: 16px; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-full); background: var(--tertiary-container); color: var(--on-tertiary-container); }
+@media (max-width: 479px) {
+  .segment { padding: 0 12px; }
+  .chip { display: none; }
+}
+
+/* Plans */
+.panel { display: grid; gap: 16px; grid-template-columns: 1fr; justify-content: center; animation: panel-in var(--motion-medium) var(--ease-emphasized-decelerate); }
+@media (min-width: 720px) {
+  .panel { grid-template-columns: repeat(2, minmax(0, 400px)); }
+}
+@media (min-width: 1080px) {
+  .panel[data-count='3'] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+.plan { gap: 12px; padding: 28px 24px 24px; }
+.featured { border: 2px solid var(--primary); padding: 27px 23px 23px; background: var(--surface-lowest); box-shadow: var(--elevation-1); }
+.planHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.badge { font-size: 12px; line-height: 16px; font-weight: 600; padding: 4px 12px; border-radius: var(--radius-full); background: var(--primary); color: var(--on-primary); }
+
+.price { display: grid; gap: 4px; margin-top: 4px; min-height: 76px; }
+.price:not([hidden]) { animation: price-in var(--motion-medium) var(--ease-emphasized-decelerate); }
+.price strong { font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -0.5px; font-variant-numeric: tabular-nums; }
+.sub { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 24px; }
+.save { font-size: 12px; line-height: 16px; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-full); background: var(--tertiary-container); color: var(--on-tertiary-container); }
+@keyframes price-in {
+  from { opacity: 0; transform: translateY(6px); }
+}
+.trial { margin-top: -4px; }
+
+.points { list-style: none; margin: 8px 0 16px; padding: 16px 0 0; border-top: 1px solid var(--outline-variant); display: grid; gap: 12px; }
+.points li { display: flex; gap: 12px; align-items: flex-start; }
+.points svg { width: 20px; height: 20px; flex: none; fill: var(--primary); margin-top: 0; }
+.cta { margin-top: auto; align-self: stretch; }
+
+.footnotes { display: grid; gap: 16px; justify-items: center; text-align: center; margin-top: 8px; }
+.verified { flex-direction: row; align-items: center; gap: 16px; text-align: start; max-width: 720px; width: 100%; }
+.verified :global(.bubble) { margin: 0; background: var(--secondary-container); color: var(--on-secondary-container); }

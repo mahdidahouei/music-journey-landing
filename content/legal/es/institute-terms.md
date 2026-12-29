@@ -1,6 +1,6 @@
 # Condiciones para Escuelas
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 29 de diciembre de 2026
 
 Estas condiciones se aplican a las escuelas de música, estudios y otras organizaciones ("escuelas") que utilizan Music Journey para gestionar su escuela, y a las personas que utilizan Music Journey for Schools (el panel en el navegador web en schools.musicjourney.app) o el espacio School de la aplicación Music Journey por cuenta de ellas. Complementan nuestras Condiciones del Servicio. Si estas condiciones y las Condiciones del Servicio difieren, para la escuela se aplican estas condiciones.
 
@@ -34,7 +34,7 @@ La persona que crea o reclama una escuela confirma que puede actuar en su nombre
 - **Prueba gratuita:** una prueba gratuita de 1 mes comienza cuando usted añade un método de pago. Se lo recordamos antes de que termine la prueba. Si no cancela antes del final de la prueba, comienza el plan de pago y se le cobra automáticamente.
 - **Premium gratis para sus estudiantes:** mientras su escuela tenga un plan de pago o una prueba, los estudiantes cuyas cuentas estén vinculadas a su escuela y que tengan una inscripción activa o hayan tenido una clase en los últimos 30 días reciben Premium gratis. Puede desactivarlo en Ajustes.
 - **Teacher Premium para sus profesores (plan School Team):** con el plan School Team, los profesores que aceptaron su invitación de personal reciben Teacher Premium gratis, hasta el número de plazas de su plan. De forma predeterminada, cada profesor que se une recibe una plaza gratis hasta que se usan todas; puede cambiar quién tiene una en Ajustes. Cuando un profesor deja su escuela o su plan termina, su Teacher Premium gratis continúa 14 días más y después se detiene.
-- Los planes se renuevan automáticamente cada mes o cada año hasta que usted cancele. Puede cancelar en cualquier momento en Music Journey for Schools; el plan termina entonces al final del periodo pagado.
+- Los planes se renuevan automáticamente cada mes, cada 3 meses o cada año hasta que usted cancele. Puede cancelar en cualquier momento en Music Journey for Schools; el plan termina entonces al final del periodo pagado.
 - Si un pago falla, lo intentamos de nuevo y se lo comunicamos. Si sigue fallando después de 14 días, podemos devolver la escuela a las funciones gratuitas. Sus datos se conservan.
 - Podemos cambiar los precios con un preaviso mínimo de 30 días. Puede cancelar antes de que se aplique el nuevo precio.
 - En una versión gratuita de Music Journey (consulte las Condiciones del Servicio), no hay planes ni pagos.

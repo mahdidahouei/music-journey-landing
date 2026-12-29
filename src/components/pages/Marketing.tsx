@@ -1,6 +1,7 @@
-import { Button } from '../Button';
-import { Icon } from '../Icon';
-import { Faq, FeatureGrid, findQuestions, PageHead, Split, StoreButtons } from '../Blocks';
+import Link from 'next/link';
+import { Button } from '../ui/Button';
+import { Icon } from '../ui/Icon';
+import { Faq, FeatureGrid, findQuestions, PageHead, Split, StoreButtons } from '../sections/Blocks';
 import { localePath, type Locale } from '@/i18n/locales';
 import type { Messages } from '@/i18n/messages';
 import { links } from '@/site/links';
@@ -24,8 +25,11 @@ export function Home({ locale, t }: P) {
           <h1 className="display">{h.title}</h1>
           <p className="body-l">{h.lead}</p>
           <div className="actions">
-            <Button href={p(pagePaths.getApp)} icon="download">
+            <Button href={p(pagePaths.getApp)} icon="download" large>
               {t.common.getTheApp}
+            </Button>
+            <Button href={p(pagePaths.pricing)} variant="outlined" large>
+              {t.common.nav.pricing}
             </Button>
           </div>
         </div>
@@ -38,7 +42,7 @@ export function Home({ locale, t }: P) {
           </div>
           <div className="grid three">
             {audiences.map((a) => (
-              <a className="card" key={a.key} href={p(a.to)}>
+              <Link className="card state" key={a.key} href={p(a.to)}>
                 <span className="bubble">
                   <Icon name={a.icon} />
                 </span>
@@ -48,7 +52,7 @@ export function Home({ locale, t }: P) {
                   <Icon name="arrow_forward" flip />
                   {t.common.learnMore}
                 </span>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -184,58 +188,10 @@ export function Schools({ locale, t }: P) {
             <Button href={links.schoolsDashboard} soon={t.common.comingSoon}>
               {s.trial.start}
             </Button>
-            <Button href={p(pagePaths.pricing)} variant="text">
+            <Button href={`${p(pagePaths.pricing)}#schools`} variant="text">
               {s.trial.pricing}
             </Button>
           </div>
-        </div>
-      </section>
-    </>
-  );
-}
-
-export function Pricing({ locale, t }: P) {
-  const p = (to: string) => localePath(locale, to);
-  const s = t.pricing;
-  return (
-    <>
-      <PageHead eyebrow={s.eyebrow} title={s.title} lead={s.lead} />
-      <section className="section alt">
-        <div className="wrap plans">
-          {s.plans.map((plan) => {
-            const featured = plan.id === 'student';
-            const href = plan.target === 'schools' ? links.schoolsDashboard : p(pagePaths.getApp);
-            return (
-              <div className={`card plan${featured ? ' featured' : ''}`} key={plan.id}>
-                {featured && <span className="badge">{s.mostChosen}</span>}
-                <h2 className="title-l">{plan.name}</h2>
-                <div className="price">
-                  <strong>{plan.price}</strong>
-                  <span className="body-m muted">{plan.period}</span>
-                </div>
-                <p className="body-m">{plan.text}</p>
-                <ul className="points">
-                  {plan.points.map((x) => (
-                    <li key={x}>
-                      <Icon name="check_circle" fill />
-                      <span className="body-m">{x}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Button href={href} variant={featured ? 'filled' : 'outlined'} soon={href ? undefined : t.common.comingSoon}>
-                  {plan.cta}
-                </Button>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-      <section className="section">
-        <div className="wrap">
-          <div className="section-head">
-            <h2 className="headline-l">{t.common.questions}</h2>
-          </div>
-          <Faq items={findQuestions(t, s.questions)} openFirst />
         </div>
       </section>
     </>

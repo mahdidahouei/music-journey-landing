@@ -241,25 +241,35 @@ const es: Messages = {
   pricing: {
     eyebrow: 'Precios',
     title: 'Gratis para empezar, Premium cuando quiera más',
-    lead: 'Precios en euros. En la app verá el precio en su moneda antes de comprar. Premium se renueva hasta que lo cancele; consulte las Condiciones de la Suscripción Premium.',
+    lead: 'Elija quién es para ver sus planes. Precios en euros; la app muestra el precio en su moneda antes de comprar.',
+    audienceLabel: 'Planes para',
+    audiences: { students: 'Alumnos y padres', teachers: 'Profesores', schools: 'Escuelas' },
+    periodLabel: 'Periodo de pago',
+    periods: { month: 'Mensual', quarter: '3 meses', year: 'Anual' },
+    per: { month: 'al mes', quarter: 'por 3 meses', year: 'al año' },
+    perMonth: '{price} al mes',
+    save: 'Ahorre un {n}%',
+    saveUpTo: 'hasta un {n}% menos',
+    forever: 'para siempre',
     mostChosen: 'El más elegido',
-    plans: [
-      {
-        id: 'free',
+    trialPeople: '2 meses gratis de prueba. Se renueva hasta que lo cancele.',
+    trialSchools: '1 mes gratis al añadir una tarjeta. Sin IVA.',
+    extraBranch: '{price} por cada sede más, por el mismo periodo.',
+    terms: 'Condiciones de la Suscripción Premium',
+    schoolTerms: 'Condiciones para Escuelas',
+    termsNote: 'Las suscripciones se renuevan al final de cada periodo hasta que las cancele. Consulte las',
+    verifiedTitle: '¿Aprende con un profesor o una escuela?',
+    verifiedText: 'Cuando su profesor tiene Teacher Premium o su escuela tiene un plan de pago, pueden verificarle y usted recibe Premium gratis.',
+    plans: {
+      free: {
         name: 'Gratis',
-        price: '€0',
-        period: 'para siempre',
         text: 'Para aprender por su cuenta y con una escuela.',
         points: ['Temporizador y registro de práctica', 'Metrónomo', 'Escuelas en el mapa', 'Clases con su escuela o profesor'],
         cta: 'Descargar la app',
-        target: 'app',
       },
-      {
-        id: 'student',
+      student: {
         name: 'Student Premium',
-        price: '€4,99',
-        period: 'al mes, o €39,99 al año. 2 meses gratis de prueba',
-        text: 'Todo para aprender, en todos los espacios de su cuenta y para los niños que gestiona. Gratis cuando su profesor o su escuela le verifica.',
+        text: 'Todo para aprender, en todos los espacios de su cuenta y para los niños que gestiona.',
         points: [
           'Historial completo y gráficos anuales',
           'Grabaciones y archivos adjuntos ilimitados',
@@ -267,13 +277,15 @@ const es: Messages = {
           'Exportar la práctica',
         ],
         cta: 'Obtener Premium',
-        target: 'app',
       },
-      {
-        id: 'teacher',
+      teacherFree: {
+        name: 'Gratis',
+        text: 'Para enseñar a sus propios alumnos, todo el tiempo que quiera.',
+        points: ['Sus alumnos y su práctica', 'Clases, asistencia y notas', 'Deberes y comentarios', 'Ofertas de empleo en escuelas'],
+        cta: 'Descargar la app',
+      },
+      teacher: {
         name: 'Teacher Premium',
-        price: '€4,99',
-        period: 'al mes, o €39,99 al año. 2 meses gratis de prueba',
         text: 'Todo lo de Student Premium, más herramientas para profesores particulares.',
         points: [
           'Premium gratis para hasta 40 de sus alumnos',
@@ -282,14 +294,16 @@ const es: Messages = {
           'El progreso de todos sus alumnos',
         ],
         cta: 'Obtener Teacher Premium',
-        target: 'app',
       },
-      {
-        id: 'school',
+      schoolFree: {
+        name: 'Gratis',
+        text: 'Lo básico para dirigir su escuela, gratis todo el tiempo que quiera.',
+        points: ['Su edificio, aulas y plano', 'Horario semanal con control de conflictos', 'Profesores, alumnos y cursos', 'Su ficha en el mapa'],
+        cta: 'Reclamar su escuela',
+      },
+      school: {
         name: 'School plan',
-        price: '€49',
-        period: 'al mes, o €490 al año, tras 1 mes gratis. €15 por cada sede más, sin IVA',
-        text: 'El plano, las aulas, los horarios, las personas y los cursos siguen siendo gratis. El School plan añade:',
+        text: 'Todo lo de Gratis, más:',
         points: [
           'Premium gratis para todos sus alumnos',
           'Buscar aula, estadísticas, inventario y la pantalla de recepción',
@@ -297,13 +311,9 @@ const es: Messages = {
           'Prioridad en el mapa y sus propios colores',
         ],
         cta: 'Empezar la prueba gratis',
-        target: 'schools',
       },
-      {
-        id: 'team',
+      team: {
         name: 'School Team',
-        price: '€99',
-        period: 'al mes, o €990 al año, tras 1 mes gratis. €15 por cada sede más, sin IVA',
         text: 'Todo lo del School plan, más Teacher Premium para sus profesores:',
         points: [
           'Teacher Premium para hasta 20 profesores',
@@ -312,9 +322,8 @@ const es: Messages = {
           'Elija quién recibe una plaza, o cubra a los nuevos profesores automáticamente',
         ],
         cta: 'Empezar la prueba gratis',
-        target: 'schools',
       },
-    ],
+    },
     questions: ['cancel', 'cover-children', 'verified-free', 'school-teachers', 'school-trial'],
   },
 
@@ -510,7 +519,7 @@ const es: Messages = {
           {
             id: 'school-trial',
             q: '¿Cómo funciona la prueba para escuelas?',
-            a: 'Un mes de prueba gratis empieza cuando añade un método de pago. Le avisamos antes de que termine. Si no cancela, empieza el plan de pago, que se renueva cada mes o cada año hasta que lo cancele.',
+            a: 'Un mes de prueba gratis empieza cuando añade un método de pago. Le avisamos antes de que termine. Si no cancela, empieza el plan de pago, que se renueva cada mes, cada 3 meses o cada año hasta que lo cancele.',
           },
           {
             id: 'who-uses',
@@ -547,7 +556,7 @@ const es: Messages = {
           {
             id: 'price',
             q: '¿Cuánto cuesta?',
-            a: 'Student Premium y Teacher Premium cuestan cada uno €4,99 al mes o €39,99 al año, ambos con 2 meses gratis de prueba. La app muestra el precio en su moneda, con IVA, antes de comprar. Los precios pueden variar según el país.',
+            a: 'Student Premium y Teacher Premium cuestan cada uno €4,99 al mes, €12,99 por 3 meses o €39,99 al año, todos con 2 meses gratis de prueba. La app muestra el precio en su moneda, con IVA, antes de comprar. Los precios pueden variar según el país.',
           },
           {
             id: 'cover-children',
@@ -635,11 +644,30 @@ const es: Messages = {
     title: 'Contacto',
     lead: 'Respuestas en English, Español, Nederlands, Türkçe, Русский y فارسی.',
     name: 'Su nombre',
+    optional: 'opcional',
+    email: 'Su correo electrónico',
+    emailHelp: 'Le respondemos a esta dirección.',
     topic: 'Tema',
-    topics: ['Ayuda con la app', 'Familia e hijos', 'Enseñanza', 'Escuelas de música', 'Premium', 'Otra cosa'],
+    topics: [
+      { value: 'app', label: 'Ayuda con la app' },
+      { value: 'family', label: 'Familia e hijos' },
+      { value: 'teaching', label: 'Enseñanza' },
+      { value: 'schools', label: 'Escuelas de música' },
+      { value: 'premium', label: 'Premium' },
+      { value: 'other', label: 'Otra cosa' },
+    ],
     message: 'Mensaje',
-    note: 'El botón abre su app de correo con su mensaje. Solo lo usamos para responderle. Consulte la Política de Privacidad.',
+    messageHelp: 'Al menos 10 caracteres.',
+    note: 'Usamos su nombre, correo y mensaje solo para responderle. Más detalles en la',
     send: 'Enviar mensaje',
+    sending: 'Enviando...',
+    sentTitle: 'Mensaje enviado',
+    sentText: 'Gracias. Solemos responder en un plazo de dos días laborables, desde support@musicjourney.app.',
+    another: 'Enviar otro mensaje',
+    errorInvalid: 'Revise su dirección de correo y escriba un mensaje de al menos 10 caracteres.',
+    errorTooMany: 'Demasiados mensajes desde su conexión. Inténtelo más tarde.',
+    errorFailed: 'No se ha podido enviar su mensaje.',
+    errorFallback: 'Inténtelo de nuevo o escríbanos directamente:',
     otherTitle: 'Otras formas',
     other: [
       { icon: 'mail', title: 'support@musicjourney.app', text: 'Ayuda con la app y su cuenta' },

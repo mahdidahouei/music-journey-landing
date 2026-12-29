@@ -242,25 +242,35 @@ const en = {
   pricing: {
     eyebrow: 'Pricing',
     title: 'Free to start, Premium when you want more',
-    lead: 'Prices in euros. In the app you see the price in your currency before you buy. Premium renews until you cancel; see the Premium Subscription Terms.',
+    lead: 'Choose who you are to see your plans. Prices in euros; the app shows the price in your currency before you buy.',
+    audienceLabel: 'Plans for',
+    audiences: { students: 'Students and parents', teachers: 'Teachers', schools: 'Schools' },
+    periodLabel: 'Billing period',
+    periods: { month: 'Monthly', quarter: '3 months', year: 'Yearly' },
+    per: { month: 'a month', quarter: 'for 3 months', year: 'a year' },
+    perMonth: '{price} a month',
+    save: 'Save {n}%',
+    saveUpTo: 'up to {n}% off',
+    forever: 'forever',
     mostChosen: 'Most chosen',
-    plans: [
-      {
-        id: 'free',
+    trialPeople: '2 months free to try. Renews until you cancel.',
+    trialSchools: '1 month free when you add a card. Without VAT.',
+    extraBranch: '{price} for each more branch, for the same period.',
+    terms: 'Premium Subscription Terms',
+    schoolTerms: 'School Terms',
+    termsNote: 'Subscriptions renew at the end of each period until you cancel. Read the',
+    verifiedTitle: 'Learning with a teacher or a school?',
+    verifiedText: 'When your teacher has Teacher Premium or your school has a paid plan, they can verify you and you get Premium for free.',
+    plans: {
+      free: {
         name: 'Free',
-        price: '€0',
-        period: 'forever',
         text: 'For learning on your own and with a school.',
         points: ['Practice timer and log', 'Metronome', 'Find schools on the map', 'Lessons with your school or teacher'],
         cta: 'Get the app',
-        target: 'app',
       },
-      {
-        id: 'student',
+      student: {
         name: 'Student Premium',
-        price: '€4.99',
-        period: 'a month, or €39.99 a year. 2 months free to try',
-        text: 'Everything for learning, for every space of your account and the children you manage. Free when your teacher or school verifies you.',
+        text: 'Everything for learning, for every space of your account and the children you manage.',
         points: [
           'Full history and year charts',
           'Unlimited recordings and attachments',
@@ -268,13 +278,15 @@ const en = {
           'Practice export',
         ],
         cta: 'Get Premium',
-        target: 'app',
       },
-      {
-        id: 'teacher',
+      teacherFree: {
+        name: 'Free',
+        text: 'For teaching your own students, as long as you like.',
+        points: ['Your students and their practice', 'Lessons, attendance and notes', 'Homework and feedback', 'Job openings at schools'],
+        cta: 'Get the app',
+      },
+      teacher: {
         name: 'Teacher Premium',
-        price: '€4.99',
-        period: 'a month, or €39.99 a year. 2 months free to try',
         text: 'Everything in Student Premium, plus tools for private teachers.',
         points: [
           'Free Premium for up to 40 of your students',
@@ -283,14 +295,16 @@ const en = {
           'Progress of all your students',
         ],
         cta: 'Get Teacher Premium',
-        target: 'app',
       },
-      {
-        id: 'school',
+      schoolFree: {
+        name: 'Free',
+        text: 'The basics to run your school, free for as long as you like.',
+        points: ['Your building, rooms and floor plan', 'Weekly schedule with conflict checks', 'Teachers, students and courses', 'Your listing on the map'],
+        cta: 'Claim your school',
+      },
+      school: {
         name: 'School plan',
-        price: '€49',
-        period: 'a month, or €490 a year, after 1 month free. €15 for each more branch, without VAT',
-        text: 'Plan, rooms, schedule, people and courses stay free. The School plan adds:',
+        text: 'Everything in Free, plus:',
         points: [
           'Free Premium for all your students',
           'Find a room, insights, inventory and the lobby screen',
@@ -298,13 +312,9 @@ const en = {
           'Priority on the map and your own colours',
         ],
         cta: 'Start free trial',
-        target: 'schools',
       },
-      {
-        id: 'team',
+      team: {
         name: 'School Team',
-        price: '€99',
-        period: 'a month, or €990 a year, after 1 month free. €15 for each more branch, without VAT',
         text: 'Everything in the School plan, plus Teacher Premium for your teachers:',
         points: [
           'Teacher Premium for up to 20 teachers',
@@ -313,9 +323,8 @@ const en = {
           'Choose who gets a seat, or cover new teachers by itself',
         ],
         cta: 'Start free trial',
-        target: 'schools',
       },
-    ],
+    },
     questions: ['cancel', 'cover-children', 'verified-free', 'school-teachers', 'school-trial'],
   },
 
@@ -511,7 +520,7 @@ const en = {
           {
             id: 'school-trial',
             q: 'How does the school trial work?',
-            a: 'A 1-month free trial starts when you add a payment method. We remind you before it ends. If you do not cancel, the paid plan starts and renews each month or year until you cancel.',
+            a: 'A 1-month free trial starts when you add a payment method. We remind you before it ends. If you do not cancel, the paid plan starts and renews each month, every 3 months or each year until you cancel.',
           },
           {
             id: 'who-uses',
@@ -548,7 +557,7 @@ const en = {
           {
             id: 'price',
             q: 'How much does it cost?',
-            a: 'Student Premium and Teacher Premium each cost €4.99 a month or €39.99 a year, both with 2 free months to try. The app shows the price in your currency, with VAT, before you buy. Prices can differ per country.',
+            a: 'Student Premium and Teacher Premium each cost €4.99 a month, €12.99 for 3 months or €39.99 a year, all with 2 free months to try. The app shows the price in your currency, with VAT, before you buy. Prices can differ per country.',
           },
           {
             id: 'cover-children',
@@ -636,11 +645,30 @@ const en = {
     title: 'Contact us',
     lead: 'Answers in English, Español, Nederlands, Türkçe, Русский and فارسی.',
     name: 'Your name',
+    optional: 'optional',
+    email: 'Your email',
+    emailHelp: 'We answer to this address.',
     topic: 'Topic',
-    topics: ['Help with the app', 'Family and children', 'Teaching', 'Music schools', 'Premium', 'Something else'],
+    topics: [
+      { value: 'app', label: 'Help with the app' },
+      { value: 'family', label: 'Family and children' },
+      { value: 'teaching', label: 'Teaching' },
+      { value: 'schools', label: 'Music schools' },
+      { value: 'premium', label: 'Premium' },
+      { value: 'other', label: 'Something else' },
+    ],
     message: 'Message',
-    note: 'The button opens your email app with your message. We use it only to answer you. See the Privacy Policy.',
+    messageHelp: 'At least 10 characters.',
+    note: 'We use your name, email and message only to answer you. Details in the',
     send: 'Send message',
+    sending: 'Sending...',
+    sentTitle: 'Message sent',
+    sentText: 'Thank you. We usually answer within two working days, from support@musicjourney.app.',
+    another: 'Send another message',
+    errorInvalid: 'Check your email address, and write a message of at least 10 characters.',
+    errorTooMany: 'Too many messages from your connection. Try again later.',
+    errorFailed: 'Your message could not be sent.',
+    errorFallback: 'Try again, or write to us directly:',
     otherTitle: 'Other ways',
     other: [
       { icon: 'mail', title: 'support@musicjourney.app', text: 'Help with the app and your account' },

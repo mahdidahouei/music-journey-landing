@@ -1,5 +1,5 @@
-import { Icon } from './Icon';
-import { Button } from './Button';
+import { Icon } from '../ui/Icon';
+import { Button } from '../ui/Button';
 import type { Messages } from '@/i18n/messages';
 import { links } from '@/site/links';
 
@@ -30,7 +30,7 @@ export function Split(props: {
 }) {
   return (
     <section className={props.alt ? 'section alt' : 'section'}>
-      <div className={`wrap split${props.reverse ? ' reverse' : ''}`}>
+      <div className={`wrap split reveal${props.reverse ? ' reverse' : ''}`}>
         <div>
           <p className="eyebrow">{props.eyebrow}</p>
           <h2 className="headline-l" style={{ marginTop: 8 }}>
@@ -43,7 +43,7 @@ export function Split(props: {
           {props.children}
         </div>
         <div className={props.wide ? 'preview wide' : 'preview'}>
-          <img src={props.image} alt={props.imageAlt} loading="lazy" width={props.wide ? 1144 : 640} height={props.wide ? 864 : 1340} />
+          <img src={props.image} alt={props.imageAlt} loading="lazy" decoding="async" width={props.wide ? 1144 : 640} height={props.wide ? 864 : 1340} />
         </div>
       </div>
     </section>
@@ -54,7 +54,7 @@ export function FeatureGrid({ items, cols = 'three' }: { items: { icon: string; 
   return (
     <div className={`grid ${cols}`}>
       {items.map((f) => (
-        <div className="card" key={f.title}>
+        <div className="card reveal" key={f.title}>
           <span className="bubble">
             <Icon name={f.icon} />
           </span>
@@ -81,12 +81,14 @@ export function Faq({ items, openFirst = false }: { items: Q[]; openFirst?: bool
   return (
     <div className="faq">
       {items.map((q, i) => (
-        <details key={q.id} id={q.id} open={openFirst && i === 0}>
-          <summary>
+        <details key={q.id} id={q.id} className="faq-item" data-motion="disclosure" open={openFirst && i === 0}>
+          <summary className="state">
             <span>{q.q}</span>
             <Icon name="keyboard_arrow_down" />
           </summary>
-          <p>{q.a}</p>
+          <div className="faq-answer">
+            <p>{q.a}</p>
+          </div>
         </details>
       ))}
     </div>

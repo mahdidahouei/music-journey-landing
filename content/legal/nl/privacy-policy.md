@@ -1,6 +1,6 @@
 # Privacybeleid
 
-Laatst bijgewerkt: 28 december 2026
+Laatst bijgewerkt: 29 december 2026
 
 Dit beleid legt uit welke persoonsgegevens Music Journey verzamelt, waarom, hoe lang we ze bewaren en wat je rechten zijn. We hebben het in eenvoudige woorden geschreven. Als iets niet duidelijk is, mail dan naar privacy@musicjourney.app.
 
@@ -63,7 +63,7 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 - Als je dat toestaat, gebruikt de app de locatie van je apparaat om muziekscholen bij jou in de buurt te tonen. We gebruiken die alleen om op de kaart te zoeken en bewaren geen geschiedenis van waar je bent geweest.
 
 **Communicatie**
-- E-mails die je ons stuurt en onze antwoorden.
+- E-mails en berichten via het contactformulier op onze website die je ons stuurt (je naam, e-mailadres, onderwerp en bericht), en onze antwoorden.
 - Meldingen die je stuurt over inhoud of gebruikers.
 
 **Openbare bedrijfsinformatie**

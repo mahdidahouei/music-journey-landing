@@ -1,6 +1,7 @@
-import { Button } from '../Button';
-import { Icon } from '../Icon';
-import { FeatureGrid, PageHead } from '../Blocks';
+import Link from 'next/link';
+import { Button } from '../ui/Button';
+import { Icon } from '../ui/Icon';
+import { FeatureGrid, PageHead } from '../sections/Blocks';
 import { localePath, type Locale } from '@/i18n/locales';
 import type { Messages } from '@/i18n/messages';
 import { legalHtml } from '@/lib/legal';
@@ -31,14 +32,14 @@ export function LegalIndex({ locale, t }: P) {
       {legalDocs
         .filter((d) => d.group === g)
         .map((d) => (
-          <a className="card" href={p(d.slug)} key={d.slug}>
+          <Link className="card state" href={p(d.slug)} key={d.slug}>
             <span className="bubble">
               <Icon name={docIcons[d.key]} />
             </span>
             <h3 className="title-m">{l.docs[d.key].title}</h3>
             <p className="body-m muted">{l.docs[d.key].text}</p>
             <span className="btn btn-text">{t.common.read}</span>
-          </a>
+          </Link>
         ))}
     </div>
   );
@@ -84,9 +85,9 @@ export function LegalDoc({ locale, t, slug, file }: P & { slug: string; file: st
       <ul>
         {legalDocs.map((d) => (
           <li key={d.slug}>
-            <a href={p(d.slug)} aria-current={d.slug === slug ? 'page' : undefined}>
+            <Link className="state" href={p(d.slug)} aria-current={d.slug === slug ? 'page' : undefined}>
               {t.legal.docs[d.key].title}
-            </a>
+            </Link>
           </li>
         ))}
       </ul>
@@ -104,16 +105,16 @@ export function MetronomeDoc({ locale, t, slug, file }: P & { slug: string; file
       <h2>{m.legalTitle}</h2>
       <ul>
         <li>
-          <a href={p(pagePaths.metronome)}>
+          <Link className="state" href={p(pagePaths.metronome)}>
             <Icon name="nest_clock_farsight_analog" />
             {t.common.nav.metronome}
-          </a>
+          </Link>
         </li>
         {metronomeDocs.map((d) => (
           <li key={d.slug}>
-            <a href={p(d.slug)} aria-current={d.slug === slug ? 'page' : undefined}>
+            <Link className="state" href={p(d.slug)} aria-current={d.slug === slug ? 'page' : undefined}>
               {m[d.key]}
-            </a>
+            </Link>
           </li>
         ))}
       </ul>

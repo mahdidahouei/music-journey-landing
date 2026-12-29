@@ -1,6 +1,6 @@
 # Okul Şartları
 
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 29 Aralık 2026
 
 Bu şartlar, okullarını yönetmek için Music Journey'yi kullanan müzik okulları, stüdyolar ve diğer kuruluşlar ("okullar") ile onlar adına Music Journey for Schools yönetim panelini (web tarayıcısında schools.musicjourney.app adresinde) veya Music Journey uygulamasının Okul alanını kullanan kişiler için geçerlidir. Hizmet Şartlarımızı tamamlar. Bu şartlar ile Hizmet Şartları farklılık gösterirse, okul için bu şartlar geçerlidir.
 
@@ -34,7 +34,7 @@ Bir okulu oluşturan veya sahiplenen kişi, okul adına hareket etmeye yetkili o
 - **Ücretsiz deneme:** bir ödeme yöntemi eklediğinizde 1 aylık ücretsiz deneme süresi başlar. Deneme süresi bitmeden önce size hatırlatırız. Deneme süresi bitmeden iptal etmezseniz ücretli plan başlar ve ücret otomatik olarak tahsil edilir.
 - **Öğrencilerinize ücretsiz Premium:** okulunuzun ücretli planı veya deneme süresi devam ettiği sürece, hesabı okulunuza bağlı olan ve etkin bir kaydı bulunan ya da son 30 gün içinde ders almış öğrenciler Premium'u ücretsiz alır. Bunu Ayarlar'dan kapatabilirsiniz.
 - **Öğretmenlerinize Teacher Premium (School Team planı):** School Team planıyla personel davetinizi kabul eden öğretmenler, planınızdaki koltuk sayısı kadar Teacher Premium'u ücretsiz alır. Varsayılan olarak katılan her öğretmen, tüm koltuklar dolana kadar ücretsiz bir koltuk alır; kimde koltuk olacağını Ayarlar'dan değiştirebilirsiniz. Bir öğretmen okulunuzdan ayrıldığında veya planınız sona erdiğinde, ücretsiz Teacher Premium 14 gün daha devam eder ve sonra durur.
-- Planlar, siz iptal edene kadar her ay veya her yıl otomatik olarak yenilenir. Music Journey for Schools panelinden istediğiniz zaman iptal edebilirsiniz; plan bu durumda ödenmiş dönemin sonunda sona erer.
+- Planlar, siz iptal edene kadar her ay, her 3 ayda bir veya her yıl otomatik olarak yenilenir. Music Journey for Schools panelinden istediğiniz zaman iptal edebilirsiniz; plan bu durumda ödenmiş dönemin sonunda sona erer.
 - Bir ödeme başarısız olursa tekrar deneriz ve sizi bilgilendiririz. 14 gün sonra hâlâ başarısız olursa okulu ücretsiz özelliklere geri alabiliriz. Verileriniz korunur.
 - Fiyatları en az 30 gün önceden bildirerek değiştirebiliriz. Yeni fiyat uygulanmadan önce iptal edebilirsiniz.
 - Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) plan ve ödeme yoktur.

@@ -1,6 +1,6 @@
 # Premium Abonelik Şartları
 
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 29 Aralık 2026
 
 Bu şartlar, Music Journey uygulamasında bir Premium abonelik satın aldığınızda geçerlidir. Hizmet Şartlarımızı tamamlar. Müzik okullarına yönelik planlar Okul Şartları'nda yer alır.
 
@@ -16,7 +16,7 @@ Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) Premi
 
 ## 2. Fiyat ve süre
 
-- Premium aylık veya yıllık abonelik olarak sunulur.
+- Premium aylık, 3 aylık veya yıllık abonelik olarak sunulur.
 - Uygulama, satın almadan önce KDV dahil fiyatı ve süreyi gösterir. Fiyatlar ülkeye ve para birimine göre farklılık gösterebilir.
 - Ücretsiz deneme sunarsak, uygulama bunun ne kadar sürdüğünü gösterir. Deneme süresi bitmeden iptal etmezseniz ücretli abonelik başlar.
 

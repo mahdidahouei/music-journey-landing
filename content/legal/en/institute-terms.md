@@ -1,6 +1,6 @@
 # School Terms
 
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 These terms apply to music schools, studios and other organisations ("schools") that use Music Journey to run their school, and to the people who use Music Journey for Schools (the dashboard in the web browser at schools.musicjourney.app) or the School space of the Music Journey app for them. They add to our Terms of Service. If these terms and the Terms of Service differ, these terms apply for the school.
 
@@ -34,7 +34,7 @@ The person who creates or claims a school confirms that they may act for it. The
 - **Free trial:** a 1-month free trial starts when you add a payment method. We remind you before the trial ends. If you do not cancel before the end of the trial, the paid plan starts and you are charged automatically.
 - **Free Premium for your students:** while your school has a paid plan or a trial, students whose accounts are linked to your school and who have an active enrollment or had a lesson in the last 30 days get Premium for free. You can turn this off in Settings.
 - **Teacher Premium for your teachers (School Team plan):** with the School Team plan, teachers who accepted your staff invitation get Teacher Premium for free, up to the number of seats in your plan. By default every teacher who joins gets a free seat until all seats are used; you can change who has one in Settings. When a teacher leaves your school or your plan ends, their free Teacher Premium continues for 14 more days and then stops.
-- Plans renew automatically each month or year until you cancel. You can cancel at any time in Music Journey for Schools; the plan then ends at the end of the paid period.
+- Plans renew automatically each month, 3 months or year until you cancel. You can cancel at any time in Music Journey for Schools; the plan then ends at the end of the paid period.
 - If a payment fails, we try again and tell you. If it still fails after 14 days, we may move the school back to the free features. Your data stays.
 - We may change prices with at least 30 days' notice. You can cancel before the new price applies.
 - In a free version of Music Journey (see the Terms of Service), there are no plans and no payments.

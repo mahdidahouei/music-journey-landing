@@ -1,6 +1,6 @@
 # Condiciones de la Suscripción Premium
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 29 de diciembre de 2026
 
 Estas condiciones se aplican cuando usted compra una suscripción Premium en la aplicación Music Journey. Complementan nuestras Condiciones del Servicio. Los planes para escuelas de música figuran en las Condiciones para Escuelas.
 
@@ -16,7 +16,7 @@ En una versión gratuita de Music Journey (consulte las Condiciones del Servicio
 
 ## 2. Precio y periodo
 
-- Premium está disponible como suscripción mensual o anual.
+- Premium está disponible como suscripción mensual, trimestral (3 meses) o anual.
 - La aplicación muestra el precio, con el IVA incluido, y el periodo antes de que usted compre. Los precios pueden variar según el país y la moneda.
 - Si ofrecemos una prueba gratuita, la aplicación indica cuánto dura. Si no cancela antes de que termine la prueba, comienza la suscripción de pago.
 

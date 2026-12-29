@@ -1,7 +1,8 @@
-import { Button } from '../Button';
-import { Icon } from '../Icon';
-import { Faq, findQuestions, PageHead } from '../Blocks';
-import { ContactForm } from '../ContactForm';
+import Link from 'next/link';
+import { Button } from '../ui/Button';
+import { Icon } from '../ui/Icon';
+import { Faq, findQuestions, PageHead } from '../sections/Blocks';
+import { ContactForm } from '@/features/contact/ContactForm';
 import { localePath, type Locale } from '@/i18n/locales';
 import type { Messages } from '@/i18n/messages';
 import { pagePaths } from '@/site/pages';
@@ -40,13 +41,13 @@ export function Help({ locale, t }: P) {
           </div>
           <div className="grid four">
             {h.topics.map((x) => (
-              <a className="card" key={x.id} href={`${p(pagePaths.questions)}#${x.id}`}>
+              <Link className="card state" key={x.id} href={`${p(pagePaths.questions)}#${x.id}`}>
                 <span className="bubble">
                   <Icon name={x.icon} />
                 </span>
                 <h3 className="title-m">{x.title}</h3>
                 <p className="body-m muted">{x.text}</p>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -86,7 +87,7 @@ export function Article({ locale, t }: P) {
       <div className="wrap columns">
         <article className="doc">
           <p className="body-m muted">
-            <a href={p(pagePaths.help)}>{a.breadcrumb[0]}</a> | <a href={`${p(pagePaths.questions)}#parents`}>{a.breadcrumb[1]}</a>
+            <Link href={p(pagePaths.help)}>{a.breadcrumb[0]}</Link> | <Link href={`${p(pagePaths.questions)}#parents`}>{a.breadcrumb[1]}</Link>
           </p>
           <h1 style={{ marginTop: 16 }}>{a.title}</h1>
           <p className="body-m muted">{a.updated}</p>
@@ -104,22 +105,22 @@ export function Article({ locale, t }: P) {
           </h2>
           <ul className="links">
             <li>
-              <a href={`${p(pagePaths.questions)}#child-no-email`}>
+              <Link className="state" href={`${p(pagePaths.questions)}#child-no-email`}>
                 <span>{a.relatedLinks.childView}</span>
                 <Icon name="chevron_right" flip />
-              </a>
+              </Link>
             </li>
             <li>
-              <a href={`${p(pagePaths.questions)}#second-parent`}>
+              <Link className="state" href={`${p(pagePaths.questions)}#second-parent`}>
                 <span>{a.relatedLinks.guardian}</span>
                 <Icon name="chevron_right" flip />
-              </a>
+              </Link>
             </li>
             <li>
-              <a href={p('children')}>
+              <Link className="state" href={p('children')}>
                 <span>{a.relatedLinks.legal}</span>
                 <Icon name="chevron_right" flip />
-              </a>
+              </Link>
             </li>
           </ul>
         </aside>
@@ -140,7 +141,7 @@ export function Questions({ locale, t }: P) {
             <ul>
               {q.groups.map((g) => (
                 <li key={g.id}>
-                  <a href={`#${g.id}`}>
+                  <a className="state" href={`#${g.id}`}>
                     <Icon name={g.icon} />
                     {g.title}
                   </a>
@@ -175,7 +176,7 @@ export function Contact({ locale, t }: P) {
       <PageHead eyebrow={c.eyebrow} title={c.title} lead={c.lead} />
       <section className="section" style={{ paddingTop: 8 }}>
         <div className="wrap columns">
-          <ContactForm t={t} privacyHref={localePath(locale, 'privacy')} />
+          <ContactForm t={t} locale={locale} privacyHref={localePath(locale, 'privacy')} />
           <div>
             <h2 className="title-l" style={{ marginBottom: 8 }}>
               {c.otherTitle}

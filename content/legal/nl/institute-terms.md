@@ -1,6 +1,6 @@
 # Voorwaarden voor scholen
 
-Laatst bijgewerkt: 28 december 2026
+Laatst bijgewerkt: 29 december 2026
 
 Deze voorwaarden gelden voor muziekscholen, studio's en andere organisaties ("scholen") die Music Journey gebruiken om hun school te runnen, en voor de personen die namens hen Music Journey for Schools (het dashboard in de webbrowser op schools.musicjourney.app) of de ruimte School in de Music Journey-app gebruiken. Ze zijn een aanvulling op onze Gebruiksvoorwaarden. Als deze voorwaarden en de Gebruiksvoorwaarden van elkaar afwijken, gelden voor de school deze voorwaarden.
 
@@ -34,7 +34,7 @@ De persoon die een school aanmaakt of claimt, bevestigt namens de school te moge
 - **Gratis proefperiode:** een gratis proefperiode van 1 maand begint wanneer u een betaalmethode toevoegt. We herinneren u eraan voordat de proefperiode afloopt. Als u niet opzegt voor het einde van de proefperiode, begint het betaalde abonnement en wordt het bedrag automatisch in rekening gebracht.
 - **Gratis Premium voor uw leerlingen:** zolang uw school een betaald abonnement of een proefperiode heeft, krijgen leerlingen van wie het account aan uw school is gekoppeld en die een actieve inschrijving hebben of in de laatste 30 dagen les hadden, gratis Premium. U kunt dit uitzetten in Instellingen.
 - **Teacher Premium voor uw docenten (School Team-abonnement):** met het School Team-abonnement krijgen docenten die uw uitnodiging als medewerker hebben geaccepteerd gratis Teacher Premium, tot het aantal plaatsen in uw abonnement. Standaard krijgt elke docent die erbij komt een gratis plaats tot alle plaatsen gebruikt zijn; u kunt in Instellingen wijzigen wie er een heeft. Als een docent uw school verlaat of uw abonnement eindigt, loopt het gratis Teacher Premium nog 14 dagen door en stopt het daarna.
-- Abonnementen worden elke maand of elk jaar automatisch verlengd tot u opzegt. U kunt op elk moment opzeggen in Music Journey for Schools; het abonnement eindigt dan aan het einde van de betaalde periode.
+- Abonnementen worden elke maand, elke 3 maanden of elk jaar automatisch verlengd tot u opzegt. U kunt op elk moment opzeggen in Music Journey for Schools; het abonnement eindigt dan aan het einde van de betaalde periode.
 - Als een betaling mislukt, proberen we het opnieuw en laten we het u weten. Als de betaling na 14 dagen nog steeds niet is gelukt, kunnen we de school terugzetten naar de gratis functies. Uw gegevens blijven bewaard.
 - We kunnen prijzen wijzigen met een aankondiging van minstens 30 dagen. U kunt opzeggen voordat de nieuwe prijs ingaat.
 - In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) zijn er geen abonnementen en geen betalingen.

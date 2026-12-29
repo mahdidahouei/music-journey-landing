@@ -1,6 +1,6 @@
 # Voorwaarden Premium-abonnement
 
-Laatst bijgewerkt: 28 december 2026
+Laatst bijgewerkt: 29 december 2026
 
 Deze voorwaarden gelden als je een Premium-abonnement koopt in de Music Journey-app. Ze zijn een aanvulling op onze Gebruiksvoorwaarden. Abonnementen voor muziekscholen staan in de Voorwaarden voor scholen.
 
@@ -16,7 +16,7 @@ In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) is er geen P
 
 ## 2. Prijs en periode
 
-- Premium is beschikbaar als maandabonnement of jaarabonnement.
+- Premium is beschikbaar als maandabonnement, abonnement voor 3 maanden of jaarabonnement.
 - De app toont de prijs, inclusief btw, en de periode voordat je koopt. Prijzen kunnen per land en valuta verschillen.
 - Als we een gratis proefperiode aanbieden, laat de app zien hoe lang die duurt. Als je niet opzegt voordat de proefperiode afloopt, begint het betaalde abonnement.
 

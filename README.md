@@ -29,9 +29,22 @@ npm run sync:legal   # copy ../legal (main repo, the source of truth) into conte
   `npm run sync:legal`, commit both.
 - Links to the stores and the Schools dashboard are in `src/site/links.ts`. `null` shows
   "Coming soon"; set the address when a product goes live.
-- No cookies, no analytics, no requests to other sites (fonts and icons are built in).
-  The chosen language is kept in `localStorage` only.
-- The contact form opens the visitor's email app (no server).
+- Code layout: `src/app` (route, layout, sitemap, robots), `src/components/{ui,layout,sections,pages}`,
+  `src/features/{pricing,contact}` (each with its own CSS module), `src/styles` (Material 3 tokens,
+  base, shared components), `src/lib` (formatting, motion).
+- Everything is rendered on the server at build time. Client code is small: `Interactions` (one
+  delegated listener that animates every menu, the drawer and the questions), the pricing tabs and
+  the contact form. Internal links use `next/link`; language links are full page loads so the
+  browser can play the language flip.
+- Motion follows Material 3 tokens (`src/styles/tokens.css`). Switching between a left-to-right and
+  a right-to-left language turns the page over like a card, the same spring and duration as the
+  Metronome app (`src/lib/motion/flip.ts`, cross-document view transitions; browsers without them
+  just load the page).
+- Prices: `src/features/pricing/plans.ts`, the launch values of `premium.md` section 3.
+- No cookies, no analytics, no requests to other sites except our own API for the contact form
+  (fonts and icons are built in). The chosen language is kept in `localStorage` only.
+- The contact form posts to `https://api.musicjourney.app/api/v1/contact`, which mails support.
+  Try it against a local server with `NEXT_PUBLIC_API_URL=http://localhost:3001 npm run dev`.
 - Old landing page: `archive/old-landing/` and the git tag `old-landing-2026`.
 
 ## Deploy

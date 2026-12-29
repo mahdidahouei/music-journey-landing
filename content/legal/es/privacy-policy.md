@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 29 de diciembre de 2026
 
 Esta política explica qué datos personales recopila Music Journey, por qué, durante cuánto tiempo los conservamos y cuáles son sus derechos. La hemos redactado con palabras sencillas. Si algo no está claro, escriba a privacy@musicjourney.app.
 
@@ -63,7 +63,7 @@ Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en
 - Si usted lo permite, la aplicación utiliza la ubicación de su dispositivo para mostrar escuelas de música cercanas. Solo la utilizamos para buscar en el mapa y no guardamos un historial de los lugares en los que ha estado.
 
 **Comunicación**
-- Los correos electrónicos que nos envía y nuestras respuestas.
+- Los correos electrónicos y los mensajes del formulario de contacto de nuestro sitio web que nos envía (su nombre, dirección de correo electrónico, tema y mensaje), y nuestras respuestas.
 - Las denuncias que envía sobre contenidos o usuarios.
 
 **Información comercial pública**

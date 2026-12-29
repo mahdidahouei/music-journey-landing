@@ -1,0 +1,53 @@
+/* Material 3 outlined text fields with a floating label. The label floats when the field has focus
+   or a value (`placeholder=" "` makes :placeholder-shown mean "empty"). */
+
+.form { display: grid; gap: 20px; }
+
+.field { position: relative; display: grid; --field-bg: var(--surface); }
+.field input, .field select, .field textarea {
+  font: inherit; color: var(--on-surface); background: transparent; width: 100%;
+  border: 1px solid var(--outline); border-radius: var(--radius-xs); padding: 16px; min-height: 56px;
+  transition: border-color var(--motion-short) var(--ease-standard), box-shadow var(--motion-short) var(--ease-standard);
+}
+.field textarea { min-height: 168px; resize: vertical; }
+@media (hover: hover) {
+  .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--on-surface); }
+}
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
+.field input:user-invalid, .field textarea:user-invalid { border-color: var(--error); box-shadow: inset 0 0 0 1px var(--error); }
+
+.field label {
+  position: absolute; inset-inline-start: 12px; top: 16px; padding: 0 4px; max-width: calc(100% - 24px);
+  color: var(--on-surface-variant); background: var(--field-bg); pointer-events: none; transform-origin: left top;
+  font-size: 16px; line-height: 24px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transition: transform var(--motion-medium) var(--ease-standard), color var(--motion-short) var(--ease-standard);
+}
+html[dir='rtl'] .field label { transform-origin: right top; }
+.field :is(input, textarea):not(:placeholder-shown) + label,
+.field :is(input, textarea, select):focus + label,
+.select label { transform: translateY(-28px) scale(0.75); }
+.field :is(input, textarea, select):focus + label { color: var(--primary); }
+.field :is(input, textarea):user-invalid + label { color: var(--error); }
+.optional { color: var(--on-surface-variant); font-weight: 400; }
+
+.select select { appearance: none; padding-inline-end: 48px; cursor: pointer; }
+.arrow { position: absolute; inset-inline-end: 12px; top: 16px; width: 24px; height: 24px; fill: var(--on-surface-variant); pointer-events: none; }
+
+.help { margin: 4px 16px 0; font-size: 12px; line-height: 16px; color: var(--on-surface-variant); }
+
+.trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.error { display: grid; gap: 4px; padding: 16px; border-radius: var(--radius-m); background: var(--error-container); color: var(--on-error-container); animation: in var(--motion-medium) var(--ease-emphasized-decelerate); }
+.error a { color: inherit; font-weight: 600; }
+
+.sent { display: grid; justify-items: start; gap: 12px; padding: 32px; border-radius: var(--radius-l); background: var(--success-container); color: var(--on-success-container); animation: in var(--motion-long) var(--ease-emphasized-decelerate); }
+.sent svg { width: 48px; height: 48px; fill: currentColor; }
+.sent :global(.muted) { color: inherit; }
+.sent :global(.btn) { margin-top: 8px; color: inherit; border-color: currentColor; }
+
+@keyframes in {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+.spinner { width: 18px; height: 18px; border-radius: 50%; border: 2px solid currentColor; border-inline-end-color: transparent; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

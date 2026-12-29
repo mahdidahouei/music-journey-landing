@@ -241,25 +241,35 @@ const tr: Messages = {
   pricing: {
     eyebrow: "Fiyatlar",
     title: "Başlamak ücretsiz, daha fazlası için Premium",
-    lead: "Fiyatlar euro cinsindendir. Uygulamada satın almadan önce fiyatı kendi para biriminizde görürsünüz. Premium siz iptal edene kadar yenilenir; Premium Abonelik Şartları'na bakın.",
+    lead: "Planlarınızı görmek için kim olduğunuzu seçin. Fiyatlar euro cinsindendir; uygulama satın almadan önce fiyatı kendi para biriminizde gösterir.",
+    audienceLabel: "Planlar",
+    audiences: { students: "Öğrenciler ve veliler", teachers: "Öğretmenler", schools: "Okullar" },
+    periodLabel: "Ödeme dönemi",
+    periods: { month: "Aylık", quarter: "3 aylık", year: "Yıllık" },
+    per: { month: "aylık", quarter: "3 ay için", year: "yıllık" },
+    perMonth: "aylık {price}",
+    save: "%{n} tasarruf",
+    saveUpTo: "en fazla %{n} indirim",
+    forever: "süresiz",
     mostChosen: "En çok tercih edilen",
-    plans: [
-      {
-        id: "free",
+    trialPeople: "2 ay ücretsiz deneme. Siz iptal edene kadar yenilenir.",
+    trialSchools: "Kart eklediğinizde 1 ay ücretsiz. KDV hariç.",
+    extraBranch: "Her ek şube için aynı dönem için {price}.",
+    terms: "Premium Abonelik Şartları",
+    schoolTerms: "Okul Şartları",
+    termsNote: "Abonelikler siz iptal edene kadar her dönemin sonunda yenilenir. Ayrıntılar için:",
+    verifiedTitle: "Bir öğretmen veya okulla mı öğreniyorsunuz?",
+    verifiedText: "Öğretmeninizin Teacher Premium'u veya okulunuzun ücretli bir planı varsa, sizi doğrulayabilirler ve Premium'u ücretsiz alırsınız.",
+    plans: {
+      free: {
         name: "Ücretsiz",
-        price: "€0",
-        period: "süresiz",
         text: "Tek başınıza ve bir okulla öğrenmek için.",
         points: ["Çalışma zamanlayıcısı ve günlüğü", "Metronom", "Haritada okul bulma", "Okulunuz veya öğretmeninizle dersler"],
         cta: "Uygulamayı indirin",
-        target: "app",
       },
-      {
-        id: "student",
+      student: {
         name: "Student Premium",
-        price: "€4,99",
-        period: "aylık, veya yıllık €39,99. 2 ay ücretsiz deneme",
-        text: "Öğrenmek için her şey; hesabınızın tüm alanları ve yönettiğiniz çocuklar için. Öğretmeniniz veya okulunuz sizi doğruladığında ücretsiz.",
+        text: "Öğrenmek için her şey; hesabınızın tüm alanları ve yönettiğiniz çocuklar için.",
         points: [
           "Tüm geçmiş ve yıllık grafikler",
           "Sınırsız kayıt ve ek",
@@ -267,13 +277,15 @@ const tr: Messages = {
           "Çalışma geçmişini dışa aktarma",
         ],
         cta: "Premium'u alın",
-        target: "app",
       },
-      {
-        id: "teacher",
+      teacherFree: {
+        name: "Ücretsiz",
+        text: "Kendi öğrencilerinize ders vermek için, istediğiniz kadar.",
+        points: ["Öğrencileriniz ve çalışmaları", "Dersler, yoklama ve notlar", "Ödev ve geri bildirim", "Okullardaki iş ilanları"],
+        cta: "Uygulamayı indirin",
+      },
+      teacher: {
         name: "Teacher Premium",
-        price: "€4,99",
-        period: "aylık, veya yıllık €39,99. 2 ay ücretsiz deneme",
         text: "Student Premium'daki her şey, artı özel ders veren öğretmenler için araçlar.",
         points: [
           "40 öğrencinize kadar ücretsiz Premium",
@@ -282,14 +294,16 @@ const tr: Messages = {
           "Tüm öğrencilerinizin ilerlemesi",
         ],
         cta: "Teacher Premium'u alın",
-        target: "app",
       },
-      {
-        id: "school",
+      schoolFree: {
+        name: "Ücretsiz",
+        text: "Okulunuzu yönetmek için temel araçlar, istediğiniz kadar ücretsiz.",
+        points: ["Binanız, odalarınız ve kat planınız", "Çakışma kontrollü haftalık ders programı", "Öğretmenler, öğrenciler ve kurslar", "Haritadaki kaydınız"],
+        cta: "Okulunuzu sahiplenin",
+      },
+      school: {
         name: "School plan",
-        price: "€49",
-        period: "aylık, veya yıllık €490, 1 ay ücretsiz denemeden sonra. Her ek şube için €15, KDV hariç",
-        text: "Plan, odalar, ders programı, kişiler ve kurslar ücretsiz kalır. School plan şunları ekler:",
+        text: "Ücretsiz plandaki her şey, artı:",
         points: [
           "Tüm öğrencileriniz için ücretsiz Premium",
           "Oda bulma, analizler, envanter ve lobi ekranı",
@@ -297,13 +311,9 @@ const tr: Messages = {
           "Haritada öncelik ve kendi renkleriniz",
         ],
         cta: "Ücretsiz denemeyi başlatın",
-        target: "schools",
       },
-      {
-        id: "team",
+      team: {
         name: "School Team",
-        price: "€99",
-        period: "aylık, veya yıllık €990, 1 ay ücretsiz denemeden sonra. Her ek şube için €15, KDV hariç",
         text: "School plan'daki her şey, artı öğretmenleriniz için Teacher Premium:",
         points: [
           "20 öğretmene kadar Teacher Premium",
@@ -312,9 +322,8 @@ const tr: Messages = {
           "Kimin koltuk alacağını seçin veya yeni öğretmenleri otomatik kapsayın",
         ],
         cta: "Ücretsiz denemeyi başlatın",
-        target: "schools",
       },
-    ],
+    },
     questions: ["cancel", "cover-children", "verified-free", "school-teachers", "school-trial"],
   },
 
@@ -510,7 +519,7 @@ const tr: Messages = {
           {
             id: "school-trial",
             q: "Okul denemesi nasıl çalışır?",
-            a: "Bir ödeme yöntemi eklediğinizde 1 aylık ücretsiz deneme başlar. Bitmeden önce size hatırlatırız. İptal etmezseniz ücretli plan başlar ve siz iptal edene kadar her ay veya her yıl yenilenir.",
+            a: "Bir ödeme yöntemi eklediğinizde 1 aylık ücretsiz deneme başlar. Bitmeden önce size hatırlatırız. İptal etmezseniz ücretli plan başlar ve siz iptal edene kadar her ay, her 3 ayda bir veya her yıl yenilenir.",
           },
           {
             id: "who-uses",
@@ -547,7 +556,7 @@ const tr: Messages = {
           {
             id: "price",
             q: "Ne kadar tutar?",
-            a: "Student Premium ve Teacher Premium'un her biri aylık €4,99 veya yıllık €39,99; ikisinde de 2 ay ücretsiz deneme vardır. Uygulama, satın almadan önce fiyatı kendi para biriminizde, KDV dahil gösterir. Fiyatlar ülkeye göre değişebilir.",
+            a: "Student Premium ve Teacher Premium'un her biri aylık €4,99, 3 aylık €12,99 veya yıllık €39,99; hepsinde 2 ay ücretsiz deneme vardır. Uygulama, satın almadan önce fiyatı kendi para biriminizde, KDV dahil gösterir. Fiyatlar ülkeye göre değişebilir.",
           },
           {
             id: "cover-children",
@@ -635,11 +644,30 @@ const tr: Messages = {
     title: "Bize ulaşın",
     lead: "English, Español, Nederlands, Türkçe, Русский ve فارسی dillerinde cevap veriyoruz.",
     name: "Adınız",
+    optional: "isteğe bağlı",
+    email: "E-posta adresiniz",
+    emailHelp: "Bu adrese cevap veririz.",
     topic: "Konu",
-    topics: ["Uygulamayla ilgili yardım", "Aile ve çocuklar", "Öğretmenlik", "Müzik okulları", "Premium", "Başka bir konu"],
+    topics: [
+      { value: "app", label: "Uygulamayla ilgili yardım" },
+      { value: "family", label: "Aile ve çocuklar" },
+      { value: "teaching", label: "Öğretmenlik" },
+      { value: "schools", label: "Müzik okulları" },
+      { value: "premium", label: "Premium" },
+      { value: "other", label: "Başka bir konu" },
+    ],
     message: "Mesaj",
-    note: "Düğme, mesajınızla birlikte e-posta uygulamanızı açar. Bunu yalnızca size cevap vermek için kullanırız. Gizlilik Politikası'na bakın.",
+    messageHelp: "En az 10 karakter.",
+    note: "Adınızı, e-postanızı ve mesajınızı yalnızca size cevap vermek için kullanırız. Ayrıntılar:",
     send: "Mesajı gönder",
+    sending: "Gönderiliyor...",
+    sentTitle: "Mesaj gönderildi",
+    sentText: "Teşekkürler. Genellikle iki iş günü içinde support@musicjourney.app adresinden cevap veririz.",
+    another: "Başka bir mesaj gönderin",
+    errorInvalid: "E-posta adresinizi kontrol edin ve en az 10 karakterlik bir mesaj yazın.",
+    errorTooMany: "Bağlantınızdan çok fazla mesaj gönderildi. Daha sonra tekrar deneyin.",
+    errorFailed: "Mesajınız gönderilemedi.",
+    errorFallback: "Tekrar deneyin veya bize doğrudan yazın:",
     otherTitle: "Diğer yollar",
     other: [
       { icon: "mail", title: "support@musicjourney.app", text: "Uygulama ve hesabınızla ilgili yardım" },

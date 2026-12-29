@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { Header } from '@/components/Header';
-import { Footer } from '@/components/Footer';
 import { Contact, Help, Article, Questions } from '@/components/pages/Help';
 import { LegalDoc, LegalIndex, Metronome, MetronomeDoc } from '@/components/pages/Legal';
-import { GetApp, Home, NotFound, Pricing, Schools, Students, Teachers } from '@/components/pages/Marketing';
+import { GetApp, Home, NotFound, Schools, Students, Teachers } from '@/components/pages/Marketing';
+import { Pricing } from '@/features/pricing/Pricing';
 import { localePath, locales } from '@/i18n/locales';
 import { messages, type Messages } from '@/i18n/messages';
 import { legalHtml } from '@/lib/legal';
@@ -95,11 +94,5 @@ export default async function Page({ params }: Params) {
     };
     body = pages[r.route.key](props);
   }
-  return (
-    <>
-      <Header locale={r.locale} path={r.path} t={t} />
-      <main id="main">{body}</main>
-      <Footer locale={r.locale} path={r.path} t={t} />
-    </>
-  );
+  return body;
 }

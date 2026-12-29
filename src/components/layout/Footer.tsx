@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Lockup } from './Lockup';
 import { LanguageMenu } from './LanguageMenu';
 import { localePath, type Locale } from '@/i18n/locales';
@@ -19,20 +20,20 @@ export function Footer({ locale, path, t }: { locale: Locale; path: string; t: M
           <nav aria-label={f.product}>
             <h2>{f.product}</h2>
             <ul>
-              <li><a href={p(pagePaths.students)}>{n.students}</a></li>
-              <li><a href={p(pagePaths.teachers)}>{n.teachers}</a></li>
-              <li><a href={p(pagePaths.schools)}>{n.schools}</a></li>
-              <li><a href={p(pagePaths.pricing)}>{n.pricing}</a></li>
-              <li><a href={p(pagePaths.metronome)}>{n.metronome}</a></li>
-              <li><a href={p(pagePaths.getApp)}>{t.common.getTheApp}</a></li>
+              <li><Link href={p(pagePaths.students)}>{n.students}</Link></li>
+              <li><Link href={p(pagePaths.teachers)}>{n.teachers}</Link></li>
+              <li><Link href={p(pagePaths.schools)}>{n.schools}</Link></li>
+              <li><Link href={p(pagePaths.pricing)}>{n.pricing}</Link></li>
+              <li><Link href={p(pagePaths.metronome)}>{n.metronome}</Link></li>
+              <li><Link href={p(pagePaths.getApp)}>{t.common.getTheApp}</Link></li>
             </ul>
           </nav>
           <nav aria-label={f.help}>
             <h2>{f.help}</h2>
             <ul>
-              <li><a href={p(pagePaths.help)}>{f.helpCentre}</a></li>
-              <li><a href={p(pagePaths.questions)}>{f.questions}</a></li>
-              <li><a href={p(pagePaths.contact)}>{f.contact}</a></li>
+              <li><Link href={p(pagePaths.help)}>{f.helpCentre}</Link></li>
+              <li><Link href={p(pagePaths.questions)}>{f.questions}</Link></li>
+              <li><Link href={p(pagePaths.contact)}>{f.contact}</Link></li>
             </ul>
           </nav>
           <nav aria-label={f.legal}>
@@ -40,7 +41,7 @@ export function Footer({ locale, path, t }: { locale: Locale; path: string; t: M
             <ul>
               {legalDocs.map((d) => (
                 <li key={d.slug}>
-                  <a href={p(d.slug)}>{t.legal.docs[d.key].title}</a>
+                  <Link href={p(d.slug)}>{t.legal.docs[d.key].title}</Link>
                 </li>
               ))}
             </ul>
@@ -48,7 +49,7 @@ export function Footer({ locale, path, t }: { locale: Locale; path: string; t: M
         </div>
         <div className="footer-bottom">
           <span>{f.copyright}</span>
-          <LanguageMenu locale={locale} path={path} t={t} />
+          <LanguageMenu locale={locale} path={path} t={t} placement="top" />
         </div>
       </div>
     </footer>
