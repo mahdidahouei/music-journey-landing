@@ -272,8 +272,8 @@ const tr: Messages = {
       {
         id: "teacher",
         name: "Teacher Premium",
-        price: "€9,99",
-        period: "aylık, veya yıllık €89,99. 2 ay ücretsiz deneme",
+        price: "€4,99",
+        period: "aylık, veya yıllık €39,99. 2 ay ücretsiz deneme",
         text: "Student Premium'daki her şey, artı özel ders veren öğretmenler için araçlar.",
         points: [
           "40 öğrencinize kadar ücretsiz Premium",
@@ -547,7 +547,7 @@ const tr: Messages = {
           {
             id: "price",
             q: "Ne kadar tutar?",
-            a: "Student Premium aylık €4,99 veya yıllık €39,99, Teacher Premium aylık €9,99 veya yıllık €89,99; ikisinde de 2 ay ücretsiz deneme vardır. Uygulama, satın almadan önce fiyatı kendi para biriminizde, KDV dahil gösterir. Fiyatlar ülkeye göre değişebilir.",
+            a: "Student Premium ve Teacher Premium'un her biri aylık €4,99 veya yıllık €39,99; ikisinde de 2 ay ücretsiz deneme vardır. Uygulama, satın almadan önce fiyatı kendi para biriminizde, KDV dahil gösterir. Fiyatlar ülkeye göre değişebilir.",
           },
           {
             id: "cover-children",

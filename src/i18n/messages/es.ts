@@ -272,8 +272,8 @@ const es: Messages = {
       {
         id: 'teacher',
         name: 'Teacher Premium',
-        price: '€9,99',
-        period: 'al mes, o €89,99 al año. 2 meses gratis de prueba',
+        price: '€4,99',
+        period: 'al mes, o €39,99 al año. 2 meses gratis de prueba',
         text: 'Todo lo de Student Premium, más herramientas para profesores particulares.',
         points: [
           'Premium gratis para hasta 40 de sus alumnos',
@@ -547,7 +547,7 @@ const es: Messages = {
           {
             id: 'price',
             q: '¿Cuánto cuesta?',
-            a: 'Student Premium cuesta €4,99 al mes o €39,99 al año, y Teacher Premium €9,99 al mes o €89,99 al año, ambos con 2 meses gratis de prueba. La app muestra el precio en su moneda, con IVA, antes de comprar. Los precios pueden variar según el país.',
+            a: 'Student Premium y Teacher Premium cuestan cada uno €4,99 al mes o €39,99 al año, ambos con 2 meses gratis de prueba. La app muestra el precio en su moneda, con IVA, antes de comprar. Los precios pueden variar según el país.',
           },
           {
             id: 'cover-children',

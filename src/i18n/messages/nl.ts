@@ -272,8 +272,8 @@ const nl: Messages = {
       {
         id: 'teacher',
         name: 'Teacher Premium',
-        price: '€9,99',
-        period: 'per maand, of €89,99 per jaar. 2 maanden gratis proberen',
+        price: '€4,99',
+        period: 'per maand, of €39,99 per jaar. 2 maanden gratis proberen',
         text: 'Alles uit Student Premium, plus hulpmiddelen voor privédocenten.',
         points: [
           'Gratis Premium voor maximaal 40 van je leerlingen',
@@ -547,7 +547,7 @@ const nl: Messages = {
           {
             id: 'price',
             q: 'Wat kost het?',
-            a: 'Student Premium kost €4,99 per maand of €39,99 per jaar, Teacher Premium €9,99 per maand of €89,99 per jaar, allebei met 2 gratis maanden om te proberen. De app toont de prijs in je eigen valuta, inclusief btw, voordat je koopt. Prijzen kunnen per land verschillen.',
+            a: 'Student Premium en Teacher Premium kosten elk €4,99 per maand of €39,99 per jaar, allebei met 2 gratis maanden om te proberen. De app toont de prijs in je eigen valuta, inclusief btw, voordat je koopt. Prijzen kunnen per land verschillen.',
           },
           {
             id: 'cover-children',

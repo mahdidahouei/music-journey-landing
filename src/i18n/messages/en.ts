@@ -273,8 +273,8 @@ const en = {
       {
         id: 'teacher',
         name: 'Teacher Premium',
-        price: '€9.99',
-        period: 'a month, or €89.99 a year. 2 months free to try',
+        price: '€4.99',
+        period: 'a month, or €39.99 a year. 2 months free to try',
         text: 'Everything in Student Premium, plus tools for private teachers.',
         points: [
           'Free Premium for up to 40 of your students',
@@ -548,7 +548,7 @@ const en = {
           {
             id: 'price',
             q: 'How much does it cost?',
-            a: 'Student Premium is €4.99 a month or €39.99 a year, Teacher Premium €9.99 a month or €89.99 a year, both with 2 free months to try. The app shows the price in your currency, with VAT, before you buy. Prices can differ per country.',
+            a: 'Student Premium and Teacher Premium each cost €4.99 a month or €39.99 a year, both with 2 free months to try. The app shows the price in your currency, with VAT, before you buy. Prices can differ per country.',
           },
           {
             id: 'cover-children',
