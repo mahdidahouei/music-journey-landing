@@ -52,3 +52,12 @@ npm run sync:legal   # copy ../legal (main repo, the source of truth) into conte
 Every push to `main` builds and deploys with GitHub Actions (`.github/workflows/deploy.yml`).
 One-time setting: repository Settings, Pages, Source = "GitHub Actions". The custom domain comes
 from `public/CNAME`.
+
+## To do
+
+- App links of the Music Journey app (decided 2026-12-29, `backend/docs/hosting.md` in the main
+  repo): with the Flutter sign-in work, add `public/.well-known/apple-app-site-association` and
+  `public/.well-known/assetlinks.json` that list only `/open/*` paths (app id `app.musicjourney`),
+  and an `/open/...` fallback page: "Open in the app", Google Play and App Store buttons, and for
+  school staff a link to the dashboard. Every other page stays in the browser. Check after the
+  first deploy that `/.well-known/` is served (Actions deploys skip Jekyll, so dot folders should be).
