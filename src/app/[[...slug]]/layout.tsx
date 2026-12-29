@@ -41,6 +41,8 @@ export default async function RootLayout({ children, params }: Props) {
     <html lang={r.locale} dir={isRtl(r.locale) ? 'rtl' : 'ltr'} className={`${manrope.variable} ${vazirmatn.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: pageScript }} />
+        {/* Paint once the page is parsed, so a language switch can open at the same scroll. */}
+        <link rel="expect" href="#site-end" blocking="render" />
         <style dangerouslySetInnerHTML={{ __html: transitions }} />
       </head>
       <body>

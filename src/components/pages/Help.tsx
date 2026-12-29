@@ -53,17 +53,17 @@ export function Help({ locale, t }: P) {
         </div>
       </section>
       <section className="section">
-        <div className="wrap" style={{ maxWidth: 860 }}>
+        <div className="wrap">
           <div className="section-head">
             <h2 className="headline-s">{h.popularTitle}</h2>
           </div>
           <ul className="links">
             {popular.map((q) => (
               <li key={q.id}>
-                <a href={q.id === 'child-approval' ? p(pagePaths.article) : `${p(pagePaths.questions)}#${q.id}`}>
+                <Link className="state" href={q.id === 'child-approval' ? p(pagePaths.article) : `${p(pagePaths.questions)}#${q.id}`}>
                   <span>{q.q}</span>
                   <Icon name="chevron_right" flip />
-                </a>
+                </Link>
               </li>
             ))}
           </ul>

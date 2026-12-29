@@ -57,35 +57,51 @@
   .drawer { display: none; }
 }
 
-/* Menus (Material 3 menu). A <details> works without script; the Interactions component adds
-   the open and close motion, outside click and Escape. */
+/* Menus (Material 3 menu). The button toggles `data-open` on the container (Interactions
+   component); the panel grows from its edge and fades. Opening is a little slower than closing,
+   as in Material 3 (enter decelerates, exit accelerates). */
 .menu { position: relative; }
-.menu > summary { list-style: none; }
-.menu > summary::-webkit-details-marker { display: none; }
-.menu > summary .chevron { width: 18px; height: 18px; transition: transform var(--motion-medium) var(--ease-standard); }
-.menu[open] > summary .chevron { transform: rotate(180deg); }
+.chevron { width: 18px !important; height: 18px !important; transition: transform var(--motion-medium) var(--ease-standard); }
+[data-open] > [data-toggle] .chevron { transform: rotate(180deg); }
 .menu-panel {
   position: absolute; inset-inline-end: 0; top: calc(100% + 4px); min-width: 240px; z-index: 30;
   background: var(--surface-container); color: var(--on-surface); border-radius: var(--radius-xs);
   padding: 8px 0; box-shadow: var(--elevation-2); transform-origin: top;
+  opacity: 0; visibility: hidden; transform: scaleY(0.6);
+  transition: opacity var(--motion-short) var(--ease-standard-accelerate), transform var(--motion-short) var(--ease-emphasized-accelerate), visibility 0s linear var(--motion-short);
+}
+.menu[data-open] .menu-panel {
+  opacity: 1; visibility: visible; transform: none;
+  transition: opacity var(--motion-short) var(--ease-standard-decelerate), transform var(--motion-medium) var(--ease-emphasized-decelerate), visibility 0s;
 }
 .menu[data-placement='top'] .menu-panel { top: auto; bottom: calc(100% + 4px); transform-origin: bottom; }
+/* The items fade in one after another, inside the growing panel. */
+.menu-panel a, .menu-panel .note { opacity: 0; transition: opacity var(--motion-short) var(--ease-standard), background-color var(--motion-short) var(--ease-standard); }
+.menu[data-open] .menu-panel a, .menu[data-open] .menu-panel .note { opacity: 1; transition-delay: calc(30ms + var(--i, 6) * 18ms), 0s; }
 .menu-panel a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 8px 12px 8px 16px; color: var(--on-surface); text-decoration: none; font-size: 14px; }
 .menu-panel a[aria-current='true'] { background: var(--secondary-container); color: var(--on-secondary-container); }
 .menu-panel a small { color: var(--on-surface-variant); font-size: 12px; margin-inline-start: 8px; }
 .menu-panel a[aria-current='true'] small { color: inherit; }
-.menu-panel .note { padding: 8px 16px 4px; font-size: 12px; line-height: 16px; color: var(--on-surface-variant); max-width: 280px; border-top: 1px solid var(--outline-variant); margin-top: 8px; padding-top: 12px; }
+.menu-panel .note { padding: 12px 16px 4px; font-size: 12px; line-height: 16px; color: var(--on-surface-variant); max-width: 280px; border-top: 1px solid var(--outline-variant); margin-top: 8px; }
 
-/* Navigation drawer (modal, Material 3) */
-.drawer > summary { list-style: none; }
-.drawer > summary::-webkit-details-marker { display: none; }
-.drawer-scrim { position: fixed; inset: 0; background: color-mix(in srgb, var(--scrim) 32%, transparent); z-index: 25; }
+/* Navigation drawer (modal, Material 3): slides in from the start edge over a fading scrim. */
+.drawer-scrim {
+  position: fixed; inset: 0; z-index: 25; background: color-mix(in srgb, var(--scrim) 32%, transparent);
+  opacity: 0; visibility: hidden; transition: opacity var(--motion-medium) var(--ease-standard), visibility 0s linear var(--motion-medium);
+}
 .drawer-panel {
   position: fixed; top: 0; bottom: 0; inset-inline-start: 0; z-index: 30; width: min(360px, 86vw);
   display: flex; flex-direction: column; gap: 2px; padding: 12px; overflow-y: auto;
   background: var(--surface-low); border-start-end-radius: var(--radius-l); border-end-end-radius: var(--radius-l);
+  visibility: hidden; transform: translateX(-100%);
+  transition: transform var(--motion-medium) var(--ease-emphasized-accelerate), visibility 0s linear var(--motion-medium);
 }
-.drawer-head { display: flex; align-items: center; justify-content: space-between; padding: 4px 4px 12px 16px; }
+html[dir='rtl'] .drawer-panel { transform: translateX(100%); }
+.drawer[data-open] .drawer-scrim { opacity: 1; visibility: visible; transition: opacity var(--motion-medium) var(--ease-standard), visibility 0s; }
+.drawer[data-open] .drawer-panel { visibility: visible; transform: none; transition: transform var(--motion-long) var(--ease-emphasized-decelerate), visibility 0s; }
+html:has(.drawer[data-open]) { overflow: hidden; }
+.drawer-head { display: flex; align-items: center; justify-content: space-between; padding: 4px 0 12px 16px; }
+html[dir='rtl'] .drawer-head { padding: 4px 16px 12px 0; }
 .drawer-head .lockup { margin: 0; }
 .drawer-panel a:not(.lockup) {
   display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 24px 0 16px; border-radius: var(--radius-full);
@@ -143,16 +159,40 @@ a.card { color: inherit; text-decoration: none; }
 .points li { display: flex; gap: 12px; align-items: flex-start; }
 .points .icon { color: var(--primary); }
 
-/* Questions: expanding cards. Height and arrow animate (Interactions component). */
+/* Questions: an accordion of outlined cards (like Flutter's ExpansionTile). The whole card tints
+   when you point at its question, so nothing moves; the answer slides open by animating the grid
+   row from 0fr to 1fr (no height measuring, smooth in every browser) while it fades in. */
 .faq { display: grid; gap: 8px; max-width: 860px; }
-.faq-item { background: var(--surface-lowest); border: 1px solid var(--outline-variant); border-radius: var(--radius-m); transition: border-color var(--motion-medium) var(--ease-standard), background-color var(--motion-medium) var(--ease-standard); }
-.faq-item[open] { border-color: transparent; background: var(--surface-container); }
-.faq-item > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 20px; font-weight: 600; border-radius: var(--radius-m); }
-.faq-item > summary::-webkit-details-marker { display: none; }
-.faq-item > summary .icon { transition: transform var(--motion-medium) var(--ease-standard); color: var(--on-surface-variant); }
-.faq-item[open] > summary .icon { transform: rotate(180deg); }
-.faq-answer { overflow: hidden; }
-.faq-answer p { padding: 0 20px 20px; color: var(--on-surface-variant); }
+.faq-item {
+  position: relative; isolation: isolate; border: 1px solid var(--outline-variant); border-radius: var(--radius-m);
+  background: var(--surface-lowest); scroll-margin-top: calc(var(--topbar) + 24px);
+}
+.faq-item::before {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--on-surface);
+  opacity: 0; pointer-events: none; z-index: -1; transition: opacity var(--motion-short) var(--ease-standard);
+}
+@media (hover: hover) { .faq-item:has(.faq-q button:hover)::before { opacity: var(--state-hover); } }
+.faq-item:has(.faq-q button:active)::before { opacity: var(--state-pressed); }
+.faq-q { margin: 0; font: inherit; }
+.faq-q button {
+  display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 18px 20px; border: 0; background: none; cursor: pointer; text-align: start;
+  font-size: 16px; line-height: 24px; font-weight: 600; color: var(--on-surface); border-radius: inherit;
+}
+.faq-q button:focus-visible { outline-offset: -3px; }
+.faq-q .icon { color: var(--on-surface-variant); transition: transform var(--motion-medium) var(--ease-standard); }
+.faq-item[data-open] .faq-q .icon { transform: rotate(180deg); }
+.faq-panel {
+  display: grid; grid-template-rows: 0fr;
+  transition: grid-template-rows var(--motion-medium) var(--ease-standard);
+}
+.faq-item[data-open] .faq-panel { grid-template-rows: 1fr; }
+.faq-panel > div { overflow: hidden; min-height: 0; }
+.faq-panel p {
+  padding: 0 20px 20px; color: var(--on-surface-variant);
+  opacity: 0; transform: translateY(-4px); transition: opacity var(--motion-short) var(--ease-standard), transform var(--motion-medium) var(--ease-standard);
+}
+.faq-item[data-open] .faq-panel p { opacity: 1; transform: none; transition-delay: 50ms, 0s; }
 .faq-group { margin-bottom: 40px; scroll-margin-top: calc(var(--topbar) + 24px); }
 .faq-group h2 { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; }
 
@@ -173,9 +213,9 @@ a.card { color: inherit; text-decoration: none; }
 }
 
 /* Lists of links */
-.links { list-style: none; padding: 0; margin: 0; border-radius: var(--radius-m); overflow: hidden; border: 1px solid var(--outline-variant); background: var(--surface-lowest); }
+.links { max-width: 860px; list-style: none; padding: 0; margin: 0; border-radius: var(--radius-m); overflow: hidden; border: 1px solid var(--outline-variant); background: var(--surface-lowest); }
 .links li + li { border-top: 1px solid var(--outline-variant); }
-.links a { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 56px; padding: 12px 20px; color: var(--on-surface); text-decoration: none; }
+.links a { transition: background-color var(--motion-short) var(--ease-standard); display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 56px; padding: 12px 20px; color: var(--on-surface); text-decoration: none; }
 .links .icon { color: var(--on-surface-variant); }
 
 .columns { display: grid; gap: 40px; }
@@ -209,9 +249,9 @@ a.card { color: inherit; text-decoration: none; }
 
 /* Footer */
 .footer { background: var(--surface-container); padding-block: 48px 24px; font-size: 14px; line-height: 20px; }
-.footer-cols { display: grid; gap: 32px; grid-template-columns: 1fr; }
-@media (min-width: 600px) { .footer-cols { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1000px) { .footer-cols { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+.footer-cols { display: grid; gap: 32px 16px; grid-template-columns: repeat(2, 1fr); }
+.footer-cols > .about { grid-column: 1 / -1; }
+@media (min-width: 1000px) { .footer-cols { grid-template-columns: 2fr 1fr 1fr 1fr; } .footer-cols > .about { grid-column: auto; } }
 .footer h2 { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
 .footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .footer ul a { display: inline-block; padding: 4px 0; color: var(--on-surface-variant); text-decoration: none; }
@@ -222,7 +262,11 @@ a.card { color: inherit; text-decoration: none; }
 /* Centered system pages */
 .center-page { min-height: 60vh; display: flex; align-items: center; justify-content: center; padding-block: 64px; text-align: center; }
 .center-page .card { max-width: 560px; align-items: center; padding: 40px 32px; }
-.center-page .actions { justify-content: center; }
+.center-page .actions { justify-content: center; align-self: stretch; }
+.center-page .wrap { display: grid; gap: 8px; justify-items: center; }
+.center-page .wrap > h1 { margin-top: 8px; }
+.stack { gap: 16px !important; }
+.stack > .card { width: 100%; max-width: 560px; }
 .big-code { font-size: 96px; line-height: 1; font-weight: 600; color: var(--primary); }
 
 /* Metronome page (Figma: Metronome file, page Website, W40) */

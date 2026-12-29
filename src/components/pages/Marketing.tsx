@@ -203,7 +203,7 @@ export function GetApp({ locale, t }: P) {
   const g = t.getApp;
   return (
     <section className="center-page">
-      <div className="wrap" style={{ display: 'grid', gap: 16, justifyItems: 'center' }}>
+      <div className="wrap stack">
         <div className="card">
           <img src="/images/logo.png" alt="" width={64} height={64} />
           <h1 className="headline-m">{g.title}</h1>
@@ -236,12 +236,8 @@ export function NotFound({ locale, t }: P) {
     <section className="center-page">
       <div className="wrap">
         <p className="big-code">{t.notFound.code}</p>
-        <h1 className="headline-l" style={{ marginTop: 16 }}>
-          {t.notFound.title}
-        </h1>
-        <p className="muted" style={{ marginTop: 8 }}>
-          {t.notFound.text}
-        </p>
+        <h1 className="headline-l">{t.notFound.title}</h1>
+        <p className="muted">{t.notFound.text}</p>
         <div className="actions">
           <Button href={p('')}>{t.notFound.home}</Button>
           <Button href={p(pagePaths.help)} variant="outlined">

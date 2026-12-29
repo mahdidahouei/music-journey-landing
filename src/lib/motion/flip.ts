@@ -75,16 +75,21 @@ export function flipCss(steps = 40): string {
 /**
  * Runs in the page head before the first paint. Keeps the language choice, opens the browser
  * language on the first visit, and decides which view transition a navigation gets: only a click
- * on a language link animates (it leaves a short-lived note with the old reading direction).
+ * on a language link animates (it leaves a short-lived note with the old reading direction and
+ * the scroll position, so the new language opens at the same place).
  */
 export const pageScript = `(function(){try{
 var K='mj-lang',V='mj-vt',L=['en','es','nl','tr','ru','fa'],d=document.documentElement,cur=d.lang;
-document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[data-lang]');if(!a)return;var l=a.getAttribute('data-lang');localStorage.setItem(K,l);if(l!==cur)sessionStorage.setItem(V,d.dir+'|'+Date.now());});
-function note(){var v=sessionStorage.getItem(V);if(!v)return null;var p=v.split('|');return Date.now()-Number(p[1])<8000?p[0]:null;}
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[data-lang]');if(!a)return;var l=a.getAttribute('data-lang');localStorage.setItem(K,l);if(l!==cur)sessionStorage.setItem(V,d.dir+'|'+Date.now()+'|'+Math.round(scrollY));});
+function read(){var v=sessionStorage.getItem(V);if(!v)return null;var p=v.split('|');return Date.now()-Number(p[1])<8000?p:null;}
+function note(){var p=read();return p?p[0]:null;}
+var keep=read(),vf=keep&&keep[0],vy=keep?Number(keep[2]):0;sessionStorage.removeItem(V);
+function restore(){if(vy>0)scrollTo({top:vy,behavior:'instant'});}
 addEventListener('pageswap',function(e){if(e.viewTransition&&!note())e.viewTransition.skipTransition();});
-addEventListener('pagereveal',function(e){var vt=e.viewTransition;if(!vt)return;var from=note();sessionStorage.removeItem(V);
+addEventListener('pagereveal',function(e){restore();var vt=e.viewTransition;if(!vt)return;var from=vf;vf=null;
 if(!from||!vt.types||matchMedia('(prefers-reduced-motion: reduce)').matches){vt.skipTransition();return;}
 vt.types.add(from===d.dir?'lang-fade':(d.dir==='rtl'?'flip-rtl':'flip-ltr'));});
+document.addEventListener('DOMContentLoaded',function(){restore();vy=0;});
 var s=localStorage.getItem(K);if(!s){var b=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();s=L.indexOf(b)>=0?b:'en';localStorage.setItem(K,s);}
 if(cur==='en'&&s!=='en'&&L.indexOf(s)>0){location.replace('/'+s+location.pathname+location.search+location.hash);}
 }catch(e){}})();`;

@@ -29,14 +29,17 @@ export function Header({ locale, path, t }: { locale: Locale; path: string; t: M
         {t.common.skip}
       </a>
       <div className="wrap">
-        <details className="drawer" data-motion="drawer">
-          <summary className="iconbtn state" aria-label={t.common.menu}>
+        <div className="drawer" data-toggle-root="">
+          <button type="button" className="iconbtn state" data-toggle="drawer" aria-expanded="false" aria-controls="nav-drawer" aria-label={t.common.menu}>
             <Icon name="menu" />
-          </summary>
-          <div className="drawer-scrim" aria-hidden="true" />
-          <nav className="drawer-panel" aria-label={t.common.menu}>
+          </button>
+          <div className="drawer-scrim" data-close="" aria-hidden="true" />
+          <nav className="drawer-panel" id="nav-drawer" aria-label={t.common.menu}>
             <div className="drawer-head">
               <Lockup href={p('')} name={t.meta.siteName} />
+              <button type="button" className="iconbtn state" data-close="" aria-label={t.common.close}>
+                <Icon name="close" />
+              </button>
             </div>
             {[...main, ...more].map((m) => (
               <Link key={m.to} className="state" href={p(m.to)} aria-current={current(m.to)}>
@@ -50,7 +53,7 @@ export function Header({ locale, path, t }: { locale: Locale; path: string; t: M
               {t.common.getTheApp}
             </Link>
           </nav>
-        </details>
+        </div>
         <Lockup href={p('')} name={t.meta.siteName} />
         <nav className="mainnav" aria-label={t.common.menu}>
           {main.map((m) => (

@@ -10,7 +10,7 @@ export function Footer({ locale, path, t }: { locale: Locale; path: string; t: M
   const n = t.common.nav;
   const f = t.common.footer;
   return (
-    <footer className="footer">
+    <footer className="footer" id="site-end">
       <div className="wrap">
         <div className="footer-cols">
           <div className="about">

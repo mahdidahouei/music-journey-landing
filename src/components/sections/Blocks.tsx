@@ -77,20 +77,28 @@ export function findQuestions(t: Messages, ids: string[]): Q[] {
   });
 }
 
+/** Questions as an accordion (WAI-ARIA). The answer slides open like Flutter's ExpansionTile. */
 export function Faq({ items, openFirst = false }: { items: Q[]; openFirst?: boolean }) {
   return (
     <div className="faq">
-      {items.map((q, i) => (
-        <details key={q.id} id={q.id} className="faq-item" data-motion="disclosure" open={openFirst && i === 0}>
-          <summary className="state">
-            <span>{q.q}</span>
-            <Icon name="keyboard_arrow_down" />
-          </summary>
-          <div className="faq-answer">
-            <p>{q.a}</p>
+      {items.map((q, i) => {
+        const open = openFirst && i === 0;
+        return (
+          <div key={q.id} id={q.id} className="faq-item" data-toggle-root="" data-open={open ? '' : undefined}>
+            <h3 className="faq-q">
+              <button type="button" data-toggle="accordion" aria-expanded={open} aria-controls={`${q.id}-answer`} id={`${q.id}-q`}>
+                <span>{q.q}</span>
+                <Icon name="keyboard_arrow_down" />
+              </button>
+            </h3>
+            <div className="faq-panel" id={`${q.id}-answer`} role="region" aria-labelledby={`${q.id}-q`} inert={!open}>
+              <div>
+                <p>{q.a}</p>
+              </div>
+            </div>
           </div>
-        </details>
-      ))}
+        );
+      })}
     </div>
   );
 }
