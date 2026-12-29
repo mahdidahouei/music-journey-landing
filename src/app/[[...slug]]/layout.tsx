@@ -38,7 +38,7 @@ export default async function RootLayout({ children, params }: Props) {
   if (!r) notFound();
   const t = messages(r.locale);
   return (
-    <html lang={r.locale} dir={isRtl(r.locale) ? 'rtl' : 'ltr'} className={`${manrope.variable} ${vazirmatn.variable}`}>
+    <html data-scroll-behavior="smooth" lang={r.locale} dir={isRtl(r.locale) ? 'rtl' : 'ltr'} className={`${manrope.variable} ${vazirmatn.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: pageScript }} />
         {/* Paint once the page is parsed, so a language switch can open at the same scroll. */}

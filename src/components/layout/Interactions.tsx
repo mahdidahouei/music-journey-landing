@@ -1,7 +1,7 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
-import { useEffect } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 
 /**
  * Behaviour for every button with `data-toggle` (menus, the navigation drawer, the questions).
@@ -26,6 +26,10 @@ function set(button: HTMLElement, open: boolean) {
   if (panel && button.dataset.toggle === 'accordion') panel.toggleAttribute('inert', !open);
 }
 
+// Back and forward keep the place you had on that page; only new navigations start at the top.
+let historyMove = false;
+if (typeof window !== 'undefined') addEventListener('popstate', () => (historyMove = true));
+
 const openPopups = () => [...document.querySelectorAll<HTMLElement>('[data-toggle="menu"][aria-expanded="true"], [data-toggle="drawer"][aria-expanded="true"]')];
 
 function openFromHash() {
@@ -38,8 +42,29 @@ function openFromHash() {
 
 export function Interactions() {
   const path = usePathname();
-  // A question linked from another page (questions/#cancel) opens after client navigation too.
-  useEffect(openFromHash, [path]);
+  const first = useRef(true);
+  // Every page change starts at the very top (Next.js would only bring the changed part into
+  // view), unless the address points at a place on the page. A question linked from another page
+  // (questions/#cancel) opens after client navigation too.
+  useLayoutEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    if (historyMove) {
+      historyMove = false;
+      return;
+    }
+    if (location.hash) {
+      openFromHash();
+      return;
+    }
+    const top = () => scrollTo({ top: 0, behavior: 'instant' });
+    top();
+    const frame = requestAnimationFrame(top);
+    return () => cancelAnimationFrame(frame);
+  }, [path]);
+  useEffect(openFromHash, []);
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
       const target = e.target instanceof Element ? e.target : null;
