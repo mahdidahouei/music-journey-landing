@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 29 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Esta política explica qué datos personales recopila Music Journey, por qué, durante cuánto tiempo los conservamos y cuáles son sus derechos. La hemos redactado con palabras sencillas. Si algo no está claro, escriba a privacy@musicjourney.app.
 
@@ -51,6 +51,7 @@ Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en
 **Datos de pago**
 - Qué plan tiene, cuándo se renueva y las facturas. Los pagos los tramitan App Store, Google Play o nuestro proveedor de pagos. Nunca vemos ni almacenamos el número completo de su tarjeta.
 - Premium gratis de un profesor o una escuela: quién lo da, desde cuándo y controles contra el abuso (por ejemplo, si las dos cuentas usan el mismo dispositivo). El profesor o la escuela ve que usted tiene Premium gratis de su parte.
+- Solicitudes de planes gratuitos: el plan que pide, su mensaje opcional, nuestra decisión y los datos que miramos para decidir (desde cuándo tiene su cuenta, sus espacios, cifras de actividad como los días de práctica, solicitudes y planes anteriores, y señales de abuso como el mismo dispositivo usado por otra cuenta con un plan gratuito). Solo nuestro equipo las lee, para decidir.
 
 **Datos del dispositivo y de seguridad**
 - Sus dispositivos con la sesión iniciada: tipo de dispositivo, aplicación y versión, dirección IP, el país que deducimos de ella y cuándo se utilizó el dispositivo por última vez.
@@ -83,6 +84,7 @@ Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en
 | Mostrar escuelas de música en el mapa a partir de fuentes públicas | Interés legítimo (ayudar a los alumnos a encontrar escuelas) |
 | Mejorar nuestros productos mediante estadísticas que no le identifican | Interés legítimo |
 | Atender sus preguntas y denuncias | Contrato, interés legítimo |
+| Decidir sobre solicitudes de planes gratuitos (con su solicitud, la actividad de la cuenta y señales de abuso) | Contrato, interés legítimo (evitar abusos) |
 
 Conforme al artículo 5 de la KVKK, estas bases jurídicas son: el tratamiento necesario para celebrar y ejecutar un contrato, para cumplir una obligación legal o para nuestros intereses legítimos sin perjudicar sus derechos y libertades fundamentales, y su consentimiento explícito cuando sea necesario.
 
@@ -150,6 +152,7 @@ Nuestro mapa muestra escuelas de música, incluidas escuelas que todavía no uti
 | Facturas y registros de pago | El tiempo que exija la legislación fiscal (en Türkiye 5 años, en algunos países hasta 10 años) |
 | Paquetes de clases y pagos registrados en una escuela | Mientras la escuela los conserve; se eliminan 30 días después de que se elimine la escuela (son registros propios de la escuela) |
 | Registros de Premium gratis finalizado | 1 año |
+| Solicitudes de planes gratuitos y nuestras decisiones, y planes que dimos a petición | 2 años después de la decisión o del fin del plan |
 | Copias de seguridad | Hasta que se sustituyan, como máximo 30 días |
 
 Algunos datos pueden conservarse durante más tiempo si la ley lo exige o si son necesarios para un procedimiento judicial en curso.

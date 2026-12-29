@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 29 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Bu politika, Music Journey'nin hangi kişisel verileri topladığını, neden topladığını, ne kadar süre sakladığımızı ve haklarınızın neler olduğunu açıklar. Basit bir dille yazdık. Anlaşılmayan bir şey olursa privacy@musicjourney.app adresine yazın.
 
@@ -51,6 +51,7 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 **Ödeme verileri**
 - Hangi plana sahip olduğunuz, ne zaman yenileneceği ve faturalar. Ödemeler App Store, Google Play veya ödeme hizmeti sağlayıcımız tarafından işlenir. Kart numaranızın tamamını asla görmeyiz ve saklamayız.
 - Bir öğretmenden veya okuldan ücretsiz Premium: kimin verdiği, ne zamandan beri olduğu ve kötüye kullanıma karşı kontroller (örneğin iki hesabın aynı cihazı kullanıp kullanmadığı). Öğretmen veya okul, sizin onlardan ücretsiz Premium aldığınızı görür.
+- Ücretsiz plan istekleri: istediğiniz plan, isteğe bağlı mesajınız, kararımız ve karar verirken baktığımız bilgiler (hesabınızın ne zamandır var olduğu, alanlarınız, çalışma günleri gibi etkinlik sayıları, önceki istekler ve planlar ve aynı cihazın ücretsiz planı olan başka bir hesapça kullanılması gibi kötüye kullanım işaretleri). Bunları yalnızca ekibimiz, karar vermek için okur.
 
 **Cihaz ve güvenlik verileri**
 - Oturum açtığınız cihazlar: cihaz türü, uygulama ve sürümü, IP adresi, bundan çıkardığımız ülke ve cihazın en son ne zaman kullanıldığı.
@@ -83,6 +84,7 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 | Herkese açık kaynaklardan müzik okullarını haritada göstermek | Meşru menfaat (öğrencilerin okul bulmasına yardımcı olmak) |
 | Sizi tanımlamayan istatistiklerle ürünlerimizi geliştirmek | Meşru menfaat |
 | Sorularınızı ve bildirimlerinizi ele almak | Sözleşme, meşru menfaat |
+| Ücretsiz plan isteklerine karar vermek (isteğiniz, hesap etkinliği ve kötüye kullanım işaretleriyle) | Sözleşme, meşru menfaat (kötüye kullanımı önlemek) |
 
 KVKK'nın 5. maddesi kapsamında bu hukuki sebepler şunlardır: sözleşmenin kurulması ve ifası için gerekli olması, hukuki yükümlülüklerimizi yerine getirmemiz için gerekli olması, temel hak ve özgürlüklerinize zarar vermemek kaydıyla meşru menfaatlerimiz için gerekli olması ve gerektiğinde açık rızanız.
 
@@ -150,6 +152,7 @@ Haritamız, henüz Music Journey'yi kullanmayan okullar dahil müzik okulların�
 | Faturalar ve ödeme kayıtları | Vergi mevzuatının gerektirdiği süre boyunca (Türkiye'de 5 yıl, bazı ülkelerde 10 yıla kadar) |
 | Ders paketleri ve bir okulda kaydedilen ödemeler | Okul onları sakladığı sürece; okul silindikten 30 gün sonra silinir (okulun kendi kayıtları) |
 | Sona eren ücretsiz Premium kayıtları | 1 yıl |
+| Ücretsiz plan istekleri ve kararlarımız, istek üzerine verdiğimiz planlar | karardan veya planın sona ermesinden 2 yıl sonra |
 | Yedekler | Yenilenene kadar, en fazla 30 gün |
 
 Kanun gerektiriyorsa veya devam eden bir hukuki dava için gerekliyse bazı veriler daha uzun süre saklanabilir.

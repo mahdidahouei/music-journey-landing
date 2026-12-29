@@ -1,6 +1,6 @@
 # Condiciones de la Suscripción Premium
 
-Última actualización: 29 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Estas condiciones se aplican cuando usted compra una suscripción Premium en la aplicación Music Journey. Complementan nuestras Condiciones del Servicio. Los planes para escuelas de música figuran en las Condiciones para Escuelas.
 
@@ -50,3 +50,12 @@ Si una función Premium no funciona, comuníquenoslo en support@musicjourney.app
 ## 8. Cambios en Premium
 
 Podemos cambiar qué funciones forman parte de Premium. Si retiramos una función importante por la que usted está pagando, se lo comunicamos con antelación y puede cancelar. Si pagó un año y cancela por este motivo, le reembolsamos los meses completos restantes cuando hayamos tramitado nosotros el pago, o le ayudamos a solicitar el reembolso a la tienda.
+
+## 9. Planes concedidos gratis a petición
+
+- Si no puede pagar Premium, puede pedirnos Student Premium o Teacher Premium gratis en la app ("Solicitar ... gratis"). Los adultos lo piden para sí mismos; un padre o una madre lo pide para su hijo. Leemos todas las solicitudes, pero nadie tiene derecho a un plan gratuito y podemos decir que no sin dar un motivo.
+- Si decimos que sí, recibe el plan gratis, con o sin fecha de fin. Desbloquea las mismas funciones y límites que el plan de pago, incluido Premium gratis para los alumnos que verifique con Teacher Premium. No hay pago ni renovación, y no se cobra nada cuando termina.
+- Puede terminar un plan gratuito en cualquier momento en Ajustes. Termina de inmediato.
+- Podemos terminar un plan gratuito con un preaviso mínimo de 14 días, o de inmediato si se usa de forma indebida o se incumplen estas condiciones o las Condiciones del Servicio. Se lo comunicamos por correo electrónico y en la app.
+- Mientras un plan gratuito esté activo, no puede comprar un plan del mismo tipo en la app; primero termine el plan gratuito. Si aun así se realiza una compra del mismo plan o de uno superior (por ejemplo en otro dispositivo), el plan gratuito termina; si esa compra se reembolsa en un plazo de 14 días, le devolvemos el plan gratuito. Cuando un plan gratuito termina, su cuenta vuelve a las funciones gratuitas (sus datos se conservan) y puede comprar Premium o volver a pedirlo. Una prueba gratuita que nunca haya usado sigue disponible.
+- Conservamos su solicitud, su mensaje y nuestra respuesta durante 2 años después de nuestra decisión y luego los eliminamos. Se eliminan antes si elimina su cuenta.

@@ -1,6 +1,6 @@
 # School Terms
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 These terms apply to music schools, studios and other organisations ("schools") that use Music Journey to run their school, and to the people who use Music Journey for Schools (the dashboard in the web browser at schools.musicjourney.app) or the School space of the Music Journey app for them. They add to our Terms of Service. If these terms and the Terms of Service differ, these terms apply for the school.
 
@@ -37,6 +37,7 @@ The person who creates or claims a school confirms that they may act for it. The
 - Plans renew automatically each month, 3 months or year until you cancel. You can cancel at any time in Music Journey for Schools; the plan then ends at the end of the paid period.
 - If a payment fails, we try again and tell you. If it still fails after 14 days, we may move the school back to the free features. Your data stays.
 - We may change prices with at least 30 days' notice. You can cancel before the new price applies.
+- **Plans given for free on request:** an owner or admin can ask us for the School plan, School Team, or more branches or seats for free in Music Journey for Schools. Nobody has a right to a free plan, and we may say no. A plan we give for free works like the paid plan (including free Premium for your students and teachers) but is never charged. You can end it at any time, and it ends at once. We may end it with at least 14 days' notice, or at once if it is misused. When it ends, the rules above for an ended plan apply. If we give you a higher plan for free while you pay for a lower one, your paid plan is set to stop at the end of the period you already paid for; nothing more is charged.
 - In a free version of Music Journey (see the Terms of Service), there are no plans and no payments.
 
 ## 6. Lesson packages and payments at your school

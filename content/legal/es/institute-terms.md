@@ -1,6 +1,6 @@
 # Condiciones para Escuelas
 
-Última actualización: 29 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Estas condiciones se aplican a las escuelas de música, estudios y otras organizaciones ("escuelas") que utilizan Music Journey para gestionar su escuela, y a las personas que utilizan Music Journey for Schools (el panel en el navegador web en schools.musicjourney.app) o el espacio School de la aplicación Music Journey por cuenta de ellas. Complementan nuestras Condiciones del Servicio. Si estas condiciones y las Condiciones del Servicio difieren, para la escuela se aplican estas condiciones.
 
@@ -37,6 +37,7 @@ La persona que crea o reclama una escuela confirma que puede actuar en su nombre
 - Los planes se renuevan automáticamente cada mes, cada 3 meses o cada año hasta que usted cancele. Puede cancelar en cualquier momento en Music Journey for Schools; el plan termina entonces al final del periodo pagado.
 - Si un pago falla, lo intentamos de nuevo y se lo comunicamos. Si sigue fallando después de 14 días, podemos devolver la escuela a las funciones gratuitas. Sus datos se conservan.
 - Podemos cambiar los precios con un preaviso mínimo de 30 días. Puede cancelar antes de que se aplique el nuevo precio.
+- **Planes concedidos gratis a petición:** el propietario o un administrador puede pedirnos gratis el plan School, School Team, o más sedes o plazas en Music Journey for Schools. Nadie tiene derecho a un plan gratuito y podemos decir que no. Un plan que concedemos gratis funciona como el plan de pago (incluido Premium gratis para sus alumnos y profesores), pero nunca se cobra. Puede terminarlo en cualquier momento y termina de inmediato. Podemos terminarlo con un preaviso mínimo de 14 días, o de inmediato si se usa de forma indebida. Cuando termina, se aplican las reglas anteriores para un plan que termina. Si le concedemos gratis un plan superior mientras paga uno inferior, su plan de pago se configura para terminar al final del periodo que ya pagó; no se cobra nada más.
 - En una versión gratuita de Music Journey (consulte las Condiciones del Servicio), no hay planes ni pagos.
 
 ## 6. Paquetes de clases y pagos en su escuela

@@ -1,6 +1,6 @@
 # Premium Abonelik Şartları
 
-Son güncelleme: 29 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Bu şartlar, Music Journey uygulamasında bir Premium abonelik satın aldığınızda geçerlidir. Hizmet Şartlarımızı tamamlar. Müzik okullarına yönelik planlar Okul Şartları'nda yer alır.
 
@@ -50,3 +50,12 @@ Bir Premium özelliği çalışmıyorsa, bunu support@musicjourney.app adresinde
 ## 8. Premium'daki değişiklikler
 
 Premium'a hangi özelliklerin dahil olduğunu değiştirebiliriz. Ücretini ödediğiniz önemli bir özelliği kaldırırsak, sizi önceden bilgilendiririz ve aboneliği iptal edebilirsiniz. Bir yıllık ödeme yaptıysanız ve bu nedenle iptal ederseniz, ödemeyi bizim işlediğimiz durumlarda kalan tam aylar için iade yaparız veya mağazadan iade istemenize yardımcı oluruz.
+
+## 9. İstek üzerine ücretsiz verilen planlar
+
+- Premium için ödeme yapamıyorsanız, uygulamada Student Premium veya Teacher Premium'u ücretsiz olarak bizden isteyebilirsiniz ("... ücretsiz iste"). Yetişkinler kendileri için ister; ebeveyn çocuğu için ister. Her isteği okuruz, ancak kimsenin ücretsiz plan hakkı yoktur ve gerekçe göstermeden hayır diyebiliriz.
+- Evet dersek, planı bitiş tarihli veya bitiş tarihsiz olarak ücretsiz alırsınız. Plan, ücretli planla aynı özellikleri ve sınırları açar; Teacher Premium ile doğruladığınız öğrencilere ücretsiz Premium da buna dahildir. Ödeme ve yenileme yoktur, plan sona erdiğinde de hiçbir ücret alınmaz.
+- Ücretsiz bir planı istediğiniz zaman Ayarlar'dan sonlandırabilirsiniz. Plan hemen sona erer.
+- Ücretsiz bir planı en az 14 gün önceden bildirerek ya da kötüye kullanılırsa veya bu şartlar ya da Hizmet Şartları ihlal edilirse hemen sonlandırabiliriz. Bunu size e-postayla ve uygulamada bildiririz.
+- Ücretsiz bir plan etkinken uygulamada aynı türden bir plan satın alamazsınız; önce ücretsiz planı sonlandırın. Aynı veya daha üst bir planın satın alımı yine de gerçekleşirse (örneğin başka bir cihazda) ücretsiz plan sona erer; bu satın alım 14 gün içinde iade edilirse ücretsiz planı geri veririz. Ücretsiz plan sona erdiğinde hesabınız ücretsiz özelliklere döner (verileriniz kalır) ve Premium satın alabilir veya yeniden isteyebilirsiniz. Hiç kullanmadığınız ücretsiz deneme süresi kullanılabilir olmaya devam eder.
+- İsteğinizi, mesajınızı ve cevabımızı kararımızdan sonra 2 yıl saklar, ardından sileriz. Hesabınızı silerseniz daha önce silinir.

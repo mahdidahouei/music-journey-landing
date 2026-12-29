@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 This policy explains which personal data Music Journey collects, why, how long we keep it and what your rights are. We wrote it in simple words. If something is not clear, write to privacy@musicjourney.app.
 
@@ -51,6 +51,7 @@ If Music Journey moves to a company later, that company will become the controll
 **Payment data**
 - Which plan you have, when it renews, and invoices. Payments are handled by the App Store, Google Play or our payment provider. We never see or store your full card number.
 - Free Premium from a teacher or school: who gives it, since when, and checks against misuse (for example, whether the two accounts use the same device). The teacher or school sees that you have free Premium from them.
+- Free plan requests: the plan you ask for, your optional message, our decision, and the facts we look at to decide (how long you have had your account, your spaces, activity counts such as practice days, earlier requests and plans, and signs of abuse such as the same device used by another account with a free plan). Only our team reads them, to decide.
 
 **Device and security data**
 - Your signed-in devices: device type, app and version, IP address, the country we derive from it, and when the device was last used.
@@ -83,6 +84,7 @@ If Music Journey moves to a company later, that company will become the controll
 | Show music schools on the map from public sources | Legitimate interest (helping students find schools) |
 | Improve our products using statistics that do not identify you | Legitimate interest |
 | Handle your questions and reports | Contract, legitimate interest |
+| Decide free plan requests (using your request, account activity and abuse signals) | Contract, legitimate interest (preventing abuse) |
 
 Under Article 5 of the KVKK, these legal bases are: processing that is necessary to set up and perform a contract, to fulfil a legal obligation, or for our legitimate interests without harming your basic rights and freedoms, and your explicit consent where it is needed.
 
@@ -150,6 +152,7 @@ Our map shows music schools, including schools that do not use Music Journey yet
 | Invoices and payment records | As long as tax law requires (in Türkiye 5 years, in some countries up to 10 years) |
 | Lesson packages and payments recorded at a school | As long as the school keeps them; deleted 30 days after the school is deleted (the school's own records) |
 | Ended free Premium records | 1 year |
+| Free plan requests and our decisions, and plans we gave on request | 2 years after the decision or after the plan ended |
 | Backups | Until they are replaced, at most 30 days |
 
 Some data may be kept longer if the law requires it or if it is needed for an ongoing legal case.

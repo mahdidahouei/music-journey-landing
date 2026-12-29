@@ -1,6 +1,6 @@
 # Okul Şartları
 
-Son güncelleme: 29 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Bu şartlar, okullarını yönetmek için Music Journey'yi kullanan müzik okulları, stüdyolar ve diğer kuruluşlar ("okullar") ile onlar adına Music Journey for Schools yönetim panelini (web tarayıcısında schools.musicjourney.app adresinde) veya Music Journey uygulamasının Okul alanını kullanan kişiler için geçerlidir. Hizmet Şartlarımızı tamamlar. Bu şartlar ile Hizmet Şartları farklılık gösterirse, okul için bu şartlar geçerlidir.
 
@@ -37,6 +37,7 @@ Bir okulu oluşturan veya sahiplenen kişi, okul adına hareket etmeye yetkili o
 - Planlar, siz iptal edene kadar her ay, her 3 ayda bir veya her yıl otomatik olarak yenilenir. Music Journey for Schools panelinden istediğiniz zaman iptal edebilirsiniz; plan bu durumda ödenmiş dönemin sonunda sona erer.
 - Bir ödeme başarısız olursa tekrar deneriz ve sizi bilgilendiririz. 14 gün sonra hâlâ başarısız olursa okulu ücretsiz özelliklere geri alabiliriz. Verileriniz korunur.
 - Fiyatları en az 30 gün önceden bildirerek değiştirebiliriz. Yeni fiyat uygulanmadan önce iptal edebilirsiniz.
+- **İstek üzerine ücretsiz verilen planlar:** okul sahibi veya bir yönetici, Music Journey for Schools'ta School planını, School Team'i ya da ek şubeleri veya koltukları bizden ücretsiz isteyebilir. Kimsenin ücretsiz plan hakkı yoktur ve hayır diyebiliriz. Ücretsiz verdiğimiz bir plan ücretli plan gibi çalışır (öğrencileriniz ve öğretmenleriniz için ücretsiz Premium dahil), ancak hiçbir zaman ücretlendirilmez. Planı istediğiniz zaman sonlandırabilirsiniz ve plan hemen sona erer. Biz de planı en az 14 gün önceden bildirerek ya da kötüye kullanılırsa hemen sonlandırabiliriz. Plan sona erdiğinde, sona eren planlar için yukarıdaki kurallar geçerlidir. Daha düşük bir plan için ödeme yaparken size daha üst bir planı ücretsiz verirsek, ücretli planınız zaten ödediğiniz dönemin sonunda duracak şekilde ayarlanır; başka ücret alınmaz.
 - Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) plan ve ödeme yoktur.
 
 ## 6. Ders paketleri ve okulunuzdaki ödemeler

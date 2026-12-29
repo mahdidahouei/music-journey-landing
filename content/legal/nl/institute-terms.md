@@ -1,6 +1,6 @@
 # Voorwaarden voor scholen
 
-Laatst bijgewerkt: 29 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Deze voorwaarden gelden voor muziekscholen, studio's en andere organisaties ("scholen") die Music Journey gebruiken om hun school te runnen, en voor de personen die namens hen Music Journey for Schools (het dashboard in de webbrowser op schools.musicjourney.app) of de ruimte School in de Music Journey-app gebruiken. Ze zijn een aanvulling op onze Gebruiksvoorwaarden. Als deze voorwaarden en de Gebruiksvoorwaarden van elkaar afwijken, gelden voor de school deze voorwaarden.
 
@@ -37,6 +37,7 @@ De persoon die een school aanmaakt of claimt, bevestigt namens de school te moge
 - Abonnementen worden elke maand, elke 3 maanden of elk jaar automatisch verlengd tot u opzegt. U kunt op elk moment opzeggen in Music Journey for Schools; het abonnement eindigt dan aan het einde van de betaalde periode.
 - Als een betaling mislukt, proberen we het opnieuw en laten we het u weten. Als de betaling na 14 dagen nog steeds niet is gelukt, kunnen we de school terugzetten naar de gratis functies. Uw gegevens blijven bewaard.
 - We kunnen prijzen wijzigen met een aankondiging van minstens 30 dagen. U kunt opzeggen voordat de nieuwe prijs ingaat.
+- **Gratis abonnementen op verzoek:** een eigenaar of beheerder kan ons in Music Journey for Schools vragen om het School-abonnement, School Team, of extra vestigingen of plaatsen gratis. Niemand heeft recht op een gratis abonnement, en we kunnen nee zeggen. Een abonnement dat we gratis geven, werkt als het betaalde abonnement (ook gratis Premium voor uw leerlingen en docenten), maar wordt nooit in rekening gebracht. U kunt het op elk moment beëindigen en het eindigt direct. Wij kunnen het beëindigen met een aankondiging van minstens 14 dagen, of direct bij misbruik. Als het eindigt, gelden de regels hierboven voor een abonnement dat eindigt. Als we u een hoger abonnement gratis geven terwijl u voor een lager betaalt, wordt uw betaalde abonnement zo ingesteld dat het stopt aan het einde van de periode die u al hebt betaald; er wordt niets meer in rekening gebracht.
 - In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) zijn er geen abonnementen en geen betalingen.
 
 ## 6. Lespakketten en betalingen op uw school

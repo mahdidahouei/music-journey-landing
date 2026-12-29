@@ -1,6 +1,6 @@
 # Premium Subscription Terms
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 These terms apply when you buy a Premium subscription in the Music Journey app. They add to our Terms of Service. Plans for music schools are in the School Terms.
 
@@ -50,3 +50,12 @@ If a Premium feature does not work, tell us at support@musicjourney.app. We will
 ## 8. Changes to Premium
 
 We may change which features are part of Premium. If we take away an important feature that you are paying for, we tell you in advance and you can cancel. If you paid for a year and cancel for this reason, we give a refund for the remaining full months where we handled the payment, or help you ask the store for one.
+
+## 9. Plans given for free on request
+
+- If you cannot pay for Premium, you can ask us for Student Premium or Teacher Premium for free in the app ("Request ... for free"). Adults ask for themselves; a parent asks for their child. We read every request, but nobody has a right to a free plan, and we may say no without giving a reason.
+- If we say yes, you get the plan for free, with or without an end date. It unlocks the same features and limits as the paid plan, including free Premium for the students you verify with Teacher Premium. There is no payment and no renewal, and nothing is charged when it ends.
+- You can end a free plan at any time in Settings. It ends at once.
+- We may end a free plan with at least 14 days' notice, or at once if it is misused or these terms or the Terms of Service are broken. We tell you by email and in the app.
+- While a free plan is active, you cannot buy a plan of the same kind in the app; end the free plan first. If a purchase of the same or a higher plan still goes through (for example on another device), the free plan ends; if that purchase is refunded within 14 days, we give the free plan back. When a free plan ends, your account goes back to the free features (your data stays), and you can buy Premium or ask again. A free trial you have never used stays available.
+- We keep your request, your message and our answer for 2 years after our decision, then delete them. They are deleted earlier if you delete your account.

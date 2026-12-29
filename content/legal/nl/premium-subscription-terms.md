@@ -1,6 +1,6 @@
 # Voorwaarden Premium-abonnement
 
-Laatst bijgewerkt: 29 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Deze voorwaarden gelden als je een Premium-abonnement koopt in de Music Journey-app. Ze zijn een aanvulling op onze Gebruiksvoorwaarden. Abonnementen voor muziekscholen staan in de Voorwaarden voor scholen.
 
@@ -50,3 +50,12 @@ Als een Premium-functie niet werkt, laat het ons weten via support@musicjourney.
 ## 8. Wijzigingen in Premium
 
 We kunnen wijzigen welke functies bij Premium horen. Als we een belangrijke functie weghalen waarvoor je betaalt, laten we je dat vooraf weten en kun je opzeggen. Als je voor een jaar hebt betaald en om deze reden opzegt, betalen we de resterende volle maanden terug als wij de betaling hebben verwerkt, of helpen we je de store om terugbetaling te vragen.
+
+## 9. Gratis abonnementen op verzoek
+
+- Als je Premium niet kunt betalen, kun je ons in de app vragen om Student Premium of Teacher Premium gratis ("... gratis aanvragen"). Volwassenen vragen het voor zichzelf aan; een ouder vraagt het aan voor zijn of haar kind. We lezen elk verzoek, maar niemand heeft recht op een gratis abonnement, en we kunnen nee zeggen zonder reden te geven.
+- Als we ja zeggen, krijg je het abonnement gratis, met of zonder einddatum. Het geeft dezelfde functies en limieten als het betaalde abonnement, ook gratis Premium voor de leerlingen die je met Teacher Premium verifieert. Er is geen betaling en geen verlenging, en er wordt niets in rekening gebracht als het eindigt.
+- Je kunt een gratis abonnement op elk moment beëindigen in Instellingen. Het eindigt direct.
+- We kunnen een gratis abonnement beëindigen met een aankondiging van minstens 14 dagen, of direct bij misbruik of als deze voorwaarden of de Gebruiksvoorwaarden worden geschonden. We laten het je weten per e-mail en in de app.
+- Zolang een gratis abonnement actief is, kun je geen abonnement van dezelfde soort in de app kopen; beëindig eerst het gratis abonnement. Gaat een aankoop van hetzelfde of een hoger abonnement toch door (bijvoorbeeld op een ander apparaat), dan eindigt het gratis abonnement; wordt die aankoop binnen 14 dagen terugbetaald, dan geven we het gratis abonnement terug. Als een gratis abonnement eindigt, gaat je account terug naar de gratis functies (je gegevens blijven), en kun je Premium kopen of opnieuw een verzoek doen. Een gratis proefperiode die je nooit hebt gebruikt, blijft beschikbaar.
+- We bewaren je verzoek, je bericht en ons antwoord 2 jaar na ons besluit en verwijderen ze daarna. Ze worden eerder verwijderd als je je account verwijdert.

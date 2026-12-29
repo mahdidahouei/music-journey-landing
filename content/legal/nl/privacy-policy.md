@@ -1,6 +1,6 @@
 # Privacybeleid
 
-Laatst bijgewerkt: 29 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Dit beleid legt uit welke persoonsgegevens Music Journey verzamelt, waarom, hoe lang we ze bewaren en wat je rechten zijn. We hebben het in eenvoudige woorden geschreven. Als iets niet duidelijk is, mail dan naar privacy@musicjourney.app.
 
@@ -51,6 +51,7 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 **Betalingsgegevens**
 - Welk abonnement je hebt, wanneer het wordt verlengd, en facturen. Betalingen worden verwerkt door de App Store, Google Play of onze betaalprovider. We zien of bewaren nooit je volledige kaartnummer.
 - Gratis Premium van een docent of school: wie het geeft, sinds wanneer, en controles tegen misbruik (bijvoorbeeld of de twee accounts hetzelfde apparaat gebruiken). De docent of school ziet dat je gratis Premium van hen hebt.
+- Verzoeken om een gratis abonnement: het abonnement dat je vraagt, je optionele bericht, ons besluit en de gegevens die we bekijken om te beslissen (hoe lang je je account hebt, je ruimtes, activiteitscijfers zoals oefendagen, eerdere verzoeken en abonnementen, en tekenen van misbruik zoals hetzelfde apparaat dat een ander account met een gratis abonnement gebruikt). Alleen ons team leest ze, om te beslissen.
 
 **Apparaat- en beveiligingsgegevens**
 - Je ingelogde apparaten: type apparaat, app en versie, IP-adres, het land dat we daarvan afleiden, en wanneer het apparaat voor het laatst is gebruikt.
@@ -83,6 +84,7 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 | Muziekscholen op de kaart tonen op basis van openbare bronnen | Gerechtvaardigd belang (leerlingen helpen scholen te vinden) |
 | Onze producten verbeteren met statistieken die jou niet identificeren | Gerechtvaardigd belang |
 | Je vragen en meldingen afhandelen | Overeenkomst, gerechtvaardigd belang |
+| Beslissen over verzoeken om een gratis abonnement (met je verzoek, de activiteit van je account en tekenen van misbruik) | Overeenkomst, gerechtvaardigd belang (misbruik voorkomen) |
 
 Onder artikel 5 van de KVKK zijn deze rechtsgronden: verwerking die nodig is voor het sluiten en uitvoeren van een overeenkomst, voor het nakomen van een wettelijke verplichting, of voor onze gerechtvaardigde belangen zonder je fundamentele rechten en vrijheden te schaden, en je uitdrukkelijke toestemming waar die nodig is.
 
@@ -150,6 +152,7 @@ Onze kaart toont muziekscholen, ook scholen die Music Journey nog niet gebruiken
 | Facturen en betalingsgegevens | Zo lang als de belastingwet vereist (in Turkije 5 jaar, in sommige landen tot 10 jaar) |
 | Lespakketten en betalingen die een school registreert | Zolang de school ze bewaart; verwijderd 30 dagen nadat de school is verwijderd (de eigen administratie van de school) |
 | Gegevens over beëindigd gratis Premium | 1 jaar |
+| Verzoeken om een gratis abonnement en onze besluiten, en abonnementen die we op verzoek gaven | 2 jaar na het besluit of na het einde van het abonnement |
 | Back-ups | Tot ze worden vervangen, maximaal 30 dagen |
 
 Sommige gegevens kunnen langer worden bewaard als de wet dat vereist of als ze nodig zijn voor een lopende juridische zaak.
