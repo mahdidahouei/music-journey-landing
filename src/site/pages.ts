@@ -1,4 +1,5 @@
 import type { Messages } from '@/i18n/messages';
+import { directory, directoryPaths, type City, type School } from './directory';
 
 /** Legal documents: source file in content/legal/<locale>/, address on the site, key of its title. */
 export const legalDocs = [
@@ -34,6 +35,8 @@ export const pagePaths = {
   getApp: 'get-the-app',
   legal: 'legal-documents',
   metronome: 'metronome',
+  directory: 'schools',
+  emailSettings: 'email-settings',
   notFound: 'not-found', // not '404': next build writes its own page to out/404/
 } as const;
 
@@ -56,11 +59,19 @@ export type Route =
   | { kind: 'page'; key: PageKey }
   | { kind: 'legal'; doc: (typeof legalDocs)[number] }
   | { kind: 'metronomeLegal'; doc: (typeof metronomeDocs)[number] }
-  | { kind: 'open'; page: (typeof openPages)[number] };
+  | { kind: 'open'; page: (typeof openPages)[number] }
+  | { kind: 'city'; city: City }
+  | { kind: 'school'; school: School };
+
+/** Pages that never go into search results or the sitemap. */
+export const isUnlistedPath = (path: string) => path === pagePaths.notFound || path === pagePaths.emailSettings || isOpenPath(path);
 
 export const routes: { path: string; route: Route }[] = [
   ...(Object.keys(pagePaths) as PageKey[]).map((key) => ({ path: pagePaths[key], route: { kind: 'page', key } as Route })),
   ...legalDocs.map((doc) => ({ path: doc.slug, route: { kind: 'legal', doc } as Route })),
   ...metronomeDocs.map((doc) => ({ path: doc.slug, route: { kind: 'metronomeLegal', doc } as Route })),
   ...openPages.map((page) => ({ path: page.path, route: { kind: 'open', page } as Route })),
+  // School pages from the API export, downloaded before the build (scripts/fetch-directory.mjs).
+  ...directory.cities.map((city) => ({ path: directoryPaths.city(city), route: { kind: 'city', city } as Route })),
+  ...directory.schools.map((school) => ({ path: directoryPaths.school(school), route: { kind: 'school', school } as Route })),
 ];

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Once a day, so the school pages follow the API's directory export.
+  schedule:
+    - cron: '30 3 * * *'
 
 permissions:
   contents: read

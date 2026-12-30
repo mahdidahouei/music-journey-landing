@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/postbuild.mjs",
+    "build": "node scripts/fetch-directory.mjs && next build && node scripts/postbuild.mjs",
     "start": "python3 -m http.server 4321 --directory out",
     "lint": "tsc --noEmit",
     "sync:legal": "node scripts/sync-legal.mjs",

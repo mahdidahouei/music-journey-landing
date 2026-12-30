@@ -1,0 +1,20 @@
+/* School pages (W08, W29): breadcrumbs, star rows, tags, reviews. */
+.crumbs { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 0; margin: 0 0 8px; font-size: 14px; line-height: 20px; color: var(--on-surface-variant); }
+.crumbs li { display: inline-flex; align-items: center; gap: 4px; }
+.crumbs a { color: var(--primary); text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.crumbs :global(.icon) { width: 18px; height: 18px; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.stars { display: inline-flex; color: var(--tertiary); }
+.stars :global(.icon) { width: 20px; height: 20px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.tag, .tagOn { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border-radius: var(--radius-s); border: 1px solid var(--outline-variant); font-size: 14px; font-weight: 600; }
+.tagOn { background: var(--secondary-container); color: var(--on-secondary-container); border-color: transparent; }
+.country { margin-bottom: 32px; }
+.country h2 { margin-bottom: 12px; }
+.main { display: grid; gap: 40px; align-content: start; }
+.side { display: grid; gap: 16px; align-content: start; }
+.reviews { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 12px; }
+.review { background: var(--surface-low); border-radius: var(--radius-m); padding: 16px 20px; display: grid; gap: 4px; }
+.review .meta { margin-top: 0; }
+.reply { margin-top: 8px; padding-inline-start: 12px; border-inline-start: 3px solid var(--primary); display: grid; gap: 2px; }

@@ -18,10 +18,14 @@ if (existsSync('out/404')) fail('out/404/ must not exist');
 // Pages that the backend, the apps and the stores link to.
 const locales = ['', 'es/', 'nl/', 'tr/', 'ru/', 'fa/'];
 for (const l of locales) {
-  for (const page of ['terms', 'privacy', 'open', 'open/auth/callback', 'open/invite']) {
+  for (const page of ['terms', 'privacy', 'open', 'open/auth/callback', 'open/invite', 'email-settings', 'schools']) {
     if (!existsSync(`out/${l}${page}/index.html`)) fail(`out/${l}${page}/index.html is missing`);
   }
 }
+// The notification emails link to /en/email-settings too (backend notifications.service.ts).
+if (!existsSync('out/en/email-settings/index.html')) fail('out/en/email-settings/index.html is missing');
+if (!readFileSync('out/email-settings/index.html', 'utf8').includes('noindex')) fail('email-settings must not be indexed');
+if (readFileSync('out/sitemap.xml', 'utf8').includes('email-settings')) fail('email-settings must not be in the sitemap');
 if (!existsSync('out/.nojekyll')) fail('out/.nojekyll is missing');
 
 // App link files (backend/docs/hosting.md in the main repo): only /open/* opens the app.

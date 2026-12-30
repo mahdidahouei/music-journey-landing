@@ -53,6 +53,21 @@ Every push to `main` builds and deploys with GitHub Actions (`.github/workflows/
 One-time setting: repository Settings, Pages, Source = "GitHub Actions". The custom domain comes
 from `public/CNAME`.
 
+## School pages, email settings, free plans
+
+- **School pages** (`/schools/`, `/schools/<country>/<city>/`, `/schools/<country>/<city>/<slug>/`,
+  every language): `npm run build` first runs `scripts/fetch-directory.mjs`, which downloads the
+  API's `GET /api/v1/directory/schools` into `.directory/schools.json` (not committed). The pages,
+  their JSON-LD (LocalBusiness + EducationalOrganization with rating and newest reviews) and the
+  sitemap entries are made from it. If the API cannot be reached the build keeps the last download
+  or builds without school pages. `DIRECTORY_FILE=scripts/fixtures/directory-sample.json npm run build`
+  builds with two sample schools. The site rebuilds once a day (schedule in `deploy.yml`).
+- **Email settings** (`/<lang>/email-settings?token=`, also `/en/...`): W33, the page every
+  notification email links to. Reads `GET /email-settings`, saves with `POST /email-settings` and
+  `POST /email-settings/mode`. Never indexed, never in the sitemap. Kind names come from the app
+  texts (`src/features/email/names.ts`).
+- **Request a plan for free** (W34): a dialog on Pricing that says where to ask (app or dashboard).
+
 ## App links (`/open/`)
 
 The Music Journey app opens every `https://musicjourney.app/open/...` link itself (sign-in links,

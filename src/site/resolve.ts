@@ -13,10 +13,12 @@ export function resolve(slug: string[] | undefined): Resolved | null {
 }
 
 export function allParams(): { slug: string[] }[] {
-  return locales.flatMap((l) =>
+  // The notification emails link to /<lang>/email-settings, English too.
+  const extra = [{ slug: [defaultLocale, 'email-settings'] }];
+  return extra.concat(locales.flatMap((l) =>
     routes.map((r) => {
       const parts = [...(l === defaultLocale ? [] : [l]), ...(r.path ? r.path.split('/') : [])];
       return { slug: parts };
     }),
-  );
+  ));
 }

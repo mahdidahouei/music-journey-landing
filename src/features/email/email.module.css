@@ -1,0 +1,17 @@
+/* W33 email settings */
+.page { max-width: 720px; display: grid; gap: 16px; }
+.hint { background: var(--secondary-container); color: var(--on-secondary-container); border-radius: var(--radius-m); padding: 12px 16px; }
+.group { border: 1px solid var(--outline-variant); border-radius: var(--radius-m); background: var(--surface-lowest); margin: 0; padding: 8px 20px 4px; }
+.group legend { padding: 0 8px; margin-inline-start: -8px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; cursor: pointer; }
+.row + .row { border-top: 1px solid var(--outline-variant); }
+.row input[type='radio'] { width: 20px; height: 20px; accent-color: var(--primary); flex: none; }
+/* A Material 3 switch drawn on a checkbox */
+.switch { appearance: none; flex: none; position: relative; width: 52px; height: 32px; border-radius: var(--radius-full); border: 2px solid var(--outline); background: var(--surface-container); cursor: pointer; transition: background-color var(--motion-short) var(--ease-standard); }
+.switch::before { content: ''; position: absolute; top: 50%; inset-inline-start: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--outline); transform: translateY(-50%); transition: inset-inline-start var(--motion-short) var(--ease-standard), width var(--motion-short), height var(--motion-short); }
+.switch:checked { background: var(--primary); border-color: var(--primary); }
+.switch:checked::before { inset-inline-start: 22px; width: 24px; height: 24px; background: var(--on-primary); }
+.switch:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.switch:disabled { opacity: 0.5; cursor: default; }
+.ok { color: var(--primary); font-weight: 600; }
+.error { color: var(--error); font-weight: 600; }

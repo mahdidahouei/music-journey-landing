@@ -75,3 +75,10 @@
 .footnotes { display: grid; gap: 16px; justify-items: center; text-align: center; margin-top: 8px; }
 .verified { flex-direction: row; align-items: center; gap: 16px; text-align: start; max-width: 720px; width: 100%; }
 .verified :global(.bubble) { margin: 0; background: var(--secondary-container); color: var(--on-secondary-container); }
+
+/* W34 "Request a plan for free" (a native dialog; full width with margins on phones) */
+.dialog { border: 0; padding: 0; border-radius: var(--radius-xl); background: var(--surface-container); color: var(--on-surface); width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); box-shadow: var(--elevation-3); }
+.dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+.dialogBody { padding: 24px; display: grid; gap: 4px; }
+.dialogHead { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
+.freePlan { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }

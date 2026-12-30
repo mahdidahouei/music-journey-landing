@@ -6,6 +6,7 @@ import type { Messages } from '@/i18n/messages';
 import { euros, fill } from '@/lib/format';
 import { links } from '@/site/links';
 import { pagePaths } from '@/site/pages';
+import { FreePlanDialog } from './FreePlanDialog';
 import { audiences, isPaid, periodMonths, periods, prices, saving, type PlanId } from './plans';
 import { PricingPlans, type AudienceView, type PlanView } from './PricingPlans';
 import styles from './pricing.module.css';
@@ -77,6 +78,21 @@ export function Pricing({ locale, t }: P) {
                 <h2 className="title-m">{s.verifiedTitle}</h2>
                 <p className="body-m muted">{s.verifiedText}</p>
               </div>
+            </div>
+            <div className={styles.freePlan}>
+              <FreePlanDialog
+                texts={t.freePlan}
+                icons={{
+                  gift: <Icon name="volunteer_activism" />,
+                  person: <Icon name="person" />,
+                  school: <Icon name="apartment" />,
+                  next: <Icon name="schedule" />,
+                  close: <Icon name="close" />,
+                }}
+                termsHref={p('premium-terms')}
+                appHref={p(pagePaths.getApp)}
+                dashboardHref={links.schoolsDashboard}
+              />
             </div>
             <p className="body-m muted">
               {s.termsNote} <Link href={p('premium-terms')}>{s.terms}</Link>, <Link href={p('institute-terms')}>{s.schoolTerms}</Link>.

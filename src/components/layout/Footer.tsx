@@ -24,6 +24,7 @@ export function Footer({ locale, path, t }: { locale: Locale; path: string; t: M
               <li><Link href={p(pagePaths.teachers)}>{n.teachers}</Link></li>
               <li><Link href={p(pagePaths.schools)}>{n.schools}</Link></li>
               <li><Link href={p(pagePaths.pricing)}>{n.pricing}</Link></li>
+              <li><Link href={p(pagePaths.directory)}>{t.directory.nav}</Link></li>
               <li><Link href={p(pagePaths.metronome)}>{n.metronome}</Link></li>
               <li><Link href={p(pagePaths.getApp)}>{t.common.getTheApp}</Link></li>
             </ul>
