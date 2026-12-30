@@ -66,7 +66,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
           canonical: localePath(r.locale, r.path),
           languages: Object.fromEntries([...locales.map((l) => [l, localePath(l, r.path)]), ['x-default', localePath('en', r.path)]]),
         },
-    icons: { icon: '/favicon.png', apple: '/apple-touch-icon.png' },
+    icons: { icon: [{ url: '/favicon.ico', sizes: 'any' }, { url: '/favicon.png', type: 'image/png' }], apple: '/apple-touch-icon.png' },
+    manifest: '/manifest.webmanifest',
     openGraph: { title, description, siteName: t.meta.siteName, images: ['/images/hero-small.jpg'], locale: r.locale, type: 'website' },
   };
 }
