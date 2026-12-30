@@ -97,6 +97,7 @@ We do not make decisions about you that are based only on automated processing a
 - Your **teachers** and the **staff of your school** see what they need for your lessons: your name, your lessons, attendance, and the practice and homework you share with them.
 - **Other students** in the same class may see your first name and the first letter of your last name in a class ranking.
 - **Public**: only what you choose to make public, such as a teacher profile or a school listing. Profiles of users under the age of digital consent are never public or searchable.
+- **Reviews of schools**: if you write a review of a school, it is public in the app and on musicjourney.app (search engines can read it too) with your first name, the first letter of your last name and whether you wrote as a parent or an adult student, together with your stars and text. The school can answer it. Only adults who took lessons at the school can write one. Do not name children in a review. You can change or delete your review at any time; a review our team hid for breaking the rules stays hidden, and you can ask us to remove it. When you delete your account, your reviews are hidden at once and removed after 30 days.
 - **Our team**: a small number of people working for Music Journey can see account data (for example your name, email, status and membership) when it is needed for support, safety or the law. What each person can see is limited by their role, every change and every look at contact details is logged with a reason, and they never read your practice notes, recordings, messages or anything marked "Just for me". If our team changes something on your account, it appears in your security log and your data download.
 
 **Service providers** that help us run Music Journey. They may only use your data for us and must keep it safe:
@@ -153,6 +154,8 @@ Our map shows music schools, including schools that do not use Music Journey yet
 | Lesson packages and payments recorded at a school | As long as the school keeps them; deleted 30 days after the school is deleted (the school's own records) |
 | Ended free Premium records | 1 year |
 | Free plan requests and our decisions, and plans we gave on request | 2 years after the decision or after the plan ended |
+| Reviews of schools | As long as you keep them. Hidden at once when you delete your account, removed after 30 days |
+| Reports about content | 1 year after our team handled them. The email of someone who reported without an account: 30 days after |
 | Backups | Until they are replaced, at most 30 days |
 
 Some data may be kept longer if the law requires it or if it is needed for an ongoing legal case.

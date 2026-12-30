@@ -97,6 +97,7 @@ We nemen geen besluiten over jou die alleen gebaseerd zijn op geautomatiseerde v
 - Je **docenten** en het **personeel van je school** zien wat ze nodig hebben voor je lessen: je naam, je lessen, aanwezigheid, en het oefenen en huiswerk dat je met hen deelt.
 - **Andere leerlingen** in dezelfde klas kunnen je voornaam en de eerste letter van je achternaam zien in een klassenranglijst.
 - **Openbaar**: alleen wat je zelf openbaar maakt, zoals een docentprofiel of een schoolvermelding. Profielen van gebruikers onder de leeftijd van digitale toestemming zijn nooit openbaar of doorzoekbaar.
+- **Reviews van scholen**: als je een review van een school schrijft, is die openbaar in de app en op musicjourney.app (ook zoekmachines kunnen hem lezen) met je voornaam, de eerste letter van je achternaam en of je schreef als ouder of als volwassen leerling, samen met je sterren en tekst. De school kan erop antwoorden. Alleen volwassenen die les hadden op de school kunnen er een schrijven. Noem geen kinderen bij naam in een review. Je kunt je review altijd wijzigen of verwijderen; een review die ons team verborg omdat hij de regels breekt, blijft verborgen, en je kunt ons vragen hem te verwijderen. Als je je account verwijdert, worden je reviews meteen verborgen en na 30 dagen verwijderd.
 - **Ons team**: een klein aantal mensen dat voor Music Journey werkt, kan accountgegevens zien (bijvoorbeeld je naam, e-mailadres, status en abonnement) als dat nodig is voor ondersteuning, veiligheid of de wet. Wat iemand kan zien, hangt af van zijn of haar rol. Elke wijziging en elke keer dat iemand contactgegevens bekijkt, wordt met een reden vastgelegd. Ze lezen nooit je oefennotities, opnames, berichten of iets dat als "Alleen voor mij" is gemarkeerd. Als ons team iets aan je account verandert, zie je dat in je beveiligingslogboek en in je gegevensdownload.
 
 **Dienstverleners** die ons helpen Music Journey te laten werken. Zij mogen je gegevens alleen voor ons gebruiken en moeten ze veilig houden:
@@ -153,6 +154,8 @@ Onze kaart toont muziekscholen, ook scholen die Music Journey nog niet gebruiken
 | Lespakketten en betalingen die een school registreert | Zolang de school ze bewaart; verwijderd 30 dagen nadat de school is verwijderd (de eigen administratie van de school) |
 | Gegevens over beëindigd gratis Premium | 1 jaar |
 | Verzoeken om een gratis abonnement en onze besluiten, en abonnementen die we op verzoek gaven | 2 jaar na het besluit of na het einde van het abonnement |
+| Reviews van scholen | Zolang je ze bewaart. Meteen verborgen als je je account verwijdert, na 30 dagen verwijderd |
+| Meldingen over inhoud | 1 jaar nadat ons team ze heeft afgehandeld. Het e-mailadres van iemand die zonder account meldde: na 30 dagen |
 | Back-ups | Tot ze worden vervangen, maximaal 30 dagen |
 
 Sommige gegevens kunnen langer worden bewaard als de wet dat vereist of als ze nodig zijn voor een lopende juridische zaak.

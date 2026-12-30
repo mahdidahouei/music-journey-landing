@@ -21,15 +21,26 @@ const categoryOrder = ['practice', 'lessons', 'homework', 'family', 'teaching', 
 /**
  * W33: the email switches of the person in a signed email link (GET /email-settings?token=).
  * Loading never changes anything (mail scanners open links); only Save and "Turn off all emails"
- * do. A link from one email (`&off=1`) shows and changes only that email's kind.
+ * do. A link from one email shows and changes only that email's kind; with `&off=1` (the email's
+ * own "turn off" link) its switch starts off, saved only when the person presses Save. The token
+ * is taken out of the address bar once read, so it does not stay in history or get shared.
  */
 export function EmailSettings({ texts: e, names, locale }: { texts: Messages['emailSettings']; names: { categories: Record<string, string>; types: Record<string, string> }; locale: Locale }) {
   const [token, setToken] = useState<string | null>(null);
   const [state, setState] = useState<State>({ kind: 'loading' });
 
   useEffect(() => {
-    const tk = new URLSearchParams(location.search).get('token');
+    const params = new URLSearchParams(location.search);
+    const tk = params.get('token');
+    const off = params.get('off') === '1';
     setToken(tk);
+    if (tk) {
+      try {
+        history.replaceState(history.state, '', location.pathname + location.hash);
+      } catch {
+        // Some browsers block it in private modes; the page works the same.
+      }
+    }
     if (!tk) {
       setState({ kind: 'invalid' });
       return;
@@ -40,7 +51,9 @@ export function EmailSettings({ texts: e, names, locale }: { texts: Messages['em
         if (!live) return;
         if (!res.ok) return setState({ kind: 'invalid' });
         const data = (await res.json()) as Settings;
-        setState({ kind: 'ready', data, on: Object.fromEntries(data.types.map((x) => [x.type, x.email])), mode: data.email_mode ?? 'instant', note: null, busy: false });
+        const on = Object.fromEntries(data.types.map((x) => [x.type, x.email]));
+        if (off && data.token_type !== 'all') on[data.token_type] = false;
+        setState({ kind: 'ready', data, on, mode: data.email_mode ?? 'instant', note: null, busy: false });
       })
       .catch(() => live && setState({ kind: 'invalid' }));
     return () => {

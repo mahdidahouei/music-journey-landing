@@ -20,6 +20,8 @@ export type DirectorySchool = {
   branches: DirectoryBranch[];
   reviews: DirectoryReview[];
   updated_at: string;
+  /** The latest change of the school, its reviews or their answers (older exports lack it). */
+  last_changed?: string | null;
 };
 
 export type DirectoryBranch = {
@@ -52,6 +54,17 @@ export type City = { country: string; citySlug: string; city: string; schools: S
 
 const safe = (s: string) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s);
 
+/** Only absolute http(s) links are published (no javascript: or relative links from seeded data). */
+export function safeWebsite(url: string | null | undefined): string | null {
+  if (!url) return null;
+  try {
+    const u = new URL(url);
+    return (u.protocol === 'https:' || u.protocol === 'http:') && u.hostname ? u.href : null;
+  } catch {
+    return null;
+  }
+}
+
 function load(): DirectorySchool[] {
   const file = join(process.cwd(), '.directory/schools.json');
   if (!existsSync(file)) return [];
@@ -70,7 +83,7 @@ function build() {
     const home = s.branches.find((b) => b.city_slug && safe(b.city_slug) && /^[A-Z]{2}$/.test(b.country));
     if (!home || !safe(s.slug) || seen.has(s.slug)) continue;
     seen.add(s.slug);
-    schools.push({ ...s, home: home as School['home'] });
+    schools.push({ ...s, website: safeWebsite(s.website), home: home as School['home'] });
   }
   schools.sort((a, b) => a.name.localeCompare(b.name));
   const cities = new Map<string, City>();

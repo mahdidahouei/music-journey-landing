@@ -97,6 +97,7 @@ Hakkınızda yalnızca otomatik işlemeye dayanan ve hukuki ya da benzer şekild
 - **Öğretmenleriniz** ve **okulunuzun çalışanları** dersleriniz için ihtiyaç duyduklarını görür: adınız, dersleriniz, devam durumunuz ve onlarla paylaştığınız çalışmalar ile ödevler.
 - Aynı sınıftaki **diğer öğrenciler** sınıf sıralamasında adınızı ve soyadınızın ilk harfini görebilir.
 - **Herkese açık**: yalnızca herkese açık yapmayı seçtikleriniz, örneğin bir öğretmen profili veya bir okul kaydı. Dijital rıza yaşının altındaki kullanıcıların profilleri asla herkese açık değildir ve aramada bulunamaz.
+- **Okul yorumları**: Bir okul hakkında yorum yazarsanız, yorumunuz uygulamada ve musicjourney.app'te (arama motorları da okuyabilir) adınız, soyadınızın baş harfi ve veli mi yetişkin öğrenci mi olarak yazdığınızla birlikte, yıldızlarınız ve metninizle herkese açık olur. Okul yoruma cevap verebilir. Yalnızca okulda ders almış yetişkinler yorum yazabilir. Yorumda çocukların adlarını yazmayın. Yorumunuzu istediğiniz zaman değiştirebilir veya silebilirsiniz; ekibimizin kuralları çiğnediği için gizlediği bir yorum gizli kalır ve kaldırılmasını bizden isteyebilirsiniz. Hesabınızı sildiğinizde yorumlarınız hemen gizlenir ve 30 gün sonra silinir.
 - **Ekibimiz**: Music Journey için çalışan az sayıda kişi, destek, güvenlik veya yasal gereklilikler için gerektiğinde hesap verilerini (örneğin adınız, e-posta adresiniz, durumunuz ve üyeliğiniz) görebilir. Herkesin görebildikleri rolüyle sınırlıdır, her değişiklik ve iletişim bilgilerine her bakış bir gerekçeyle kaydedilir. Çalışma notlarınızı, kayıtlarınızı, mesajlarınızı veya "Sadece benim için" olarak işaretlenen hiçbir şeyi asla okumazlar. Ekibimiz hesabınızda bir şeyi değiştirirse, bu güvenlik kaydınızda ve veri indirmenizde görünür.
 
 Music Journey'yi çalıştırmamıza yardımcı olan **hizmet sağlayıcılar**. Verilerinizi yalnızca bizim için kullanabilirler ve güvende tutmak zorundadırlar:
@@ -153,6 +154,8 @@ Haritamız, henüz Music Journey'yi kullanmayan okullar dahil müzik okulların�
 | Ders paketleri ve bir okulda kaydedilen ödemeler | Okul onları sakladığı sürece; okul silindikten 30 gün sonra silinir (okulun kendi kayıtları) |
 | Sona eren ücretsiz Premium kayıtları | 1 yıl |
 | Ücretsiz plan istekleri ve kararlarımız, istek üzerine verdiğimiz planlar | karardan veya planın sona ermesinden 2 yıl sonra |
+| Okul yorumları | Siz tuttuğunuz sürece. Hesabınızı sildiğinizde hemen gizlenir, 30 gün sonra silinir |
+| İçerik şikâyetleri | Ekibimiz ele aldıktan 1 yıl sonra. Hesabı olmadan şikâyet edenin e-postası: 30 gün sonra |
 | Yedekler | Yenilenene kadar, en fazla 30 gün |
 
 Kanun gerektiriyorsa veya devam eden bir hukuki dava için gerekliyse bazı veriler daha uzun süre saklanabilir.

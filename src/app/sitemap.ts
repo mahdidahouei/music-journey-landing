@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map((r) => ({
       url: site + localePath(defaultLocale, r.path),
       alternates: { languages: Object.fromEntries(locales.map((l) => [l, site + localePath(l, r.path)])) },
-      ...(r.route.kind === 'school' ? { lastModified: r.route.school.updated_at } : {}),
+      ...(r.route.kind === 'school' ? { lastModified: r.route.school.last_changed ?? r.route.school.updated_at } : {}),
       changeFrequency: r.route.kind === 'school' || r.route.kind === 'city' ? ('weekly' as const) : ('monthly' as const),
       priority: r.path === '' ? 1 : r.route.kind === 'school' ? 0.5 : 0.6,
     }));

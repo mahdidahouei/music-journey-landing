@@ -97,6 +97,7 @@ No tomamos decisiones sobre usted basadas únicamente en un tratamiento automati
 - Sus **profesores** y el **personal de su escuela** ven lo que necesitan para sus clases: su nombre, sus clases, su asistencia y la práctica y los deberes que comparte con ellos.
 - **Otros alumnos** de la misma clase pueden ver su nombre de pila y la primera letra de su apellido en una clasificación de clase.
 - **Público**: solo lo que usted decida hacer público, como un perfil de profesor o una ficha de escuela. Los perfiles de los usuarios menores de la edad de consentimiento digital nunca son públicos ni se pueden buscar.
+- **Reseñas de escuelas**: si escribe una reseña de una escuela, es pública en la app y en musicjourney.app (también la pueden leer los buscadores) con su nombre, la inicial de su apellido y si escribió como madre o padre o como alumno adulto, junto con sus estrellas y su texto. La escuela puede responderla. Solo los adultos que han tomado clases en la escuela pueden escribir una. No escriba nombres de niños en una reseña. Puede cambiar o borrar su reseña cuando quiera; una reseña que nuestro equipo ocultó por romper las normas sigue oculta, y puede pedirnos que la quitemos. Cuando borra su cuenta, sus reseñas se ocultan al momento y se eliminan después de 30 días.
 - **Nuestro equipo**: un número reducido de personas que trabajan para Music Journey puede ver los datos de la cuenta (por ejemplo, su nombre, correo electrónico, estado y membresía) cuando es necesario para el soporte, la seguridad o la ley. Lo que puede ver cada persona está limitado por su función, cada cambio y cada consulta de los datos de contacto se registran con un motivo, y nunca leen sus notas de práctica, grabaciones, mensajes ni nada marcado como "Solo para mí". Si nuestro equipo cambia algo en su cuenta, aparece en su registro de seguridad y en la descarga de sus datos.
 
 **Proveedores de servicios** que nos ayudan a hacer funcionar Music Journey. Solo pueden utilizar sus datos por cuenta nuestra y deben mantenerlos seguros:
@@ -153,6 +154,8 @@ Nuestro mapa muestra escuelas de música, incluidas escuelas que todavía no uti
 | Paquetes de clases y pagos registrados en una escuela | Mientras la escuela los conserve; se eliminan 30 días después de que se elimine la escuela (son registros propios de la escuela) |
 | Registros de Premium gratis finalizado | 1 año |
 | Solicitudes de planes gratuitos y nuestras decisiones, y planes que dimos a petición | 2 años después de la decisión o del fin del plan |
+| Reseñas de escuelas | Mientras usted las mantenga. Se ocultan al momento cuando borra su cuenta y se eliminan después de 30 días |
+| Denuncias sobre contenido | 1 año después de que nuestro equipo las gestionó. El email de quien denunció sin cuenta: 30 días después |
 | Copias de seguridad | Hasta que se sustituyan, como máximo 30 días |
 
 Algunos datos pueden conservarse durante más tiempo si la ley lo exige o si son necesarios para un procedimiento judicial en curso.

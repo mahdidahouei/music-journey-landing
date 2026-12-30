@@ -59,12 +59,17 @@ from `public/CNAME`.
   every language): `npm run build` first runs `scripts/fetch-directory.mjs`, which downloads the
   API's `GET /api/v1/directory/schools` into `.directory/schools.json` (not committed). The pages,
   their JSON-LD (LocalBusiness + EducationalOrganization with rating and newest reviews) and the
-  sitemap entries are made from it. If the API cannot be reached the build keeps the last download
-  or builds without school pages. `DIRECTORY_FILE=scripts/fixtures/directory-sample.json npm run build`
+  sitemap entries are made from it. If the download fails the build keeps the last download (CI
+  keeps it in an `actions/cache` entry). With no last download, CI (`DIRECTORY_STRICT=1`) fails the
+  build so the live site keeps its school pages; local builds go on without school pages. An API
+  without the export (404) or with zero schools gives no school pages on purpose. Websites that are
+  not `http(s)://` links are left out. `DIRECTORY_FILE=scripts/fixtures/directory-sample.json npm run build`
   builds with two sample schools. The site rebuilds once a day (schedule in `deploy.yml`).
 - **Email settings** (`/<lang>/email-settings?token=`, also `/en/...`): W33, the page every
   notification email links to. Reads `GET /email-settings`, saves with `POST /email-settings` and
-  `POST /email-settings/mode`. Never indexed, never in the sitemap. Kind names come from the app
+  `POST /email-settings/mode`. An email's own "turn off" link (`&off=1`) starts that switch off
+  (saved on Save); the token is removed from the address bar once read. Never indexed, never in the
+  sitemap. Kind names come from the app
   texts (`src/features/email/names.ts`).
 - **Request a plan for free** (W34): a dialog on Pricing that says where to ask (app or dashboard).
 
