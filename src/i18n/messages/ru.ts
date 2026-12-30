@@ -76,6 +76,7 @@ const ru: Messages = {
     getApp: { title: 'Скачать приложение', description: 'Music Journey для iPhone, iPad и Android.' },
     legal: { title: 'Правовые документы', description: 'Условия, конфиденциальность и другие документы Music Journey.' },
     notFound: { title: 'Страница не найдена', description: 'Такой страницы нет.' },
+    open: { title: 'Открыть в приложении', description: 'Откройте эту ссылку в приложении Music Journey.' },
     metronome: {
       title: 'Metronome by Music Journey',
       description:
@@ -685,6 +686,22 @@ const ru: Messages = {
     metronomeTitle: 'Уже доступен: Метроном',
     metronomeText: 'Наш бесплатный механический метроном, офлайн и без рекламы.',
     metronomeCta: 'Посмотреть Метроном',
+  },
+
+  open: {
+    title: 'Открыть в приложении',
+    leads: {
+      generic: 'Эта ссылка открывает приложение Music Journey.',
+      signIn: 'Эта ссылка выполняет вход в приложение Music Journey на том телефоне или планшете, где вы её запросили.',
+      invite: 'Эта ссылка открывает ваше приглашение в приложении Music Journey.',
+    },
+    openButton: 'Открыть Music Journey',
+    phoneHint: 'Откройте ссылку на телефоне или планшете, где установлено Music Journey.',
+    getTitle: 'Ещё нет приложения?',
+    getText: 'Скачайте Music Journey в магазине приложений и откройте ссылку снова.',
+    staffTitle: 'Вы работаете в музыкальной школе?',
+    staffText: 'Владельцы, администраторы и сотрудники ресепшена также могут работать в Music Journey for Schools, в браузере.',
+    staffCta: 'Открыть Music Journey for Schools',
   },
 
   notFound: {

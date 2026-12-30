@@ -34,18 +34,33 @@ export const pagePaths = {
   getApp: 'get-the-app',
   legal: 'legal-documents',
   metronome: 'metronome',
-  notFound: '404',
+  notFound: 'not-found', // not '404': next build writes its own page to out/404/
 } as const;
 
 export type PageKey = keyof typeof pagePaths;
 
+/**
+ * Fallback pages of the app's links (backend/docs/hosting.md in the main repo). The app opens every
+ * https://musicjourney.app/open/... link itself (see public/.well-known); these pages show only when
+ * the app is not installed. Other /open/ addresses land on the 404 page, which sends them to /open/.
+ */
+export const openPages = [
+  { path: 'open', key: 'generic' },
+  { path: 'open/auth/callback', key: 'signIn' },
+  { path: 'open/invite', key: 'invite' },
+] as const satisfies readonly { path: string; key: keyof Messages['open']['leads'] }[];
+
+export const isOpenPath = (path: string) => path === 'open' || path.startsWith('open/');
+
 export type Route =
   | { kind: 'page'; key: PageKey }
   | { kind: 'legal'; doc: (typeof legalDocs)[number] }
-  | { kind: 'metronomeLegal'; doc: (typeof metronomeDocs)[number] };
+  | { kind: 'metronomeLegal'; doc: (typeof metronomeDocs)[number] }
+  | { kind: 'open'; page: (typeof openPages)[number] };
 
 export const routes: { path: string; route: Route }[] = [
   ...(Object.keys(pagePaths) as PageKey[]).map((key) => ({ path: pagePaths[key], route: { kind: 'page', key } as Route })),
   ...legalDocs.map((doc) => ({ path: doc.slug, route: { kind: 'legal', doc } as Route })),
   ...metronomeDocs.map((doc) => ({ path: doc.slug, route: { kind: 'metronomeLegal', doc } as Route })),
+  ...openPages.map((page) => ({ path: page.path, route: { kind: 'open', page } as Route })),
 ];

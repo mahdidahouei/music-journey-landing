@@ -77,6 +77,7 @@ const en = {
     getApp: { title: 'Get the app', description: 'Music Journey for iPhone, iPad and Android.' },
     legal: { title: 'Legal documents', description: 'Terms, privacy and the other Music Journey documents.' },
     notFound: { title: 'Page not found', description: 'This page is not here.' },
+    open: { title: 'Open in the app', description: 'Open this link in the Music Journey app.' },
     metronome: {
       title: 'Metronome by Music Journey',
       description:
@@ -686,6 +687,22 @@ const en = {
     metronomeTitle: 'Already here: the Metronome',
     metronomeText: 'Our free mechanical metronome, offline and without ads.',
     metronomeCta: 'See the Metronome',
+  },
+
+  open: {
+    title: 'Open in the app',
+    leads: {
+      generic: 'This link opens the Music Journey app.',
+      signIn: 'This link signs you in to the Music Journey app, on the phone or tablet where you asked for it.',
+      invite: 'This link opens your invitation in the Music Journey app.',
+    },
+    openButton: 'Open Music Journey',
+    phoneHint: 'Open the link on the phone or tablet where Music Journey is installed.',
+    getTitle: 'No app yet?',
+    getText: 'Get Music Journey from the store, then open the link again.',
+    staffTitle: 'Do you work at a music school?',
+    staffText: 'Owners, admins and receptionists can also work in Music Journey for Schools, in the browser.',
+    staffCta: 'Open Music Journey for Schools',
   },
 
   notFound: {

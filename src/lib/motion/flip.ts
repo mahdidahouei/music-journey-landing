@@ -91,5 +91,5 @@ if(!from||!vt.types||matchMedia('(prefers-reduced-motion: reduce)').matches){vt.
 vt.types.add(from===d.dir?'lang-fade':(d.dir==='rtl'?'flip-rtl':'flip-ltr'));});
 document.addEventListener('DOMContentLoaded',function(){restore();vy=0;});
 var s=localStorage.getItem(K);if(!s){var b=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();s=L.indexOf(b)>=0?b:'en';localStorage.setItem(K,s);}
-if(cur==='en'&&s!=='en'&&L.indexOf(s)>0){location.replace('/'+s+location.pathname+location.search+location.hash);}
+if(cur==='en'&&s!=='en'&&L.indexOf(s)>0&&L.indexOf(location.pathname.split('/')[1])<0){location.replace('/'+s+location.pathname+location.search+location.hash);}
 }catch(e){}})();`;

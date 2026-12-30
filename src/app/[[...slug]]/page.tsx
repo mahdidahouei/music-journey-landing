@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { Contact, Help, Article, Questions } from '@/components/pages/Help';
 import { LegalDoc, LegalIndex, Metronome, MetronomeDoc } from '@/components/pages/Legal';
 import { GetApp, Home, NotFound, Schools, Students, Teachers } from '@/components/pages/Marketing';
+import { Open } from '@/components/pages/Open';
 import { Pricing } from '@/features/pricing/Pricing';
 import { localePath, locales } from '@/i18n/locales';
 import { messages, type Messages } from '@/i18n/messages';
@@ -41,6 +42,7 @@ function titleOf(r: Resolved, t: Messages): { title: string; description: string
   if (r.route.kind === 'metronomeLegal') {
     return { title: legalHtml('legal-metronome', r.locale, r.route.doc.file).title, description: t.meta.metronome.description };
   }
+  if (r.route.kind === 'open') return t.meta.open;
   if (r.route.key === 'article') return { title: t.article.title, description: t.article.intro };
   return t.meta[metaKey[r.route.key]];
 }
@@ -51,13 +53,14 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const t = messages(r.locale);
   const { title, description } = titleOf(r, t);
   const isHome = r.route.kind === 'page' && r.route.key === 'home';
-  const isNotFound = r.route.kind === 'page' && r.route.key === 'notFound';
+  // The 404 page and the app link fallbacks stay out of search results.
+  const unlisted = (r.route.kind === 'page' && r.route.key === 'notFound') || r.route.kind === 'open';
   return {
     metadataBase: new URL(site),
     title: isHome ? title : `${title} | ${t.meta.siteName}`,
     description,
-    robots: isNotFound ? { index: false } : undefined,
-    alternates: isNotFound
+    robots: unlisted ? { index: false } : undefined,
+    alternates: unlisted
       ? undefined
       : {
           canonical: localePath(r.locale, r.path),
@@ -75,6 +78,7 @@ export default async function Page({ params }: Params) {
   const props = { locale: r.locale, t };
   let body: React.ReactNode;
   if (r.route.kind === 'legal') body = <LegalDoc {...props} slug={r.route.doc.slug} file={r.route.doc.file} />;
+  else if (r.route.kind === 'open') body = <Open {...props} page={r.route.page} />;
   else if (r.route.kind === 'metronomeLegal') body = <MetronomeDoc {...props} slug={r.route.doc.slug} file={r.route.doc.file} />;
   else {
     const pages: Record<PageKey, (p: typeof props) => React.ReactNode> = {

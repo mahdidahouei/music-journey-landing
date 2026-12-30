@@ -53,11 +53,37 @@ Every push to `main` builds and deploys with GitHub Actions (`.github/workflows/
 One-time setting: repository Settings, Pages, Source = "GitHub Actions". The custom domain comes
 from `public/CNAME`.
 
+## App links (`/open/`)
+
+The Music Journey app opens every `https://musicjourney.app/open/...` link itself (sign-in links,
+invitations, later notification links; `backend/docs/hosting.md` in the main repo). Every other page
+stays in the browser.
+
+- `public/.well-known/assetlinks.json` (Android): `app.musicjourney` and `app.musicjourney.test`,
+  for now only with the debug key's SHA-256. **Before the first Play release add the upload key's and
+  the Play app signing key's SHA-256** (Play Console, Test and release, App integrity) to the
+  `app.musicjourney` entry.
+- `public/.well-known/apple-app-site-association` (iOS): only `/open/*`. `TEAM_ID` is a
+  placeholder: replace it with the Apple developer team id once the Apple account exists. GitHub
+  Pages serves this file (no extension) as `application/octet-stream`; Apple's CDN accepts that, it
+  only needs HTTPS without redirects.
+- `public/.nojekyll`: nothing runs Jekyll today (Actions deploy), it keeps the dot folder safe if
+  that ever changes. `actions/upload-pages-artifact@v3` packs dot folders; v4 leaves them out
+  unless `include-hidden-files` is set, so check this before upgrading it.
+- `/open/`, `/open/auth/callback/` and `/open/invite/` (every language) are the fallback page shown
+  when the app is not installed: "Open Music Journey" (Android: an intent to `app.musicjourney`,
+  iOS: the `musicjourney://` scheme, computers: a hint to use the phone), store buttons, and a link
+  to the Schools dashboard for school staff. Any other `/open/...` address lands on the 404 page,
+  which sends it to `/open/?link=<the link>`. These pages are not in the sitemap and not indexed.
+- `npm run build` checks all of this (`scripts/postbuild.mjs`): the files, the pages, and the inline
+  scripts run with a fake browser.
+- The admin app's links (`admin.musicjourney.app/.well-known`) are served by the admin web build,
+  not by this site.
+
 ## To do
 
-- App links of the Music Journey app (decided 2026-12-29, `backend/docs/hosting.md` in the main
-  repo): with the Flutter sign-in work, add `public/.well-known/apple-app-site-association` and
-  `public/.well-known/assetlinks.json` that list only `/open/*` paths (app id `app.musicjourney`),
-  and an `/open/...` fallback page: "Open in the app", Google Play and App Store buttons, and for
-  school staff a link to the dashboard. Every other page stays in the browser. Check after the
-  first deploy that `/.well-known/` is served (Actions deploys skip Jekyll, so dot folders should be).
+- After the next deploy, check that `https://musicjourney.app/.well-known/assetlinks.json` and
+  `/.well-known/apple-app-site-association` answer 200 (Google's Statement List tester, Apple's
+  `app-site-association.cdn-apple.com/a/v1/musicjourney.app`).
+- App links: the release SHA-256 values and the Apple team id (section above); set
+  `links.schoolsDashboard` when `schools.musicjourney.app` is live.

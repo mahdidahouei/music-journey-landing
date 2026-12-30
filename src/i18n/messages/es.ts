@@ -76,6 +76,7 @@ const es: Messages = {
     getApp: { title: 'Descargar la app', description: 'Music Journey para iPhone, iPad y Android.' },
     legal: { title: 'Documentos legales', description: 'Condiciones, privacidad y los demás documentos de Music Journey.' },
     notFound: { title: 'Página no encontrada', description: 'Esta página no existe.' },
+    open: { title: 'Abrir en la app', description: 'Abre este enlace en la app Music Journey.' },
     metronome: {
       title: 'Metronome by Music Journey',
       description:
@@ -685,6 +686,22 @@ const es: Messages = {
     metronomeTitle: 'Ya disponible: el Metrónomo',
     metronomeText: 'Nuestro metrónomo mecánico gratuito, sin conexión y sin anuncios.',
     metronomeCta: 'Ver el Metrónomo',
+  },
+
+  open: {
+    title: 'Abrir en la app',
+    leads: {
+      generic: 'Este enlace abre la app Music Journey.',
+      signIn: 'Este enlace inicia tu sesión en la app Music Journey, en el teléfono o la tableta donde lo pediste.',
+      invite: 'Este enlace abre tu invitación en la app Music Journey.',
+    },
+    openButton: 'Abrir Music Journey',
+    phoneHint: 'Abre el enlace en el teléfono o la tableta donde tienes instalada Music Journey.',
+    getTitle: '¿Aún no tienes la app?',
+    getText: 'Descarga Music Journey en la tienda y vuelve a abrir el enlace.',
+    staffTitle: '¿Trabajas en una escuela de música?',
+    staffText: 'Propietarios, administradores y recepcionistas también pueden trabajar en Music Journey for Schools, en el navegador.',
+    staffCta: 'Abrir Music Journey for Schools',
   },
 
   notFound: {

@@ -76,6 +76,7 @@ const fa: Messages = {
     getApp: { title: 'دریافت برنامه', description: 'Music Journey برای iPhone، iPad و Android.' },
     legal: { title: 'اسناد حقوقی', description: 'شرایط، حریم خصوصی و دیگر اسناد Music Journey.' },
     notFound: { title: 'صفحه پیدا نشد', description: 'این صفحه وجود ندارد.' },
+    open: { title: 'باز کردن در برنامه', description: 'این لینک را در برنامه Music Journey باز کنید.' },
     metronome: {
       title: 'Metronome by Music Journey',
       description:
@@ -685,6 +686,22 @@ const fa: Messages = {
     metronomeTitle: 'همین حالا در دسترس: مترونوم',
     metronomeText: 'مترونوم مکانیکی رایگان ما، آفلاین و بدون تبلیغات.',
     metronomeCta: 'دیدن مترونوم',
+  },
+
+  open: {
+    title: 'باز کردن در برنامه',
+    leads: {
+      generic: 'این لینک برنامه Music Journey را باز می‌کند.',
+      signIn: 'این لینک شما را در برنامه Music Journey وارد می‌کند، روی همان گوشی یا تبلتی که ورود را از آن درخواست کردید.',
+      invite: 'این لینک دعوت‌نامه شما را در برنامه Music Journey باز می‌کند.',
+    },
+    openButton: 'باز کردن Music Journey',
+    phoneHint: 'لینک را روی گوشی یا تبلتی باز کنید که Music Journey روی آن نصب است.',
+    getTitle: 'هنوز برنامه را ندارید؟',
+    getText: 'Music Journey را از فروشگاه دریافت کنید و سپس لینک را دوباره باز کنید.',
+    staffTitle: 'در یک آموزشگاه موسیقی کار می‌کنید؟',
+    staffText: 'مالکان، مدیران و پذیرش‌ها می‌توانند در مرورگر با Music Journey for Schools هم کار کنند.',
+    staffCta: 'باز کردن Music Journey for Schools',
   },
 
   notFound: {

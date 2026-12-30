@@ -76,6 +76,7 @@ const tr: Messages = {
     getApp: { title: "Uygulamayı indirin", description: "iPhone, iPad ve Android için Music Journey." },
     legal: { title: "Yasal belgeler", description: "Şartlar, gizlilik ve Music Journey'nin diğer belgeleri." },
     notFound: { title: "Sayfa bulunamadı", description: "Bu sayfa burada değil." },
+    open: { title: "Uygulamada aç", description: "Bu bağlantıyı Music Journey uygulamasında açın." },
     metronome: {
       title: "Metronome by Music Journey",
       description:
@@ -685,6 +686,22 @@ const tr: Messages = {
     metronomeTitle: "Şimdiden burada: Metronom",
     metronomeText: "Ücretsiz mekanik metronomumuz, çevrimdışı ve reklamsız.",
     metronomeCta: "Metronom'u görün",
+  },
+
+  open: {
+    title: "Uygulamada aç",
+    leads: {
+      generic: "Bu bağlantı Music Journey uygulamasını açar.",
+      signIn: "Bu bağlantı, istediğiniz telefon veya tablette Music Journey uygulamasına giriş yapmanızı sağlar.",
+      invite: "Bu bağlantı davetinizi Music Journey uygulamasında açar.",
+    },
+    openButton: "Music Journey'i aç",
+    phoneHint: "Bağlantıyı Music Journey'in yüklü olduğu telefon veya tablette açın.",
+    getTitle: "Uygulamanız yok mu?",
+    getText: "Music Journey'i mağazadan indirin, ardından bağlantıyı yeniden açın.",
+    staffTitle: "Bir müzik okulunda mı çalışıyorsunuz?",
+    staffText: "Okul sahipleri, yöneticiler ve resepsiyon görevlileri tarayıcıda Music Journey for Schools ile de çalışabilir.",
+    staffCta: "Music Journey for Schools'u aç",
   },
 
   notFound: {

@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.musicjourney",
+      "sha256_cert_fingerprints": [
+        "E0:5E:8C:FE:33:3C:93:32:BF:9E:F1:B5:40:AD:17:3C:7C:BB:92:B5:98:D7:5A:4C:98:AC:06:8B:73:56:1D:46"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.musicjourney.test",
+      "sha256_cert_fingerprints": [
+        "E0:5E:8C:FE:33:3C:93:32:BF:9E:F1:B5:40:AD:17:3C:7C:BB:92:B5:98:D7:5A:4C:98:AC:06:8B:73:56:1D:46"
+      ]
+    }
+  }
+]

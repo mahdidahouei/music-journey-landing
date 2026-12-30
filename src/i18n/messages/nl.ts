@@ -76,6 +76,7 @@ const nl: Messages = {
     getApp: { title: 'Download de app', description: 'Music Journey voor iPhone, iPad en Android.' },
     legal: { title: 'Juridische documenten', description: 'Voorwaarden, privacy en de andere documenten van Music Journey.' },
     notFound: { title: 'Pagina niet gevonden', description: 'Deze pagina bestaat niet.' },
+    open: { title: 'Openen in de app', description: 'Open deze link in de Music Journey-app.' },
     metronome: {
       title: 'Metronome by Music Journey',
       description:
@@ -685,6 +686,22 @@ const nl: Messages = {
     metronomeTitle: 'Er al: de Metronoom',
     metronomeText: 'Onze gratis mechanische metronoom, offline en zonder advertenties.',
     metronomeCta: 'Bekijk de Metronoom',
+  },
+
+  open: {
+    title: 'Openen in de app',
+    leads: {
+      generic: 'Deze link opent de Music Journey-app.',
+      signIn: 'Met deze link log je in bij de Music Journey-app, op de telefoon of tablet waar je hem hebt aangevraagd.',
+      invite: 'Deze link opent je uitnodiging in de Music Journey-app.',
+    },
+    openButton: 'Music Journey openen',
+    phoneHint: 'Open de link op de telefoon of tablet waarop Music Journey staat.',
+    getTitle: 'Nog geen app?',
+    getText: 'Download Music Journey in de winkel en open de link daarna opnieuw.',
+    staffTitle: 'Werk je bij een muziekschool?',
+    staffText: 'Eigenaren, beheerders en receptionisten kunnen ook werken in Music Journey for Schools, in de browser.',
+    staffCta: 'Music Journey for Schools openen',
   },
 
   notFound: {

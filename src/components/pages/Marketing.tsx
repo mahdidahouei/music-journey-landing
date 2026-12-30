@@ -6,6 +6,7 @@ import { localePath, type Locale } from '@/i18n/locales';
 import type { Messages } from '@/i18n/messages';
 import { links } from '@/site/links';
 import { pagePaths } from '@/site/pages';
+import { openRedirect } from './Open';
 
 type P = { locale: Locale; t: Messages };
 
@@ -238,6 +239,7 @@ export function NotFound({ locale, t }: P) {
         <p className="big-code">{t.notFound.code}</p>
         <h1 className="headline-l">{t.notFound.title}</h1>
         <p className="muted">{t.notFound.text}</p>
+        <script dangerouslySetInnerHTML={{ __html: openRedirect }} />
         <div className="actions">
           <Button href={p('')}>{t.notFound.home}</Button>
           <Button href={p(pagePaths.help)} variant="outlined">
