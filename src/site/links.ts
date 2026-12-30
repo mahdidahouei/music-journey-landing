@@ -5,7 +5,7 @@
 export const links = {
   appStore: null as string | null,
   googlePlay: null as string | null,
-  schoolsDashboard: null as string | null, // https://schools.musicjourney.app when it is live
+  schoolsDashboard: 'https://schools.musicjourney.app' as string | null,
   metronomeGooglePlay: null as string | null,
   metronomeAppStore: null as string | null,
   support: 'support@musicjourney.app',
