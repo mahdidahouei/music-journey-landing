@@ -1,12 +1,14 @@
 # Gebruiksvoorwaarden
 
-Laatst bijgewerkt: 28 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Deze voorwaarden leggen de regels uit voor het gebruik van Music Journey. Lees ze goed. Als je er niet mee akkoord gaat, gebruik Music Journey dan niet.
 
 ## 1. Wie we zijn
 
 Music Journey is een merk dat wordt beheerd door **Mahdi Arabpour Dahouei**, een individuele ontwikkelaar die in Turkije woont ("we", "wij", "ons"). Music Journey wordt op dit moment niet door een bedrijf beheerd.
+
+In de App Store wordt de Music Journey-app voor ons gepubliceerd door **Afterhours Bookings**, en Afterhours Bookings is de verkoper van Premium dat je daar koopt. In Google Play wordt de app gepubliceerd door Mahdi Arabpour Dahouei. In elke store wordt Music Journey beheerd door Mahdi Arabpour Dahouei volgens deze voorwaarden.
 
 Postadres: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 E-mail: support@musicjourney.app
@@ -93,7 +95,8 @@ Je mag niet:
 ## 10. Premium en betalingen
 
 - Veel functies zijn gratis. Premium is een betaald abonnement dat meer functies ontgrendelt.
-- Als je Premium koopt in de iPhone- of Android-app, verloopt de aankoop via de App Store of Google Play en gelden hun regels voor betaling, verlenging en terugbetaling.
+- Als je Premium koopt in de iPhone- of Android-app, verloopt de aankoop via de App Store of Google Play en gelden hun regels voor betaling, verlenging en terugbetaling. Terugbetalingen worden afgehandeld door Apple of Google.
+- In de App Store is Afterhours Bookings de verkoper: Apple brengt de kosten bij je in rekening en betaalt het geld aan Afterhours Bookings. In Google Play is Mahdi Arabpour Dahouei de verkoper. In beide gevallen leveren wij Premium volgens deze voorwaarden.
 - Meer details staan in de Voorwaarden Premium-abonnement. Muziekscholen hebben hun eigen abonnementen in de Voorwaarden voor scholen.
 - Als betalingen tussen leerlingen, scholen en docenten in de app beschikbaar komen, gelden er extra voorwaarden. Die laten we je zien voordat je ze gebruikt.
 

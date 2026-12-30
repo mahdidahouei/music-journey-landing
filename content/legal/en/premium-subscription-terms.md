@@ -38,6 +38,11 @@ In a free version of Music Journey (see the Terms of Service), there is no Premi
 - Purchases in the app are made through the Apple App Store or Google Play. Their terms for payment and refunds apply, and refund requests are handled by them:
   - Apple: reportaproblem.apple.com
   - Google: through Google Play, Order history
+- **Who sells Premium in each store:**
+  - **App Store** (Apple devices): the seller is **Afterhours Bookings**, which publishes the Music Journey app on the App Store for us. Apple charges you and pays the money to Afterhours Bookings.
+  - **Google Play** (Android): the seller is **Mahdi Arabpour Dahouei**. Google charges you and pays the money to him.
+  - In both stores, Premium and Music Journey are provided by Mahdi Arabpour Dahouei, the operator of Music Journey, under these terms and the Terms of Service.
+- We cannot refund or change a store payment ourselves. For questions about a charge, a refund or your payment method, contact Apple or Google as above. For questions about Premium features, write to support@musicjourney.app.
 
 ## 6. Right of withdrawal
 

@@ -6,7 +6,7 @@ This policy explains which personal data Music Journey collects, why, how long w
 
 ## 1. Who is responsible
 
-Music Journey is operated by **Mahdi Arabpour Dahouei**, an individual developer living in Türkiye ("we", "us"). As the operator, Mahdi Arabpour Dahouei is responsible for your personal data in Music Journey (the "controller", in Turkish "veri sorumlusu").
+Music Journey is operated by **Mahdi Arabpour Dahouei**, an individual developer living in Türkiye ("we", "us"). As the operator, Mahdi Arabpour Dahouei is responsible for your personal data in Music Journey (the "controller", in Turkish "veri sorumlusu"). This is the same in every app store, also on the App Store, where Afterhours Bookings publishes the app for us (see section 5).
 
 Postal address: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Email for privacy questions: privacy@musicjourney.app
@@ -111,7 +111,9 @@ We do not make decisions about you that are based only on automated processing a
 | Google (sign-in, Firebase Cloud Messaging) | Sign in with Google, push notifications | United States and EU |
 | Apple (Sign in with Apple, push notifications) | Sign in with Apple, push notifications | United States and EU |
 | Mapbox | Showing maps | United States |
-| Apple App Store and Google Play | Selling and managing Premium subscriptions in the app | United States and EU |
+| Apple App Store and Google Play | Selling and managing Premium subscriptions in the app, payments and refunds | United States and EU |
+
+**Afterhours Bookings**, which publishes the Music Journey app on the App Store for us and is the seller of Premium bought there. Apple gives the seller only what it gives every App Store seller: summed-up sales and payment reports, app usage statistics and crash reports without names or contact details, and the ratings and reviews you post in the App Store. Afterhours Bookings does not receive your account data, has no access to Music Journey or our servers, and we send it no personal data. It is not responsible for your personal data in Music Journey; we are.
 
 **Others**, only when needed:
 - authorities, when the law requires it, or to protect someone in danger, in particular a child;

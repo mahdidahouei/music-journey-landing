@@ -38,6 +38,11 @@
 - خریدها در برنامه از طریق Apple App Store یا Google Play انجام می‌شوند. شرایط آن‌ها برای پرداخت و بازپرداخت اعمال می‌شود و درخواست‌های بازپرداخت توسط آن‌ها رسیدگی می‌شوند:
   - Apple: reportaproblem.apple.com
   - Google: از طریق Google Play، بخش Order history
+- **چه کسی Premium را در هر فروشگاه می‌فروشد:**
+  - **App Store** (دستگاه‌های Apple): فروشنده **Afterhours Bookings** است که برنامه Music Journey را از طرف ما در App Store منتشر می‌کند. Apple مبلغ را از شما دریافت می‌کند و پول را به Afterhours Bookings می‌پردازد.
+  - **Google Play** (Android): فروشنده **Mahdi Arabpour Dahouei** است. Google مبلغ را از شما دریافت می‌کند و پول را به او می‌پردازد.
+  - در هر دو فروشگاه، Premium و Music Journey را Mahdi Arabpour Dahouei، اداره‌کننده Music Journey، طبق این شرایط و شرایط استفاده از خدمات ارائه می‌دهد.
+- ما خودمان نمی‌توانیم پرداختی را که در فروشگاه انجام شده بازپرداخت یا تغییر دهیم. برای سؤال درباره یک برداشت، بازپرداخت یا روش پرداخت خود، همان‌طور که در بالا آمده با Apple یا Google تماس بگیرید. برای سؤال درباره امکانات Premium به support@musicjourney.app بنویسید.
 
 ## 6. حق انصراف
 

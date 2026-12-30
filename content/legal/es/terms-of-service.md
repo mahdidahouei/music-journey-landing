@@ -1,12 +1,14 @@
 # Condiciones del Servicio
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Estas condiciones explican las normas para usar Music Journey. Le rogamos que las lea. Si no está de acuerdo, no utilice Music Journey.
 
 ## 1. Quiénes somos
 
 Music Journey es una marca gestionada por **Mahdi Arabpour Dahouei**, un desarrollador individual que vive en Türkiye ("nosotros", "nos", "nuestro"). En este momento, Music Journey no está gestionado por una empresa.
+
+En App Store, la aplicación Music Journey la publica **Afterhours Bookings** por nosotros, y Afterhours Bookings es el vendedor de Premium comprado allí. En Google Play, la aplicación la publica Mahdi Arabpour Dahouei. En todas las tiendas, Music Journey está gestionado por Mahdi Arabpour Dahouei según estas condiciones.
 
 Dirección postal: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Correo electrónico: support@musicjourney.app
@@ -93,7 +95,8 @@ Usted no debe:
 ## 10. Premium y pagos
 
 - Muchas funciones son gratuitas. Premium es una suscripción de pago que desbloquea más funciones.
-- Si compra Premium en la aplicación para iPhone o Android, lo compra a través de App Store o Google Play, y se aplican sus normas de pago, renovación y reembolso.
+- Si compra Premium en la aplicación para iPhone o Android, lo compra a través de App Store o Google Play, y se aplican sus normas de pago, renovación y reembolso. Los reembolsos los gestionan Apple o Google.
+- En App Store, el vendedor es Afterhours Bookings: Apple le cobra a usted y paga el dinero a Afterhours Bookings. En Google Play, el vendedor es Mahdi Arabpour Dahouei. En ambos casos, nosotros prestamos Premium según estas condiciones.
 - Encontrará más detalles en las Condiciones de la Suscripción Premium. Las escuelas de música tienen sus propios planes en las Condiciones para Escuelas.
 - Cuando los pagos entre alumnos, escuelas y profesores estén disponibles en la aplicación, se aplicarán condiciones adicionales. Se las mostraremos antes de que utilice estas funciones.
 

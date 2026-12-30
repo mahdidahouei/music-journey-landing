@@ -9,6 +9,13 @@ Music Journey (musicjourney.app) نام تجاری‌ای است که توسط �
 
 Music Journey در حال حاضر توسط یک شرکت اداره نمی‌شود. وقتی شرکتی برای Music Journey تأسیس شود، این صفحه اطلاعات آن را نشان خواهد داد و از قبل به کاربران اطلاع داده می‌شود.
 
+## فروشگاه‌های برنامه
+
+- **App Store** (iPhone، iPad و Mac): برنامه Music Journey و مترونوم را **Afterhours Bookings** ([AFTERHOURS BOOKINGS ADDRESS]، [AFTERHOURS BOOKINGS REGISTRATION NUMBER]) از طرف ما منتشر می‌کند. Afterhours Bookings فروشنده Premium خریداری‌شده در App Store است: Apple مبلغ را دریافت می‌کند و به Afterhours Bookings می‌پردازد.
+- **Google Play** (Android): برنامه‌ها را Mahdi Arabpour Dahouei منتشر می‌کند که فروشنده Premium خریداری‌شده در آنجا هم هست.
+- در همه فروشگاه‌ها، Music Journey همان‌طور که در بالا آمده توسط Mahdi Arabpour Dahouei اداره می‌شود و او مسئول داده‌های شخصی شماست.
+- پرداخت‌ها و بازپرداخت‌ها در App Store را Apple (reportaproblem.apple.com) و در Google Play را Google (Google Play، بخش Order history) انجام می‌دهد. برای هر موضوع دیگری از راه‌های تماس زیر استفاده کنید.
+
 ## تماس با ما
 
 | برای | ایمیل |

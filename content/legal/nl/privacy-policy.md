@@ -6,7 +6,7 @@ Dit beleid legt uit welke persoonsgegevens Music Journey verzamelt, waarom, hoe 
 
 ## 1. Wie verantwoordelijk is
 
-Music Journey wordt beheerd door **Mahdi Arabpour Dahouei**, een individuele ontwikkelaar die in Turkije woont ("we", "ons"). Als beheerder is Mahdi Arabpour Dahouei verantwoordelijk voor je persoonsgegevens in Music Journey (de "verwerkingsverantwoordelijke", in het Turks "veri sorumlusu").
+Music Journey wordt beheerd door **Mahdi Arabpour Dahouei**, een individuele ontwikkelaar die in Turkije woont ("we", "ons"). Als beheerder is Mahdi Arabpour Dahouei verantwoordelijk voor je persoonsgegevens in Music Journey (de "verwerkingsverantwoordelijke", in het Turks "veri sorumlusu"). Dit geldt in elke app store, ook in de App Store, waar Afterhours Bookings de app voor ons publiceert (zie artikel 5).
 
 Postadres: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 E-mail voor privacyvragen: privacy@musicjourney.app
@@ -111,7 +111,9 @@ We nemen geen besluiten over jou die alleen gebaseerd zijn op geautomatiseerde v
 | Google (inloggen, Firebase Cloud Messaging) | Inloggen met Google, pushmeldingen | Verenigde Staten en EU |
 | Apple (Inloggen met Apple, pushmeldingen) | Inloggen met Apple, pushmeldingen | Verenigde Staten en EU |
 | Mapbox | Kaarten tonen | Verenigde Staten |
-| Apple App Store en Google Play | Premium-abonnementen in de app verkopen en beheren | Verenigde Staten en EU |
+| Apple App Store en Google Play | Premium-abonnementen in de app verkopen en beheren, betalingen en terugbetalingen | Verenigde Staten en EU |
+
+**Afterhours Bookings**, dat de Music Journey-app voor ons in de App Store publiceert en de verkoper is van Premium dat daar wordt gekocht. Apple geeft de verkoper alleen wat het elke verkoper in de App Store geeft: opgetelde verkoop- en betalingsrapporten, gebruiksstatistieken van de app en crashrapporten zonder namen of contactgegevens, en de beoordelingen en recensies die je in de App Store plaatst. Afterhours Bookings ontvangt je accountgegevens niet, heeft geen toegang tot Music Journey of onze servers, en wij sturen het geen persoonsgegevens. Het is niet verantwoordelijk voor je persoonsgegevens in Music Journey; dat zijn wij.
 
 **Anderen**, alleen als dat nodig is:
 - autoriteiten, als de wet dat vereist, of om iemand in gevaar te beschermen, in het bijzonder een kind;

@@ -1,12 +1,14 @@
 # Terms of Service
 
-Last updated: 28 December 2026
+Last updated: 30 December 2026
 
 These terms explain the rules for using Music Journey. Please read them. If you do not agree, please do not use Music Journey.
 
 ## 1. Who we are
 
 Music Journey is a brand operated by **Mahdi Arabpour Dahouei**, an individual developer living in Türkiye ("we", "us", "our"). Music Journey is not run by a company at this time.
+
+On the App Store, the Music Journey app is published by **Afterhours Bookings** for us, and Afterhours Bookings is the seller of Premium bought there. On Google Play, the app is published by Mahdi Arabpour Dahouei. In every store, Music Journey is operated by Mahdi Arabpour Dahouei under these terms.
 
 Postal address: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Email: support@musicjourney.app
@@ -93,7 +95,8 @@ You must not:
 ## 10. Premium and payments
 
 - Many features are free. Premium is a paid subscription that unlocks more features.
-- If you buy Premium in the iPhone or Android app, you buy it through the App Store or Google Play, and their rules for payment, renewal and refunds apply.
+- If you buy Premium in the iPhone or Android app, you buy it through the App Store or Google Play, and their rules for payment, renewal and refunds apply. Refunds are handled by Apple or Google.
+- In the App Store, the seller is Afterhours Bookings: Apple charges you and pays the money to Afterhours Bookings. In Google Play, the seller is Mahdi Arabpour Dahouei. In both cases we provide Premium under these terms.
 - More details are in the Premium Subscription Terms. Music schools have their own plans in the School Terms.
 - When payments between students, schools and teachers become available in the app, extra terms will apply. We will show them to you before you use these features.
 

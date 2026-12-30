@@ -38,6 +38,11 @@ En una versión gratuita de Music Journey (consulte las Condiciones del Servicio
 - Las compras en la aplicación se realizan a través de Apple App Store o Google Play. Se aplican sus condiciones de pago y reembolso, y las solicitudes de reembolso las tramitan ellos:
   - Apple: reportaproblem.apple.com
   - Google: a través de Google Play, Historial de pedidos
+- **Quién vende Premium en cada tienda:**
+  - **App Store** (dispositivos Apple): el vendedor es **Afterhours Bookings**, que publica la aplicación Music Journey en App Store por nosotros. Apple le cobra a usted y paga el dinero a Afterhours Bookings.
+  - **Google Play** (Android): el vendedor es **Mahdi Arabpour Dahouei**. Google le cobra a usted y le paga el dinero a él.
+  - En ambas tiendas, Premium y Music Journey los presta Mahdi Arabpour Dahouei, el operador de Music Journey, según estas condiciones y las Condiciones del Servicio.
+- No podemos reembolsar ni cambiar nosotros mismos un pago hecho en una tienda. Para preguntas sobre un cargo, un reembolso o su método de pago, contacte con Apple o Google como se indica arriba. Para preguntas sobre las funciones de Premium, escriba a support@musicjourney.app.
 
 ## 6. Derecho de desistimiento
 

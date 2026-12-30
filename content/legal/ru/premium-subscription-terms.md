@@ -38,6 +38,11 @@
 - Покупки в приложении совершаются через Apple App Store или Google Play. Применяются их условия оплаты и возврата средств, и запросы на возврат обрабатывают они:
   - Apple: reportaproblem.apple.com
   - Google: через Google Play, История заказов
+- **Кто продает Premium в каждом магазине:**
+  - **App Store** (устройства Apple): продавец - **Afterhours Bookings**, которая публикует приложение Music Journey в App Store от нашего имени. Apple списывает с вас оплату и перечисляет деньги Afterhours Bookings.
+  - **Google Play** (Android): продавец - **Mahdi Arabpour Dahouei**. Google списывает с вас оплату и перечисляет деньги ему.
+  - В обоих магазинах Premium и Music Journey предоставляет Mahdi Arabpour Dahouei, управляющий Music Journey, на основании этих условий и Условий использования.
+- Мы не можем сами вернуть или изменить платеж, сделанный в магазине. По вопросам о списании, возврате или способе оплаты обращайтесь в Apple или Google, как указано выше. По вопросам о функциях Premium пишите на support@musicjourney.app.
 
 ## 6. Право на отказ
 

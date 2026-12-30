@@ -6,7 +6,7 @@ Bu politika, Music Journey'nin hangi kişisel verileri topladığını, neden to
 
 ## 1. Kim sorumludur
 
-Music Journey, Türkiye'de yaşayan bireysel geliştirici **Mahdi Arabpour Dahouei** ("biz") tarafından işletilir. İşleten olarak Music Journey'deki kişisel verilerinizden Mahdi Arabpour Dahouei sorumludur ("veri sorumlusu", İngilizcede "controller").
+Music Journey, Türkiye'de yaşayan bireysel geliştirici **Mahdi Arabpour Dahouei** ("biz") tarafından işletilir. İşleten olarak Music Journey'deki kişisel verilerinizden Mahdi Arabpour Dahouei sorumludur ("veri sorumlusu", İngilizcede "controller"). Bu, tüm uygulama mağazalarında aynıdır; uygulamanın bizim adımıza Afterhours Bookings tarafından yayınlandığı App Store'da da (5. bölüme bakın).
 
 Posta adresi: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Gizlilik soruları için e-posta: privacy@musicjourney.app
@@ -111,7 +111,9 @@ Music Journey'yi çalıştırmamıza yardımcı olan **hizmet sağlayıcılar**.
 | Google (oturum açma, Firebase Cloud Messaging) | Google ile oturum açma, anlık bildirimler | Amerika Birleşik Devletleri ve AB |
 | Apple (Apple ile Giriş Yap, anlık bildirimler) | Apple ile oturum açma, anlık bildirimler | Amerika Birleşik Devletleri ve AB |
 | Mapbox | Haritaları göstermek | Amerika Birleşik Devletleri |
-| Apple App Store ve Google Play | Uygulamada Premium aboneliklerin satışı ve yönetimi | Amerika Birleşik Devletleri ve AB |
+| Apple App Store ve Google Play | Uygulamada Premium aboneliklerin satışı ve yönetimi, ödemeler ve iadeler | Amerika Birleşik Devletleri ve AB |
+
+**Afterhours Bookings**: Music Journey uygulamasını bizim adımıza App Store'da yayınlar ve orada satın alınan Premium'un satıcısıdır. Apple satıcıya yalnızca her App Store satıcısına verdiğini verir: toplu satış ve ödeme raporları, uygulama kullanım istatistikleri ve isim veya iletişim bilgisi içermeyen çökme raporları, ayrıca App Store'da paylaştığınız puan ve yorumlar. Afterhours Bookings hesap verilerinizi almaz, Music Journey'ye veya sunucularımıza erişimi yoktur ve ona hiçbir kişisel veri göndermeyiz. Music Journey'deki kişisel verilerinizden o değil, biz sorumluyuz.
 
 **Diğerleri**, yalnızca gerektiğinde:
 - kanun gerektirdiğinde veya tehlikedeki birini, özellikle bir çocuğu korumak için resmi makamlar;

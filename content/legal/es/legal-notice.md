@@ -9,6 +9,13 @@ Dirección postal: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağ�
 
 En este momento, Music Journey no está gestionado por una empresa. Cuando se constituya una empresa para Music Journey, esta página mostrará sus datos y se informará a los usuarios con antelación.
 
+## Tiendas de aplicaciones
+
+- **App Store** (iPhone, iPad y Mac): la aplicación Music Journey y el Metrónomo los publica **Afterhours Bookings** ([AFTERHOURS BOOKINGS ADDRESS], [AFTERHOURS BOOKINGS REGISTRATION NUMBER]) por nosotros. Afterhours Bookings es el vendedor de Premium comprado en App Store: Apple cobra el pago y lo paga a Afterhours Bookings.
+- **Google Play** (Android): las aplicaciones las publica Mahdi Arabpour Dahouei, que también es el vendedor de Premium comprado allí.
+- En todas las tiendas, Music Journey está gestionado por Mahdi Arabpour Dahouei, como se indica arriba, y él es responsable de sus datos personales.
+- Los pagos y reembolsos en App Store los gestiona Apple (reportaproblem.apple.com); en Google Play, Google (Google Play, Historial de pedidos). Para todo lo demás, use los contactos de abajo.
+
 ## Contacto
 
 | Para | Correo electrónico |

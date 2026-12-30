@@ -38,6 +38,11 @@ In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) is er geen P
 - Aankopen in de app verlopen via de Apple App Store of Google Play. Hun voorwaarden voor betaling en terugbetaling zijn van toepassing, en verzoeken om terugbetaling worden door hen behandeld:
   - Apple: reportaproblem.apple.com
   - Google: via Google Play, Bestelgeschiedenis
+- **Wie Premium verkoopt in elke store:**
+  - **App Store** (Apple-apparaten): de verkoper is **Afterhours Bookings**, dat de Music Journey-app voor ons in de App Store publiceert. Apple brengt de kosten bij je in rekening en betaalt het geld aan Afterhours Bookings.
+  - **Google Play** (Android): de verkoper is **Mahdi Arabpour Dahouei**. Google brengt de kosten bij je in rekening en betaalt het geld aan hem.
+  - In beide stores worden Premium en Music Journey geleverd door Mahdi Arabpour Dahouei, de beheerder van Music Journey, volgens deze voorwaarden en de Gebruiksvoorwaarden.
+- We kunnen een betaling in een store niet zelf terugbetalen of wijzigen. Voor vragen over een afschrijving, een terugbetaling of je betaalmethode neem je contact op met Apple of Google zoals hierboven. Voor vragen over Premium-functies schrijf je naar support@musicjourney.app.
 
 ## 6. Herroepingsrecht
 

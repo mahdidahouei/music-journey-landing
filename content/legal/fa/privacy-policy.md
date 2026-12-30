@@ -6,7 +6,7 @@
 
 ## 1. چه کسی مسئول است
 
-Music Journey توسط **Mahdi Arabpour Dahouei** اداره می‌شود، یک توسعه‌دهنده مستقل که در ترکیه زندگی می‌کند ("ما"). Mahdi Arabpour Dahouei به عنوان اداره‌کننده، مسئول داده‌های شخصی شما در Music Journey است (کنترل‌کننده یا "controller"، به ترکی "veri sorumlusu").
+Music Journey توسط **Mahdi Arabpour Dahouei** اداره می‌شود، یک توسعه‌دهنده مستقل که در ترکیه زندگی می‌کند ("ما"). Mahdi Arabpour Dahouei به عنوان اداره‌کننده، مسئول داده‌های شخصی شما در Music Journey است (کنترل‌کننده یا "controller"، به ترکی "veri sorumlusu"). این در همه فروشگاه‌های برنامه یکسان است، از جمله در App Store که Afterhours Bookings برنامه را از طرف ما منتشر می‌کند (بخش 5 را ببینید).
 
 نشانی پستی: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 ایمیل برای پرسش‌های مربوط به حریم خصوصی: privacy@musicjourney.app
@@ -111,7 +111,9 @@ Music Journey توسط **Mahdi Arabpour Dahouei** اداره می‌شود، ی�
 | Google (ورود، Firebase Cloud Messaging) | ورود با Google، اعلان‌های فوری (push) | ایالات متحده و اتحادیه اروپا |
 | Apple (Sign in with Apple، اعلان‌های فوری) | ورود با Apple، اعلان‌های فوری (push) | ایالات متحده و اتحادیه اروپا |
 | Mapbox | نمایش نقشه‌ها | ایالات متحده |
-| Apple App Store و Google Play | فروش و مدیریت اشتراک‌های Premium در برنامه | ایالات متحده و اتحادیه اروپا |
+| Apple App Store و Google Play | فروش و مدیریت اشتراک‌های Premium در برنامه، پرداخت‌ها و بازپرداخت‌ها | ایالات متحده و اتحادیه اروپا |
+
+**Afterhours Bookings** که برنامه Music Journey را از طرف ما در App Store منتشر می‌کند و فروشنده Premium خریداری‌شده در آنجاست. Apple به فروشنده فقط همان چیزی را می‌دهد که به هر فروشنده App Store می‌دهد: گزارش‌های جمع‌بندی‌شده فروش و پرداخت، آمار استفاده از برنامه و گزارش‌های خرابی بدون نام یا اطلاعات تماس، و امتیازها و نظرهایی که شما در App Store منتشر می‌کنید. Afterhours Bookings داده‌های حساب شما را دریافت نمی‌کند، به Music Journey یا سرورهای ما دسترسی ندارد و ما هیچ داده شخصی برای آن نمی‌فرستیم. مسئول داده‌های شخصی شما در Music Journey آن نیست، بلکه ما هستیم.
 
 **دیگران**، فقط در صورت نیاز:
 - مراجع رسمی، وقتی قانون الزام کند، یا برای محافظت از کسی که در خطر است، به‌ویژه یک کودک؛

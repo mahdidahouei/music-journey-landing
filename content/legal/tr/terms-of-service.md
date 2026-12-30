@@ -1,12 +1,14 @@
 # Hizmet Şartları
 
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Bu şartlar, Music Journey'yi kullanma kurallarını açıklar. Lütfen bunları okuyun. Kabul etmiyorsanız lütfen Music Journey'yi kullanmayın.
 
 ## 1. Biz kimiz
 
 Music Journey, Türkiye'de yaşayan bireysel geliştirici **Mahdi Arabpour Dahouei** ("biz") tarafından işletilen bir markadır. Music Journey şu anda bir şirket tarafından işletilmemektedir.
+
+App Store'da Music Journey uygulaması bizim adımıza **Afterhours Bookings** tarafından yayınlanır ve orada satın alınan Premium'un satıcısı Afterhours Bookings'tir. Google Play'de uygulama Mahdi Arabpour Dahouei tarafından yayınlanır. Tüm mağazalarda Music Journey, bu şartlar kapsamında Mahdi Arabpour Dahouei tarafından işletilir.
 
 Posta adresi: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 E-posta: support@musicjourney.app
@@ -93,7 +95,8 @@ Aşağıdaki belgeler bu şartların bir parçasıdır:
 ## 10. Premium ve ödemeler
 
 - Birçok özellik ücretsizdir. Premium, daha fazla özelliğin kilidini açan ücretli bir aboneliktir.
-- Premium'u iPhone veya Android uygulamasından satın alırsanız, satın alma işlemi App Store veya Google Play üzerinden yapılır ve onların ödeme, yenileme ve iade kuralları geçerlidir.
+- Premium'u iPhone veya Android uygulamasından satın alırsanız, satın alma işlemi App Store veya Google Play üzerinden yapılır ve onların ödeme, yenileme ve iade kuralları geçerlidir. İadeleri Apple veya Google yürütür.
+- App Store'da satıcı Afterhours Bookings'tir: ücreti Apple sizden tahsil eder ve parayı Afterhours Bookings'e öder. Google Play'de satıcı Mahdi Arabpour Dahouei'dir. Her iki durumda da Premium'u bu şartlar kapsamında biz sunarız.
 - Daha fazla ayrıntı Premium Abonelik Şartları'nda yer alır. Müzik okullarının kendi planları Okul Şartları'nda yer alır.
 - Öğrenciler, okullar ve öğretmenler arasındaki ödemeler uygulamada kullanıma sunulduğunda ek şartlar geçerli olacaktır. Bu özellikleri kullanmadan önce bunları size göstereceğiz.
 

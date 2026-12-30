@@ -38,6 +38,11 @@ Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) Premi
 - Uygulama içi satın almalar Apple App Store veya Google Play üzerinden yapılır. Onların ödeme ve iade şartları geçerlidir ve iade talepleri onlar tarafından ele alınır:
   - Apple: reportaproblem.apple.com
   - Google: Google Play, Sipariş geçmişi üzerinden
+- **Her mağazada Premium'u kim satar:**
+  - **App Store** (Apple cihazları): satıcı, Music Journey uygulamasını bizim adımıza App Store'da yayınlayan **Afterhours Bookings**'tir. Ücreti Apple sizden tahsil eder ve parayı Afterhours Bookings'e öder.
+  - **Google Play** (Android): satıcı **Mahdi Arabpour Dahouei**'dir. Ücreti Google sizden tahsil eder ve parayı ona öder.
+  - Her iki mağazada da Premium ve Music Journey, Music Journey'nin işleteni Mahdi Arabpour Dahouei tarafından bu şartlar ve Hizmet Şartları kapsamında sunulur.
+- Bir mağaza ödemesini kendimiz iade edemez veya değiştiremeyiz. Bir ücret, iade veya ödeme yönteminizle ilgili sorular için yukarıda belirtildiği gibi Apple veya Google ile iletişime geçin. Premium özellikleriyle ilgili sorular için support@musicjourney.app adresine yazın.
 
 ## 6. Cayma hakkı
 

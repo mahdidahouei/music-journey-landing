@@ -6,7 +6,7 @@ Esta política explica qué datos personales recopila Music Journey, por qué, d
 
 ## 1. Quién es el responsable
 
-Music Journey está gestionado por **Mahdi Arabpour Dahouei**, un desarrollador individual que vive en Türkiye ("nosotros"). Como operador, Mahdi Arabpour Dahouei es responsable de sus datos personales en Music Journey (el "responsable del tratamiento", en turco "veri sorumlusu").
+Music Journey está gestionado por **Mahdi Arabpour Dahouei**, un desarrollador individual que vive en Türkiye ("nosotros"). Como operador, Mahdi Arabpour Dahouei es responsable de sus datos personales en Music Journey (el "responsable del tratamiento", en turco "veri sorumlusu"). Esto es igual en todas las tiendas de aplicaciones, también en App Store, donde Afterhours Bookings publica la aplicación por nosotros (consulte la sección 5).
 
 Dirección postal: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Correo electrónico para preguntas sobre privacidad: privacy@musicjourney.app
@@ -111,7 +111,9 @@ No tomamos decisiones sobre usted basadas únicamente en un tratamiento automati
 | Google (inicio de sesión, Firebase Cloud Messaging) | Iniciar sesión con Google, notificaciones push | Estados Unidos y UE |
 | Apple (Iniciar sesión con Apple, notificaciones push) | Iniciar sesión con Apple, notificaciones push | Estados Unidos y UE |
 | Mapbox | Mostrar mapas | Estados Unidos |
-| Apple App Store y Google Play | Venta y gestión de las suscripciones Premium en la aplicación | Estados Unidos y UE |
+| Apple App Store y Google Play | Venta y gestión de las suscripciones Premium en la aplicación, pagos y reembolsos | Estados Unidos y UE |
+
+**Afterhours Bookings**, que publica la aplicación Music Journey en App Store por nosotros y es el vendedor de Premium comprado allí. Apple da al vendedor solo lo que da a todo vendedor de App Store: informes sumados de ventas y pagos, estadísticas de uso de la aplicación e informes de fallos sin nombres ni datos de contacto, y las valoraciones y reseñas que usted publica en App Store. Afterhours Bookings no recibe los datos de su cuenta, no tiene acceso a Music Journey ni a nuestros servidores, y no le enviamos ningún dato personal. No es responsable de sus datos personales en Music Journey; nosotros sí.
 
 **Otros**, solo cuando sea necesario:
 - las autoridades, cuando la ley lo exija o para proteger a alguien en peligro, en particular a un niño;
