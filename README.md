@@ -59,10 +59,15 @@ The Music Journey app opens every `https://musicjourney.app/open/...` link itsel
 invitations, later notification links; `backend/docs/hosting.md` in the main repo). Every other page
 stays in the browser.
 
-- `public/.well-known/assetlinks.json` (Android): `app.musicjourney` and `app.musicjourney.test`,
-  for now only with the debug key's SHA-256. **Before the first Play release add the upload key's and
-  the Play app signing key's SHA-256** (Play Console, Test and release, App integrity) to the
-  `app.musicjourney` entry.
+- `public/.well-known/assetlinks.json` (Android): only `app.musicjourney`, for now with the debug
+  key's SHA-256 (release builds are still signed with the debug key). **Before the first Play
+  release replace the debug SHA-256 with the upload key's and the Play app signing key's SHA-256**
+  (Play Console, Test and release, App integrity). The test build `app.musicjourney.test` opens
+  links on `test.musicjourney.app` only (each deployment's links live on its own website), so its
+  entry (package `app.musicjourney.test`, debug SHA-256) belongs in
+  `test.musicjourney.app/.well-known/assetlinks.json` once the test website exists, never here:
+  a test build next to the real app would otherwise take production sign-in links.
+  `npm run build` fails if another package is listed here.
 - `public/.well-known/apple-app-site-association` (iOS): only `/open/*`. `TEAM_ID` is a
   placeholder: replace it with the Apple developer team id once the Apple account exists. GitHub
   Pages serves this file (no extension) as `application/octet-stream`; Apple's CDN accepts that, it

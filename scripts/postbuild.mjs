@@ -1,5 +1,5 @@
 // Runs after `next build`: GitHub Pages files and checks of the exported site.
-import { copyFileSync, existsSync, readFileSync } from 'node:fs';
+import { copyFileSync, existsSync, readFileSync, rmSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 
 const fail = (message) => {
@@ -11,6 +11,9 @@ const fail = (message) => {
 if (!existsSync('out/not-found/index.html')) fail('out/not-found/index.html is missing');
 copyFileSync('out/not-found/index.html', 'out/404.html');
 if (!readFileSync('out/404.html', 'utf8').includes('big-code')) fail('out/404.html is not our 404 page');
+// Next's own default page would still answer at /404/ (unstyled, English only, no /open redirect).
+rmSync('out/404', { recursive: true, force: true });
+if (existsSync('out/404')) fail('out/404/ must not exist');
 
 // Pages that the backend, the apps and the stores link to.
 const locales = ['', 'es/', 'nl/', 'tr/', 'ru/', 'fa/'];
@@ -25,6 +28,9 @@ if (!existsSync('out/.nojekyll')) fail('out/.nojekyll is missing');
 const assetlinks = JSON.parse(readFileSync('out/.well-known/assetlinks.json', 'utf8'));
 const packages = assetlinks.map((s) => s.target.package_name);
 if (!packages.includes('app.musicjourney')) fail('assetlinks.json misses app.musicjourney');
+// Each deployment's links live on its own website: the test build (app.musicjourney.test)
+// verifies test.musicjourney.app, never production links.
+if (packages.some((p) => p !== 'app.musicjourney')) fail('assetlinks.json must list only app.musicjourney');
 for (const s of assetlinks) {
   if (!s.relation.includes('delegate_permission/common.handle_all_urls')) fail('assetlinks.json: wrong relation');
   for (const f of s.target.sha256_cert_fingerprints) if (!/^([0-9A-F]{2}:){31}[0-9A-F]{2}$/.test(f)) fail(`assetlinks.json: bad fingerprint ${f}`);
