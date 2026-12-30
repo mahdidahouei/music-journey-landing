@@ -103,7 +103,7 @@ No tomamos decisiones sobre usted basadas únicamente en un tratamiento automati
 
 | Proveedor | Para qué | Dónde |
 |---|---|---|
-| Hetzner Online GmbH | Servidores y bases de datos | Unión Europea (Alemania) |
+| Hetzner Online GmbH | Servidores, bases de datos y almacenamiento de archivos | Unión Europea (Alemania) |
 | Zoho Corporation (Zoho Mail) | Envío de correos electrónicos | Estados Unidos |
 | Sentry (Functional Software, Inc.) | Informes de errores de la aplicación, el panel y los servidores, sin nombres ni datos de contacto | Unión Europea (Alemania) |
 | Twilio | Envío de códigos por SMS para verificar números de teléfono | Estados Unidos |

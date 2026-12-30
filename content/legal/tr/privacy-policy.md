@@ -103,7 +103,7 @@ Music Journey'yi çalıştırmamıza yardımcı olan **hizmet sağlayıcılar**.
 
 | Sağlayıcı | Ne için | Nerede |
 |---|---|---|
-| Hetzner Online GmbH | Sunucular ve veritabanları | Avrupa Birliği (Almanya) |
+| Hetzner Online GmbH | Sunucular, veritabanları ve dosya depolama | Avrupa Birliği (Almanya) |
 | Zoho Corporation (Zoho Mail) | E-posta gönderimi | Amerika Birleşik Devletleri |
 | Sentry (Functional Software, Inc.) | Uygulama, yönetim paneli ve sunucu hata raporları, ad veya iletişim bilgisi olmadan | Avrupa Birliği (Almanya) |
 | Twilio | Telefon numaralarını doğrulamak için SMS kodları göndermek | Amerika Birleşik Devletleri |

@@ -1,6 +1,6 @@
 # Kinderen en ouders
 
-Laatst bijgewerkt: 28 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Veel van onze leerlingen zijn kinderen. Dit document legt uit hoe Music Journey hen beschermt en wat ouders kunnen doen. Het is een aanvulling op ons Privacybeleid en onze Gebruiksvoorwaarden.
 
@@ -60,6 +60,7 @@ Als een kind de leeftijd van digitale toestemming bereikt, laten we het weten da
 - We tonen geen advertenties en we verkopen geen gegevens.
 - We verzamelen alleen wat nodig is om te leren. We vragen kinderen niet om meer gegevens dan nodig.
 - Docenten en scholen zien alleen de gegevens van kinderen die bij hen les hebben.
+- De docent van een kind ziet in de app de naam, het e-mailadres en het geverifieerde telefoonnummer van de ouders van het kind, zodat de docent hen over de lessen kan benaderen. Dit gebeurt alleen als een ouder het account van het kind beheert of een ouder die docent heeft goedgekeurd; een tiener die zelf een docent toevoegt, deelt de gegevens van de ouders niet. Docenten van een school zien de contactgegevens van ouders die de school bewaart.
 - Iedere gebruiker kan inhoud of gedrag melden. Meldingen over kinderen worden als eerste behandeld. Zie onze Normen voor de veiligheid van kinderen.
 
 ## 7. Rechten van ouders

@@ -77,7 +77,7 @@ The liability rules of the School Terms apply to this DPA, except where the GDPR
 
 | Sub-processor | Service | Location |
 |---|---|---|
-| Hetzner Online GmbH | Servers and databases | European Union (Germany) |
+| Hetzner Online GmbH | Servers, databases and file storage | European Union (Germany) |
 | Zoho Corporation (Zoho Mail) | Sending emails | United States |
 | Sentry (Functional Software, Inc.) | Error monitoring (user number only, no names or contact details) | European Union (Germany) |
 | Twilio Inc. | SMS for phone verification | United States |

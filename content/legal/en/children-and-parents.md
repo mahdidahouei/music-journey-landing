@@ -1,6 +1,6 @@
 # Children and Parents
 
-Last updated: 28 December 2026
+Last updated: 30 December 2026
 
 Many of our students are children. This document explains how Music Journey protects them and what parents can do. It adds to our Privacy Policy and Terms of Service.
 
@@ -60,6 +60,7 @@ When a child reaches the age of digital consent, we tell them they can manage th
 - We show no advertising and we do not sell data.
 - We collect only what is needed for learning. We do not ask children for more data than needed.
 - Teachers and schools only see the data of children who learn with them.
+- A child's teacher sees the name, email and verified phone number of the child's parents in the app, so the teacher can contact them about lessons. This happens only when a parent manages the child's account or a parent approved that teacher; a teenager who adds a teacher alone does not share their parents' details. A school's teachers see the parent contact details the school keeps.
 - Every user can report content or behaviour. Reports about children are handled first. See our Child Safety Standards.
 
 ## 7. Parents' rights

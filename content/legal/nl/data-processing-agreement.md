@@ -77,7 +77,7 @@ De aansprakelijkheidsregels van de Voorwaarden voor scholen zijn van toepassing 
 
 | Subverwerker | Dienst | Locatie |
 |---|---|---|
-| Hetzner Online GmbH | Servers en databases | Europese Unie (Duitsland) |
+| Hetzner Online GmbH | Servers, databases en bestandsopslag | Europese Unie (Duitsland) |
 | Zoho Corporation (Zoho Mail) | Versturen van e-mails | Verenigde Staten |
 | Sentry (Functional Software, Inc.) | Foutbewaking (alleen gebruikersnummer, geen namen of contactgegevens) | Europese Unie (Duitsland) |
 | Twilio Inc. | Sms voor telefoonverificatie | Verenigde Staten |

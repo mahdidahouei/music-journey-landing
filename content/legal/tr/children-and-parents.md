@@ -1,6 +1,6 @@
 # Çocuklar ve Ebeveynler
 
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Öğrencilerimizin çoğu çocuktur. Bu belge, Music Journey'nin onları nasıl koruduğunu ve ebeveynlerin neler yapabileceğini açıklar. Gizlilik Politikamızı ve Hizmet Şartlarımızı tamamlar.
 
@@ -60,6 +60,7 @@ Bir çocuk dijital rıza yaşına ulaştığında, ona kendi hesabını yöneteb
 - Reklam göstermeyiz ve veri satmayız.
 - Yalnızca öğrenme için gerekli olanı toplarız. Çocuklardan gerekenden fazla veri istemeyiz.
 - Öğretmenler ve okullar yalnızca kendileriyle öğrenen çocukların verilerini görür.
+- Bir çocuğun öğretmeni, dersler hakkında iletişim kurabilmesi için uygulamada çocuğun ebeveynlerinin adını, e-posta adresini ve doğrulanmış telefon numarasını görür. Bu yalnızca bir ebeveyn çocuğun hesabını yönetiyorsa veya bir ebeveyn o öğretmeni onayladıysa olur; tek başına öğretmen ekleyen bir genç, ebeveynlerinin bilgilerini paylaşmaz. Bir okulun öğretmenleri, okulun sakladığı ebeveyn iletişim bilgilerini görür.
 - Her kullanıcı içerik veya davranış bildirebilir. Çocuklarla ilgili bildirimler önce ele alınır. Çocuk Güvenliği Standartlarımıza bakın.
 
 ## 7. Ebeveynlerin hakları

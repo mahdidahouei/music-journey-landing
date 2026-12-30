@@ -103,7 +103,7 @@ We nemen geen besluiten over jou die alleen gebaseerd zijn op geautomatiseerde v
 
 | Aanbieder | Waarvoor | Waar |
 |---|---|---|
-| Hetzner Online GmbH | Servers en databases | Europese Unie (Duitsland) |
+| Hetzner Online GmbH | Servers, databases en bestandsopslag | Europese Unie (Duitsland) |
 | Zoho Corporation (Zoho Mail) | Versturen van e-mails | Verenigde Staten |
 | Sentry (Functional Software, Inc.) | Foutmeldingen van de app, het dashboard en de servers, zonder namen of contactgegevens | Europese Unie (Duitsland) |
 | Twilio | Sms-codes sturen om telefoonnummers te controleren | Verenigde Staten |

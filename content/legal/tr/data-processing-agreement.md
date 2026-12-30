@@ -77,7 +77,7 @@ GDPR veya KVKK aksini öngörmedikçe, Okul Şartları'ndaki sorumluluk kurallar
 
 | Alt veri işleyen | Hizmet | Konum |
 |---|---|---|
-| Hetzner Online GmbH | Sunucular ve veritabanları | Avrupa Birliği (Almanya) |
+| Hetzner Online GmbH | Sunucular, veritabanları ve dosya depolama | Avrupa Birliği (Almanya) |
 | Zoho Corporation (Zoho Mail) | E-posta gönderimi | Amerika Birleşik Devletleri |
 | Sentry (Functional Software, Inc.) | Hata izleme (yalnızca kullanıcı numarası, ad veya iletişim bilgisi yok) | Avrupa Birliği (Almanya) |
 | Twilio Inc. | Telefon doğrulaması için SMS | Amerika Birleşik Devletleri |

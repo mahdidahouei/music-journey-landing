@@ -103,7 +103,7 @@ We do not make decisions about you that are based only on automated processing a
 
 | Provider | What for | Where |
 |---|---|---|
-| Hetzner Online GmbH | Servers and databases | European Union (Germany) |
+| Hetzner Online GmbH | Servers, databases and file storage | European Union (Germany) |
 | Zoho Corporation (Zoho Mail) | Sending emails | United States |
 | Sentry (Functional Software, Inc.) | Error reports from the app, the dashboard and the servers, without names or contact details | European Union (Germany) |
 | Twilio | Sending SMS codes to check phone numbers | United States |

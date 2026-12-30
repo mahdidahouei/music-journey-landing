@@ -1,6 +1,6 @@
 # Niños y Padres
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Muchos de nuestros alumnos son niños. Este documento explica cómo los protege Music Journey y qué pueden hacer los padres. Complementa nuestra Política de Privacidad y nuestras Condiciones del Servicio.
 
@@ -60,6 +60,7 @@ Cuando un niño alcanza la edad de consentimiento digital, le informamos de que 
 - No mostramos publicidad y no vendemos datos.
 - Solo recopilamos lo necesario para el aprendizaje. No pedimos a los niños más datos de los necesarios.
 - Los profesores y las escuelas solo ven los datos de los niños que aprenden con ellos.
+- El profesor de un niño ve en la app el nombre, el correo y el teléfono verificado de los padres del niño, para poder contactarles sobre las clases. Esto solo ocurre cuando un padre gestiona la cuenta del niño o un padre aprobó a ese profesor; un adolescente que añade a un profesor por su cuenta no comparte los datos de sus padres. Los profesores de una escuela ven los datos de contacto de los padres que guarda la escuela.
 - Todos los usuarios pueden denunciar contenidos o comportamientos. Las denuncias sobre niños se tratan primero. Consulte nuestras Normas de Seguridad Infantil.
 
 ## 7. Derechos de los padres

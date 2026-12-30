@@ -77,7 +77,7 @@ Las normas de responsabilidad de las Condiciones para Escuelas se aplican a este
 
 | Subencargado del tratamiento | Servicio | Ubicación |
 |---|---|---|
-| Hetzner Online GmbH | Servidores y bases de datos | Unión Europea (Alemania) |
+| Hetzner Online GmbH | Servidores, bases de datos y almacenamiento de archivos | Unión Europea (Alemania) |
 | Zoho Corporation (Zoho Mail) | Envío de correos electrónicos | Estados Unidos |
 | Sentry (Functional Software, Inc.) | Supervisión de errores (solo el número de usuario, sin nombres ni datos de contacto) | Unión Europea (Alemania) |
 | Twilio Inc. | SMS para la verificación del teléfono | Estados Unidos |
