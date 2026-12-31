@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 30 Aralık 2026
+Son güncelleme: 31 Aralık 2026
 
 Bu politika, Music Journey'nin hangi kişisel verileri topladığını, neden topladığını, ne kadar süre sakladığımızı ve haklarınızın neler olduğunu açıklar. Basit bir dille yazdık. Anlaşılmayan bir şey olursa privacy@musicjourney.app adresine yazın.
 
@@ -61,7 +61,7 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 
 **Konum**
 - Ülkenizi tahmin etmek için IP adresinizi veya cihaz ayarlarınızı kullanırız; örneğin doğru dili, para birimini ve yaş kurallarını seçmek için.
-- İzin verirseniz, uygulama size yakın müzik okullarını göstermek için cihazınızın konumunu kullanır. Bu konumu yalnızca haritada arama yapmak için kullanırız ve nerelerde bulunduğunuzun geçmişini saklamayız.
+- İzin verirseniz, uygulama haritada nerede olduğunuzu göstermek ve size yakın müzik okullarını bulmak için cihazınızın konumunu, cihaz ayarlarınızda seçtiğiniz gibi kesin ya da yaklaşık olarak kullanır. Uygulama konumu yalnızca haritadaki konum düğmesine dokunduğunuzda ister, asla kendiliğinden istemez. Konumunuz cihazınızda kalır: onu sunucularımızda saklamayız, nerelerde bulunduğunuzun geçmişini tutmayız ve kimseyle paylaşmayız. Yakınınızdaki okulları listelemek için uygulama, etrafında arama yapılacak yeri (haritanın ortasını ya da harita yoksa bulunduğunuz yeri) yalnızca o arama için sunucumuza gönderir; bu yer hesabınızla birlikte saklanmaz ve hata raporlarından çıkarılır. Haritayı çizen şirket (Mapbox, bkz. bölüm 5) göstereceği harita alanını alır ama konumunuzu almaz: kullanım verilerini kapattık. Konumu istediğiniz zaman cihazınızın veya tarayıcınızın ayarlarından kapatabilirsiniz.
 
 **İletişim**
 - Bize gönderdiğiniz e-postalar ve web sitemizdeki iletişim formundan gelen mesajlar (adınız, e-posta adresiniz, konu ve mesajınız) ile yanıtlarımız.

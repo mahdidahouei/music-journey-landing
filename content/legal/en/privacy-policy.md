@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 This policy explains which personal data Music Journey collects, why, how long we keep it and what your rights are. We wrote it in simple words. If something is not clear, write to privacy@musicjourney.app.
 
@@ -61,7 +61,7 @@ If Music Journey moves to a company later, that company will become the controll
 
 **Location**
 - We use your IP address or device settings to guess your country, for example to choose the right language, currency and age rules.
-- If you allow it, the app uses your device location to show music schools near you. We use it only to search the map and do not store a history of where you have been.
+- If you allow it, the app uses your device location, precise or approximate as you choose in your device settings, to show where you are on the map and to find music schools near you. The app asks only when you tap the location button on the map, never by itself. Your location stays on your device: we do not save it on our servers, we do not keep a history of where you have been, and we do not share it with anyone. To list the schools near you, the app sends our server the place to search around (the middle of the map, or where you are when there is no map), only for that search; it is not kept with your account and is removed from error reports. The company that draws the map (Mapbox, see section 5) gets the map area to show but not your location: we have turned off its usage data. You can turn location off at any time in your device or browser settings.
 
 **Communication**
 - Emails and messages from the contact form on our website that you send us (your name, email address, topic and message), and our replies.
