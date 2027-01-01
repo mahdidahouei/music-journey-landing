@@ -253,7 +253,7 @@ const es: Messages = {
     saveUpTo: 'hasta un {n}% menos',
     forever: 'para siempre',
     mostChosen: 'El más elegido',
-    trialPeople: '2 meses gratis de prueba. Se renueva hasta que lo cancele.',
+    trialPeople: '1 mes gratis de prueba si nunca lo tuvo. Se renueva hasta que lo cancele.',
     trialSchools: '1 mes gratis al añadir una tarjeta. Sin IVA.',
     extraBranch: '{price} por cada sede más, por el mismo periodo.',
     terms: 'Condiciones de la Suscripción Premium',
@@ -557,7 +557,7 @@ const es: Messages = {
           {
             id: 'price',
             q: '¿Cuánto cuesta?',
-            a: 'Student Premium y Teacher Premium cuestan cada uno €4,99 al mes, €12,99 por 3 meses o €39,99 al año, todos con 2 meses gratis de prueba. La app muestra el precio en su moneda, con IVA, antes de comprar. Los precios pueden variar según el país.',
+            a: 'Student Premium y Teacher Premium cuestan cada uno €4,99 al mes, €12,99 por 3 meses o €39,99 al año, todos con 1 mes gratis de prueba si nunca tuvo la suscripción. La app muestra el precio en su moneda, con IVA, antes de comprar. Los precios pueden variar según el país.',
           },
           {
             id: 'cover-children',

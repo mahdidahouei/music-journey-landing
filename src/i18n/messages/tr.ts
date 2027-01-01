@@ -253,7 +253,7 @@ const tr: Messages = {
     saveUpTo: "en fazla %{n} indirim",
     forever: "süresiz",
     mostChosen: "En çok tercih edilen",
-    trialPeople: "2 ay ücretsiz deneme. Siz iptal edene kadar yenilenir.",
+    trialPeople: "Daha önce kullanmadıysanız 1 ay ücretsiz deneme. Siz iptal edene kadar yenilenir.",
     trialSchools: "Kart eklediğinizde 1 ay ücretsiz. KDV hariç.",
     extraBranch: "Her ek şube için aynı dönem için {price}.",
     terms: "Premium Abonelik Şartları",
@@ -557,7 +557,7 @@ const tr: Messages = {
           {
             id: "price",
             q: "Ne kadar tutar?",
-            a: "Student Premium ve Teacher Premium'un her biri aylık €4,99, 3 aylık €12,99 veya yıllık €39,99; hepsinde 2 ay ücretsiz deneme vardır. Uygulama, satın almadan önce fiyatı kendi para biriminizde, KDV dahil gösterir. Fiyatlar ülkeye göre değişebilir.",
+            a: "Student Premium ve Teacher Premium'un her biri aylık €4,99, 3 aylık €12,99 veya yıllık €39,99; aboneliği daha önce hiç kullanmadıysanız hepsinde 1 ay ücretsiz deneme vardır. Uygulama, satın almadan önce fiyatı kendi para biriminizde, KDV dahil gösterir. Fiyatlar ülkeye göre değişebilir.",
           },
           {
             id: "cover-children",

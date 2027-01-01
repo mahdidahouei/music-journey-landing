@@ -254,7 +254,7 @@ const en = {
     saveUpTo: 'up to {n}% off',
     forever: 'forever',
     mostChosen: 'Most chosen',
-    trialPeople: '2 months free to try. Renews until you cancel.',
+    trialPeople: '1 month free to try if you never had it. Renews until you cancel.',
     trialSchools: '1 month free when you add a card. Without VAT.',
     extraBranch: '{price} for each more branch, for the same period.',
     terms: 'Premium Subscription Terms',
@@ -558,7 +558,7 @@ const en = {
           {
             id: 'price',
             q: 'How much does it cost?',
-            a: 'Student Premium and Teacher Premium each cost €4.99 a month, €12.99 for 3 months or €39.99 a year, all with 2 free months to try. The app shows the price in your currency, with VAT, before you buy. Prices can differ per country.',
+            a: 'Student Premium and Teacher Premium each cost €4.99 a month, €12.99 for 3 months or €39.99 a year, all with 1 free month to try if you never had the subscription. The app shows the price in your currency, with VAT, before you buy. Prices can differ per country.',
           },
           {
             id: 'cover-children',

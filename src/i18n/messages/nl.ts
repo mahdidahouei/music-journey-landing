@@ -253,7 +253,7 @@ const nl: Messages = {
     saveUpTo: 'tot {n}% korting',
     forever: 'voor altijd',
     mostChosen: 'Meest gekozen',
-    trialPeople: '2 maanden gratis proberen. Wordt verlengd tot je opzegt.',
+    trialPeople: '1 maand gratis proberen als je het nog nooit had. Wordt verlengd tot je opzegt.',
     trialSchools: '1 maand gratis als je een kaart toevoegt. Exclusief btw.',
     extraBranch: '{price} per extra vestiging, voor dezelfde periode.',
     terms: 'Voorwaarden Premium-abonnement',
@@ -557,7 +557,7 @@ const nl: Messages = {
           {
             id: 'price',
             q: 'Wat kost het?',
-            a: 'Student Premium en Teacher Premium kosten elk €4,99 per maand, €12,99 voor 3 maanden of €39,99 per jaar, allemaal met 2 gratis maanden om te proberen. De app toont de prijs in je eigen valuta, inclusief btw, voordat je koopt. Prijzen kunnen per land verschillen.',
+            a: 'Student Premium en Teacher Premium kosten elk €4,99 per maand, €12,99 voor 3 maanden of €39,99 per jaar, allemaal met 1 gratis maand om te proberen als je het abonnement nog nooit had. De app toont de prijs in je eigen valuta, inclusief btw, voordat je koopt. Prijzen kunnen per land verschillen.',
           },
           {
             id: 'cover-children',
