@@ -3,8 +3,8 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["TEAM_ID.app.musicjourney"],
-        "appID": "TEAM_ID.app.musicjourney",
+        "appIDs": ["FMS3NSQC29.app.musicjourney"],
+        "appID": "FMS3NSQC29.app.musicjourney",
         "components": [{ "/": "/open/*", "comment": "Sign-in links, invitations and notification links. Every other page stays in the browser." }],
         "paths": ["/open/*"]
       }
