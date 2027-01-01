@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: 30 December 2026
+Last updated: 1 January 2027
 
 These terms explain the rules for using Music Journey. Please read them. If you do not agree, please do not use Music Journey.
 
@@ -9,6 +9,8 @@ These terms explain the rules for using Music Journey. Please read them. If you 
 Music Journey is a brand operated by **Mahdi Arabpour Dahouei**, an individual developer living in Türkiye ("we", "us", "our"). Music Journey is not run by a company at this time.
 
 On the App Store, the Music Journey app is published by **Afterhours Bookings** for us, and Afterhours Bookings is the seller of Premium bought there. On Google Play, the app is published by Mahdi Arabpour Dahouei. In every store, Music Journey is operated by Mahdi Arabpour Dahouei under these terms.
+
+On our website, orders are handled by Paddle. Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders made on our website (musicjourney.app and Music Journey for Schools at schools.musicjourney.app). Music Journey, Premium and the plans for schools are provided by Mahdi Arabpour Dahouei under these terms.
 
 Postal address: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Email: support@musicjourney.app
@@ -39,6 +41,7 @@ These documents are part of these terms:
 - Community Guidelines
 - Child Safety Standards
 - Premium Subscription Terms (only if you buy Premium)
+- Refund Policy (only if you buy something)
 - School Terms (only if you use Music Journey for a music school)
 - Cookie Policy
 
@@ -97,6 +100,8 @@ You must not:
 - Many features are free. Premium is a paid subscription that unlocks more features.
 - If you buy Premium in the iPhone or Android app, you buy it through the App Store or Google Play, and their rules for payment, renewal and refunds apply. Refunds are handled by Apple or Google.
 - In the App Store, the seller is Afterhours Bookings: Apple charges you and pays the money to Afterhours Bookings. In Google Play, the seller is Mahdi Arabpour Dahouei. In both cases we provide Premium under these terms.
+- If you buy Premium or a plan for a school on our website (where we offer this), Paddle.com is our online reseller and the Merchant of Record for that order. You buy from Paddle: Paddle charges you, adds VAT or sales tax where it applies, sends the receipt and handles payment questions, and Paddle's buyer terms apply to the payment. We provide Premium or the plan under these terms.
+- Refunds are explained in our Refund Policy (musicjourney.app/refunds). For purchases on our website you can ask for a full refund within 14 days of each payment.
 - More details are in the Premium Subscription Terms. Music schools have their own plans in the School Terms.
 - When payments between students, schools and teachers become available in the app, extra terms will apply. We will show them to you before you use these features.
 

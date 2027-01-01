@@ -259,6 +259,9 @@ const nl: Messages = {
     terms: 'Voorwaarden Premium-abonnement',
     schoolTerms: 'Voorwaarden voor scholen',
     termsNote: 'Abonnementen worden aan het eind van elke periode verlengd tot je opzegt. Lees de',
+    webNote: "Op onze website worden prijzen in rekening gebracht door Paddle, onze wederverkoper en Merchant of Record, en komt er btw of omzetbelasting bij waar die geldt. Binnen 14 dagen na elke betaling op het web krijg je op verzoek je volledige geld terug. Lees het",
+    refundPolicy: "Terugbetalingsbeleid",
+    termsOfService: "de Servicevoorwaarden",
     verifiedTitle: 'Leer je bij een docent of een school?',
     verifiedText: 'Als je docent Teacher Premium heeft of je school een betaald abonnement, kunnen ze je verifiëren en krijg je Premium gratis.',
     plans: {
@@ -587,7 +590,7 @@ const nl: Messages = {
           {
             id: 'refund',
             q: 'Hoe krijg ik mijn geld terug?',
-            a: 'Aankopen in de app lopen via Apple of Google, en zij regelen terugbetalingen: reportaproblem.apple.com, of Bestelgeschiedenis in Google Play.',
+            a: 'Aankopen in de app lopen via Apple of Google, en zij regelen terugbetalingen: reportaproblem.apple.com, of Bestelgeschiedenis in Google Play. Koop je op onze website, dan handelt Paddle de betaling af en kun je binnen 14 dagen na elke betaling je volledige geld terugvragen, via paddle.net of support@musicjourney.app.',
           },
         ],
       },
@@ -714,7 +717,7 @@ const nl: Messages = {
   legal: {
     eyebrow: 'Juridisch',
     title: 'Juridische documenten',
-    lead: 'Dezelfde documenten als in de app, in alle zes talen. Laatst bijgewerkt op 28 december 2026.',
+    lead: 'Dezelfde documenten als in de app, in alle zes talen. Laatst bijgewerkt op 1 januari 2027.',
     everyone: 'Voor iedereen',
     schools: 'Voor muziekscholen',
     documents: 'Documenten',
@@ -725,6 +728,7 @@ const nl: Messages = {
       community: { title: 'Communityrichtlijnen', text: 'Wat mag, melden en blokkeren' },
       childSafety: { title: 'Normen voor de veiligheid van kinderen', text: 'Nultolerantie, hoe we optreden' },
       premiumTerms: { title: 'Voorwaarden Premium-abonnement', text: 'Prijs, verlenging, opzeggen, terugbetalingen' },
+      refunds: { title: "Terugbetalingsbeleid", text: "14 dagen geld terug op het web" },
       deleteAccount: { title: 'Je account en gegevens verwijderen', text: 'Hoe verwijderen werkt, wat bewaard blijft' },
       cookies: { title: 'Cookiebeleid', text: 'Alleen cookies die nodig zijn om in te loggen' },
       legalNotice: { title: 'Juridische informatie', text: 'Wie Music Journey runt, contact' },

@@ -1,6 +1,6 @@
 # Gebruiksvoorwaarden
 
-Laatst bijgewerkt: 30 december 2026
+Laatst bijgewerkt: 1 januari 2027
 
 Deze voorwaarden leggen de regels uit voor het gebruik van Music Journey. Lees ze goed. Als je er niet mee akkoord gaat, gebruik Music Journey dan niet.
 
@@ -9,6 +9,8 @@ Deze voorwaarden leggen de regels uit voor het gebruik van Music Journey. Lees z
 Music Journey is een merk dat wordt beheerd door **Mahdi Arabpour Dahouei**, een individuele ontwikkelaar die in Turkije woont ("we", "wij", "ons"). Music Journey wordt op dit moment niet door een bedrijf beheerd.
 
 In de App Store wordt de Music Journey-app voor ons gepubliceerd door **Afterhours Bookings**, en Afterhours Bookings is de verkoper van Premium dat je daar koopt. In Google Play wordt de app gepubliceerd door Mahdi Arabpour Dahouei. In elke store wordt Music Journey beheerd door Mahdi Arabpour Dahouei volgens deze voorwaarden.
+
+Op onze website worden bestellingen afgehandeld door Paddle. Ons bestelproces wordt uitgevoerd door onze online wederverkoper Paddle.com. Paddle.com is de Merchant of Record (officiële verkoper) voor al onze bestellingen op onze website (musicjourney.app en Music Journey for Schools op schools.musicjourney.app). Music Journey, Premium en de abonnementen voor scholen worden geleverd door Mahdi Arabpour Dahouei onder deze voorwaarden.
 
 Postadres: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 E-mail: support@musicjourney.app
@@ -39,6 +41,7 @@ Deze documenten maken deel uit van deze voorwaarden:
 - Communityrichtlijnen
 - Normen voor de veiligheid van kinderen
 - Voorwaarden Premium-abonnement (alleen als je Premium koopt)
+- Terugbetalingsbeleid (alleen als je iets koopt)
 - Voorwaarden voor scholen (alleen als je Music Journey gebruikt voor een muziekschool)
 - Cookiebeleid
 
@@ -97,6 +100,8 @@ Je mag niet:
 - Veel functies zijn gratis. Premium is een betaald abonnement dat meer functies ontgrendelt.
 - Als je Premium koopt in de iPhone- of Android-app, verloopt de aankoop via de App Store of Google Play en gelden hun regels voor betaling, verlenging en terugbetaling. Terugbetalingen worden afgehandeld door Apple of Google.
 - In de App Store is Afterhours Bookings de verkoper: Apple brengt de kosten bij je in rekening en betaalt het geld aan Afterhours Bookings. In Google Play is Mahdi Arabpour Dahouei de verkoper. In beide gevallen leveren wij Premium volgens deze voorwaarden.
+- Als je Premium of een abonnement voor een school op onze website koopt (waar we dat aanbieden), is Paddle.com onze online wederverkoper en de Merchant of Record voor die bestelling. Je koopt van Paddle: Paddle brengt het bedrag in rekening, rekent btw of omzetbelasting waar die geldt, stuurt het betaalbewijs en beantwoordt vragen over de betaling, en de kopersvoorwaarden van Paddle gelden voor de betaling. Wij leveren Premium of het abonnement onder deze voorwaarden.
+- Terugbetalingen staan in ons Terugbetalingsbeleid (musicjourney.app/refunds). Bij aankopen op onze website kun je binnen 14 dagen na elke betaling je volledige geld terugvragen.
 - Meer details staan in de Voorwaarden Premium-abonnement. Muziekscholen hebben hun eigen abonnementen in de Voorwaarden voor scholen.
 - Als betalingen tussen leerlingen, scholen en docenten in de app beschikbaar komen, gelden er extra voorwaarden. Die laten we je zien voordat je ze gebruikt.
 

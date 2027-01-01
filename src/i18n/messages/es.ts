@@ -259,6 +259,9 @@ const es: Messages = {
     terms: 'Condiciones de la Suscripción Premium',
     schoolTerms: 'Condiciones para Escuelas',
     termsNote: 'Las suscripciones se renuevan al final de cada periodo hasta que las cancele. Consulte las',
+    webNote: "En nuestro sitio web, los precios los cobra Paddle, nuestro revendedor y Merchant of Record, y se añade el IVA o el impuesto sobre las ventas cuando corresponde. Puede recibir un reembolso completo dentro de los 14 días siguientes a cualquier pago en la web. Consulte la",
+    refundPolicy: "Política de Reembolsos",
+    termsOfService: "Condiciones del Servicio",
     verifiedTitle: '¿Aprende con un profesor o una escuela?',
     verifiedText: 'Cuando su profesor tiene Teacher Premium o su escuela tiene un plan de pago, pueden verificarle y usted recibe Premium gratis.',
     plans: {
@@ -587,7 +590,7 @@ const es: Messages = {
           {
             id: 'refund',
             q: '¿Cómo obtengo un reembolso?',
-            a: 'Las compras en la app pasan por Apple o Google, que gestionan los reembolsos: reportaproblem.apple.com, o Historial de pedidos en Google Play.',
+            a: 'Las compras en la app pasan por Apple o Google, que gestionan los reembolsos: reportaproblem.apple.com, o Historial de pedidos en Google Play. Si compra en nuestro sitio web, Paddle gestiona el pago y puede pedir un reembolso completo dentro de los 14 días siguientes a cualquier pago, en paddle.net o en support@musicjourney.app.',
           },
         ],
       },
@@ -714,7 +717,7 @@ const es: Messages = {
   legal: {
     eyebrow: 'Legal',
     title: 'Documentos legales',
-    lead: 'Los mismos documentos que en la app, en los seis idiomas. Última actualización: 28 de diciembre de 2026.',
+    lead: 'Los mismos documentos que en la app, en los seis idiomas. Última actualización: 1 de enero de 2027.',
     everyone: 'Para todos',
     schools: 'Para escuelas de música',
     documents: 'Documentos',
@@ -725,6 +728,7 @@ const es: Messages = {
       community: { title: 'Normas de la Comunidad', text: 'Qué está permitido, denunciar y bloquear' },
       childSafety: { title: 'Normas de Seguridad Infantil', text: 'Tolerancia cero, cómo actuamos' },
       premiumTerms: { title: 'Condiciones de la Suscripción Premium', text: 'Precio, renovación, cancelación, reembolsos' },
+      refunds: { title: "Política de Reembolsos", text: "14 días para recuperar su dinero en la web" },
       deleteAccount: { title: 'Eliminar su cuenta y sus datos', text: 'Cómo funciona la eliminación, qué se conserva' },
       cookies: { title: 'Política de Cookies', text: 'Solo las cookies necesarias para iniciar sesión' },
       legalNotice: { title: 'Aviso legal', text: 'Quién gestiona Music Journey, contacto' },

@@ -1,6 +1,6 @@
 # Condiciones del Servicio
 
-Última actualización: 30 de diciembre de 2026
+Última actualización: 1 de enero de 2027
 
 Estas condiciones explican las normas para usar Music Journey. Le rogamos que las lea. Si no está de acuerdo, no utilice Music Journey.
 
@@ -9,6 +9,8 @@ Estas condiciones explican las normas para usar Music Journey. Le rogamos que la
 Music Journey es una marca gestionada por **Mahdi Arabpour Dahouei**, un desarrollador individual que vive en Türkiye ("nosotros", "nos", "nuestro"). En este momento, Music Journey no está gestionado por una empresa.
 
 En App Store, la aplicación Music Journey la publica **Afterhours Bookings** por nosotros, y Afterhours Bookings es el vendedor de Premium comprado allí. En Google Play, la aplicación la publica Mahdi Arabpour Dahouei. En todas las tiendas, Music Journey está gestionado por Mahdi Arabpour Dahouei según estas condiciones.
+
+En nuestro sitio web, los pedidos los gestiona Paddle. Nuestro proceso de pedidos lo lleva a cabo nuestro revendedor en línea Paddle.com. Paddle.com es el Merchant of Record (vendedor registrado) de todos nuestros pedidos realizados en nuestro sitio web (musicjourney.app y Music Journey for Schools en schools.musicjourney.app). Music Journey, Premium y los planes para escuelas los presta Mahdi Arabpour Dahouei conforme a estas condiciones.
 
 Dirección postal: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 Correo electrónico: support@musicjourney.app
@@ -39,6 +41,7 @@ Estos documentos forman parte de estas condiciones:
 - Normas de la Comunidad
 - Normas de Seguridad Infantil
 - Condiciones de la Suscripción Premium (solo si compra Premium)
+- Política de Reembolsos (solo si compra algo)
 - Condiciones para Escuelas (solo si utiliza Music Journey para una escuela de música)
 - Política de Cookies
 
@@ -97,6 +100,8 @@ Usted no debe:
 - Muchas funciones son gratuitas. Premium es una suscripción de pago que desbloquea más funciones.
 - Si compra Premium en la aplicación para iPhone o Android, lo compra a través de App Store o Google Play, y se aplican sus normas de pago, renovación y reembolso. Los reembolsos los gestionan Apple o Google.
 - En App Store, el vendedor es Afterhours Bookings: Apple le cobra a usted y paga el dinero a Afterhours Bookings. En Google Play, el vendedor es Mahdi Arabpour Dahouei. En ambos casos, nosotros prestamos Premium según estas condiciones.
+- Si compra Premium o un plan para una escuela en nuestro sitio web (donde lo ofrecemos), Paddle.com es nuestro revendedor en línea y el Merchant of Record de ese pedido. Usted compra a Paddle: Paddle le cobra, añade el IVA o el impuesto sobre las ventas cuando corresponde, envía el recibo y atiende las preguntas sobre el pago, y al pago se aplican las condiciones para compradores de Paddle. Nosotros prestamos Premium o el plan conforme a estas condiciones.
+- Los reembolsos se explican en nuestra Política de Reembolsos (musicjourney.app/refunds). En las compras en nuestro sitio web puede pedir un reembolso completo dentro de los 14 días siguientes a cada pago.
 - Encontrará más detalles en las Condiciones de la Suscripción Premium. Las escuelas de música tienen sus propios planes en las Condiciones para Escuelas.
 - Cuando los pagos entre alumnos, escuelas y profesores estén disponibles en la aplicación, se aplicarán condiciones adicionales. Se las mostraremos antes de que utilice estas funciones.
 

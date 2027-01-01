@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 
 This policy explains which personal data Music Journey collects, why, how long we keep it and what your rights are. We wrote it in simple words. If something is not clear, write to privacy@musicjourney.app.
 
@@ -49,7 +49,7 @@ If Music Journey moves to a company later, that company will become the controll
 - School listing: name, address, location on the map, contact details, photos, courses and opening information.
 
 **Payment data**
-- Which plan you have, when it renews, and invoices. Payments are handled by the App Store, Google Play or our payment provider. We never see or store your full card number.
+- Which plan you have, when it renews, and invoices. Payments are handled by the App Store, Google Play or our payment provider. We never see or store your full card number. On our website, Paddle is our reseller and handles the payment (see section 5).
 - Free Premium from a teacher or school: who gives it, since when, and checks against misuse (for example, whether the two accounts use the same device). The teacher or school sees that you have free Premium from them.
 - Free plan requests: the plan you ask for, your optional message, our decision, and the facts we look at to decide (how long you have had your account, your spaces, activity counts such as practice days, earlier requests and plans, and signs of abuse such as the same device used by another account with a free plan). Only our team reads them, to decide.
 
@@ -112,8 +112,11 @@ We do not make decisions about you that are based only on automated processing a
 | Apple (Sign in with Apple, push notifications) | Sign in with Apple, push notifications | United States and EU |
 | Mapbox | Showing maps | United States |
 | Apple App Store and Google Play | Selling and managing Premium subscriptions in the app, payments and refunds | United States and EU |
+| Paddle (Paddle.com Market Ltd) | Selling Premium and plans for schools on our website as our reseller and Merchant of Record: checkout, payments, taxes, invoices and refunds | United Kingdom, and where its payment partners are |
 
 **Afterhours Bookings**, which publishes the Music Journey app on the App Store for us and is the seller of Premium bought there. Apple gives the seller only what it gives every App Store seller: summed-up sales and payment reports, app usage statistics and crash reports without names or contact details, and the ratings and reviews you post in the App Store. Afterhours Bookings does not receive your account data, has no access to Music Journey or our servers, and we send it no personal data. It is not responsible for your personal data in Music Journey; we are.
+
+**Paddle** (Paddle.com Market Limited, United Kingdom; for buyers in the United States Paddle.com Inc., in Canada Paddle.com (Canada) Ltd.). When you buy on our website, Paddle is our reseller and the Merchant of Record for the order. Paddle collects what it needs for the order, such as your name, email address, country, postal code or address, a VAT number for businesses, and your payment details, and is responsible for this data under its own privacy notice (paddle.com/legal/privacy). We never see your full card or bank details. Paddle tells us what we need to give you access and keep our records: your email address, country, what you bought, the price, the tax, and the status of payments, renewals and refunds.
 
 **Others**, only when needed:
 - authorities, when the law requires it, or to protect someone in danger, in particular a child;

@@ -1,8 +1,10 @@
 # Voorwaarden Premium-abonnement
 
-Laatst bijgewerkt: 30 december 2026
+Laatst bijgewerkt: 1 januari 2027
 
 Deze voorwaarden gelden als je een Premium-abonnement koopt in de Music Journey-app. Ze zijn een aanvulling op onze Gebruiksvoorwaarden. Abonnementen voor muziekscholen staan in de Voorwaarden voor scholen.
+
+Ze gelden ook als je Premium op onze website koopt, waar we dat aanbieden.
 
 In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) is er geen Premium en valt er niets te kopen. De app laat zien wanneer dat het geval is.
 
@@ -30,6 +32,7 @@ In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) is er geen P
 
 - **iPhone en iPad:** Instellingen, je naam, Abonnementen, Music Journey. Of in de app: Instellingen, Premium, Abonnement beheren.
 - **Android:** Google Play, Profiel, Betalingen en abonnementen, Abonnementen, Music Journey.
+- **Gekocht op onze website:** gebruik de link "Manage subscription" in de e-mail van Paddle, ga naar paddle.net, of schrijf naar support@musicjourney.app.
 - Als je de app of je account verwijdert, wordt een abonnement dat je via de App Store of Google Play hebt gekocht niet opgezegd. Zeg het ook in de store op.
 - Na het opzeggen houd je Premium tot het einde van de periode waarvoor je hebt betaald. Daarna gaat je account terug naar de gratis functies. Je gegevens blijven bewaard.
 
@@ -43,10 +46,14 @@ In een gratis versie van Music Journey (zie de Gebruiksvoorwaarden) is er geen P
   - **Google Play** (Android): de verkoper is **Mahdi Arabpour Dahouei**. Google brengt de kosten bij je in rekening en betaalt het geld aan hem.
   - In beide stores worden Premium en Music Journey geleverd door Mahdi Arabpour Dahouei, de beheerder van Music Journey, volgens deze voorwaarden en de Gebruiksvoorwaarden.
 - We kunnen een betaling in een store niet zelf terugbetalen of wijzigen. Voor vragen over een afschrijving, een terugbetaling of je betaalmethode neem je contact op met Apple of Google zoals hierboven. Voor vragen over Premium-functies schrijf je naar support@musicjourney.app.
+- **Op onze website:** ons bestelproces wordt uitgevoerd door onze online wederverkoper Paddle.com. Paddle.com is de Merchant of Record voor al onze bestellingen op onze website. Paddle brengt het bedrag in rekening, rekent btw of omzetbelasting waar die geldt, stuurt het betaalbewijs en beantwoordt vragen over de betaling. De kopersvoorwaarden van Paddle (paddle.com/legal/checkout-buyer-terms) gelden voor de betaling.
+- **Terugbetaling bij aankopen op onze website:** je kunt binnen 14 dagen na elke betaling op onze website je volledige geld terugvragen, de eerste betaling en elke verlenging, zonder reden. Vraag het via de link in de e-mail van Paddle, op paddle.net, of via support@musicjourney.app. Details staan in ons Terugbetalingsbeleid (musicjourney.app/refunds).
 
 ## 6. Herroepingsrecht
 
 In veel landen, waaronder de Europese Unie en Turkije, hebben consumenten normaal gesproken 14 dagen om een online aankoop te herroepen. Omdat Premium digitale inhoud is die direct begint, vraag je ons bij de aankoop om meteen te beginnen en ga je ermee akkoord dat je je herroepingsrecht verliest zodra de dienst begint. Dit heeft geen invloed op je recht op terugbetaling als Premium niet werkt zoals beloofd, of op je rechten onder de terugbetalingsregels van de store.
+
+**Aankopen op onze website:** het verlies van het herroepingsrecht hierboven geldt daar niet. Tot 14 dagen na elke betaling op onze website kun je herroepen en je volledige geld terugkrijgen, zonder reden (artikel 5 en ons Terugbetalingsbeleid). Na een terugbetaling stopt de Premium die met die betaling is gekocht.
 
 ## 7. Als er iets mis is
 

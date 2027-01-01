@@ -97,6 +97,9 @@ export function Pricing({ locale, t }: P) {
             <p className="body-m muted">
               {s.termsNote} <Link href={p('premium-terms')}>{s.terms}</Link>, <Link href={p('institute-terms')}>{s.schoolTerms}</Link>.
             </p>
+            <p className="body-m muted">
+              {s.webNote} <Link href={p('refunds')}>{s.refundPolicy}</Link>, <Link href={p('terms')}>{s.termsOfService}</Link>.
+            </p>
           </div>
         </div>
       </section>

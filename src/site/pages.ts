@@ -9,6 +9,7 @@ export const legalDocs = [
   { slug: 'community', file: 'community-guidelines', key: 'community', group: 'everyone' },
   { slug: 'child-safety', file: 'child-safety-standards', key: 'childSafety', group: 'everyone' },
   { slug: 'premium-terms', file: 'premium-subscription-terms', key: 'premiumTerms', group: 'everyone' },
+  { slug: 'refunds', file: 'refund-policy', key: 'refunds', group: 'everyone' },
   { slug: 'delete-account', file: 'account-deletion', key: 'deleteAccount', group: 'everyone' },
   { slug: 'cookies', file: 'cookie-policy', key: 'cookies', group: 'everyone' },
   { slug: 'legal', file: 'legal-notice', key: 'legalNotice', group: 'everyone' },

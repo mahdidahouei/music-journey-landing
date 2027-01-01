@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 31 Aralık 2026
+Son güncelleme: 1 Ocak 2027
 
 Bu politika, Music Journey'nin hangi kişisel verileri topladığını, neden topladığını, ne kadar süre sakladığımızı ve haklarınızın neler olduğunu açıklar. Basit bir dille yazdık. Anlaşılmayan bir şey olursa privacy@musicjourney.app adresine yazın.
 
@@ -49,7 +49,7 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 - Okul kaydı: ad, adres, haritadaki konum, iletişim bilgileri, fotoğraflar, kurslar ve çalışma saatleri bilgisi.
 
 **Ödeme verileri**
-- Hangi plana sahip olduğunuz, ne zaman yenileneceği ve faturalar. Ödemeler App Store, Google Play veya ödeme hizmeti sağlayıcımız tarafından işlenir. Kart numaranızın tamamını asla görmeyiz ve saklamayız.
+- Hangi plana sahip olduğunuz, ne zaman yenileneceği ve faturalar. Ödemeler App Store, Google Play veya ödeme hizmeti sağlayıcımız tarafından işlenir. Kart numaranızın tamamını asla görmeyiz ve saklamayız. Web sitemizde Paddle satıcımızdır ve ödemeyi o yürütür (5. bölüme bakın).
 - Bir öğretmenden veya okuldan ücretsiz Premium: kimin verdiği, ne zamandan beri olduğu ve kötüye kullanıma karşı kontroller (örneğin iki hesabın aynı cihazı kullanıp kullanmadığı). Öğretmen veya okul, sizin onlardan ücretsiz Premium aldığınızı görür.
 - Ücretsiz plan istekleri: istediğiniz plan, isteğe bağlı mesajınız, kararımız ve karar verirken baktığımız bilgiler (hesabınızın ne zamandır var olduğu, alanlarınız, çalışma günleri gibi etkinlik sayıları, önceki istekler ve planlar ve aynı cihazın ücretsiz planı olan başka bir hesapça kullanılması gibi kötüye kullanım işaretleri). Bunları yalnızca ekibimiz, karar vermek için okur.
 
@@ -112,8 +112,11 @@ Music Journey'yi çalıştırmamıza yardımcı olan **hizmet sağlayıcılar**.
 | Apple (Apple ile Giriş Yap, anlık bildirimler) | Apple ile oturum açma, anlık bildirimler | Amerika Birleşik Devletleri ve AB |
 | Mapbox | Haritaları göstermek | Amerika Birleşik Devletleri |
 | Apple App Store ve Google Play | Uygulamada Premium aboneliklerin satışı ve yönetimi, ödemeler ve iadeler | Amerika Birleşik Devletleri ve AB |
+| Paddle (Paddle.com Market Ltd) | Satıcımız ve Merchant of Record olarak web sitemizde Premium ve okul planlarının satışı: ödeme ekranı, ödemeler, vergiler, faturalar ve iadeler | Birleşik Krallık ve ödeme ortaklarının bulunduğu yerler |
 
 **Afterhours Bookings**: Music Journey uygulamasını bizim adımıza App Store'da yayınlar ve orada satın alınan Premium'un satıcısıdır. Apple satıcıya yalnızca her App Store satıcısına verdiğini verir: toplu satış ve ödeme raporları, uygulama kullanım istatistikleri ve isim veya iletişim bilgisi içermeyen çökme raporları, ayrıca App Store'da paylaştığınız puan ve yorumlar. Afterhours Bookings hesap verilerinizi almaz, Music Journey'ye veya sunucularımıza erişimi yoktur ve ona hiçbir kişisel veri göndermeyiz. Music Journey'deki kişisel verilerinizden o değil, biz sorumluyuz.
+
+**Paddle** (Paddle.com Market Limited, Birleşik Krallık; Amerika Birleşik Devletleri'ndeki alıcılar için Paddle.com Inc., Kanada'da Paddle.com (Canada) Ltd.). Web sitemizden satın aldığınızda Paddle satıcımız ve siparişin Merchant of Record'udur. Paddle, sipariş için gerekenleri toplar: örneğin adınız, e-posta adresiniz, ülkeniz, posta kodunuz veya adresiniz, işletmeler için vergi numarası ve ödeme bilgileriniz. Bu verilerden kendi gizlilik bildirimi (paddle.com/legal/privacy) kapsamında Paddle sorumludur. Kart veya banka bilgilerinizin tamamını asla görmeyiz. Paddle, size erişim vermek ve kayıtlarımızı tutmak için gerekenleri bize iletir: e-posta adresiniz, ülkeniz, ne satın aldığınız, fiyat, vergi ve ödemelerin, yenilemelerin ve iadelerin durumu.
 
 **Diğerleri**, yalnızca gerektiğinde:
 - kanun gerektirdiğinde veya tehlikedeki birini, özellikle bir çocuğu korumak için resmi makamlar;

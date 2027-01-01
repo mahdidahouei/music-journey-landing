@@ -1,8 +1,10 @@
 # Premium Subscription Terms
 
-Last updated: 30 December 2026
+Last updated: 1 January 2027
 
 These terms apply when you buy a Premium subscription in the Music Journey app. They add to our Terms of Service. Plans for music schools are in the School Terms.
+
+They also apply if you buy Premium on our website, where we offer this.
 
 In a free version of Music Journey (see the Terms of Service), there is no Premium and nothing to buy. The app shows when this is the case.
 
@@ -30,6 +32,7 @@ In a free version of Music Journey (see the Terms of Service), there is no Premi
 
 - **iPhone and iPad:** Settings, your name, Subscriptions, Music Journey. Or in the app: Settings, Premium, Manage subscription.
 - **Android:** Google Play, Profile, Payments and subscriptions, Subscriptions, Music Journey.
+- **Bought on our website:** use the "Manage subscription" link in the email from Paddle, or go to paddle.net, or write to support@musicjourney.app.
 - Deleting the app or your account does not cancel a subscription bought through the App Store or Google Play. Please cancel it in the store too.
 - After you cancel, you keep Premium until the end of the period you paid for. Then your account goes back to the free features. Your data stays.
 
@@ -43,10 +46,14 @@ In a free version of Music Journey (see the Terms of Service), there is no Premi
   - **Google Play** (Android): the seller is **Mahdi Arabpour Dahouei**. Google charges you and pays the money to him.
   - In both stores, Premium and Music Journey are provided by Mahdi Arabpour Dahouei, the operator of Music Journey, under these terms and the Terms of Service.
 - We cannot refund or change a store payment ourselves. For questions about a charge, a refund or your payment method, contact Apple or Google as above. For questions about Premium features, write to support@musicjourney.app.
+- **On our website:** our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders made on our website. Paddle charges you, adds VAT or sales tax where it applies, sends the receipt and handles payment questions. Paddle's buyer terms (paddle.com/legal/checkout-buyer-terms) apply to the payment.
+- **Refunds for purchases on our website:** you can ask for a full refund within 14 days of any payment made on our website, the first payment and every renewal, without giving a reason. Ask through the link in the email from Paddle, at paddle.net, or at support@musicjourney.app. Details are in our Refund Policy (musicjourney.app/refunds).
 
 ## 6. Right of withdrawal
 
 In many countries, including the European Union and Türkiye, consumers normally have 14 days to withdraw from an online purchase. Because Premium is digital content that starts right away, you ask us to start immediately when you buy and you agree that you lose the right of withdrawal once the service starts. This does not affect your right to a refund if Premium does not work as promised, or your rights under the store's refund rules.
+
+**Purchases on our website:** the loss of the right of withdrawal described above does not apply to them. For 14 days after each payment on our website you can withdraw and get a full refund, without giving a reason (section 5 and our Refund Policy). After a refund, the Premium bought with that payment ends.
 
 ## 7. If something is wrong
 

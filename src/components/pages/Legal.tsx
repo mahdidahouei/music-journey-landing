@@ -17,6 +17,7 @@ const docIcons: Record<string, string> = {
   community: 'diversity_3',
   childSafety: 'health_and_safety',
   premiumTerms: 'workspace_premium',
+  refunds: 'currency_exchange',
   deleteAccount: 'person_remove',
   cookies: 'cookie',
   legalNotice: 'info',

@@ -259,6 +259,9 @@ const tr: Messages = {
     terms: "Premium Abonelik Şartları",
     schoolTerms: "Okul Şartları",
     termsNote: "Abonelikler siz iptal edene kadar her dönemin sonunda yenilenir. Ayrıntılar için:",
+    webNote: "Web sitemizdeki fiyatları satıcımız ve Merchant of Record olan Paddle tahsil eder; geçerli olduğu yerlerde KDV veya satış vergisi eklenir. Web üzerindeki her ödemeden sonraki 14 gün içinde tam iade alabilirsiniz. Ayrıntılar için:",
+    refundPolicy: "İade Politikası",
+    termsOfService: "Hizmet Şartları",
     verifiedTitle: "Bir öğretmen veya okulla mı öğreniyorsunuz?",
     verifiedText: "Öğretmeninizin Teacher Premium'u veya okulunuzun ücretli bir planı varsa, sizi doğrulayabilirler ve Premium'u ücretsiz alırsınız.",
     plans: {
@@ -587,7 +590,7 @@ const tr: Messages = {
           {
             id: "refund",
             q: "Nasıl iade alırım?",
-            a: "Uygulama içi satın almalar Apple veya Google üzerinden yapılır ve iadeleri onlar yönetir: reportaproblem.apple.com veya Google Play'de Sipariş geçmişi.",
+            a: "Uygulama içi satın almalar Apple veya Google üzerinden yapılır ve iadeleri onlar yönetir: reportaproblem.apple.com veya Google Play'de Sipariş geçmişi. Web sitemizden satın alırsanız ödemeyi Paddle yürütür ve her ödemeden sonraki 14 gün içinde paddle.net veya support@musicjourney.app üzerinden tam iade isteyebilirsiniz.",
           },
         ],
       },
@@ -714,7 +717,7 @@ const tr: Messages = {
   legal: {
     eyebrow: "Yasal",
     title: "Yasal belgeler",
-    lead: "Uygulamadakiyle aynı belgeler, altı dilin hepsinde. Son güncelleme: 28 Aralık 2026.",
+    lead: "Uygulamadakiyle aynı belgeler, altı dilin hepsinde. Son güncelleme: 1 Ocak 2027.",
     everyone: "Herkes için",
     schools: "Müzik okulları için",
     documents: "Belgeler",
@@ -725,6 +728,7 @@ const tr: Messages = {
       community: { title: "Topluluk Kuralları", text: "Neye izin verilir, bildirme ve engelleme" },
       childSafety: { title: "Çocuk Güvenliği Standartları", text: "Sıfır tolerans, nasıl harekete geçeriz" },
       premiumTerms: { title: "Premium Abonelik Şartları", text: "Fiyat, yenileme, iptal, iadeler" },
+      refunds: { title: "İade Politikası", text: "Web üzerinden alımlarda 14 gün içinde para iadesi" },
       deleteAccount: { title: "Hesabınızı ve Verilerinizi Silin", text: "Silme nasıl işler, neler saklanır" },
       cookies: { title: "Çerez Politikası", text: "Yalnızca giriş için gereken çerezler" },
       legalNotice: { title: "Yasal Bildirim", text: "Music Journey'yi kim işletiyor, iletişim" },

@@ -1,6 +1,6 @@
 # Hizmet Şartları
 
-Son güncelleme: 30 Aralık 2026
+Son güncelleme: 1 Ocak 2027
 
 Bu şartlar, Music Journey'yi kullanma kurallarını açıklar. Lütfen bunları okuyun. Kabul etmiyorsanız lütfen Music Journey'yi kullanmayın.
 
@@ -9,6 +9,8 @@ Bu şartlar, Music Journey'yi kullanma kurallarını açıklar. Lütfen bunları
 Music Journey, Türkiye'de yaşayan bireysel geliştirici **Mahdi Arabpour Dahouei** ("biz") tarafından işletilen bir markadır. Music Journey şu anda bir şirket tarafından işletilmemektedir.
 
 App Store'da Music Journey uygulaması bizim adımıza **Afterhours Bookings** tarafından yayınlanır ve orada satın alınan Premium'un satıcısı Afterhours Bookings'tir. Google Play'de uygulama Mahdi Arabpour Dahouei tarafından yayınlanır. Tüm mağazalarda Music Journey, bu şartlar kapsamında Mahdi Arabpour Dahouei tarafından işletilir.
+
+Web sitemizdeki siparişler Paddle tarafından yürütülür. Sipariş sürecimiz çevrim içi satıcımız (reseller) Paddle.com tarafından yürütülür. Paddle.com, web sitemizde (musicjourney.app ve schools.musicjourney.app adresindeki Music Journey for Schools) verilen tüm siparişlerimizin Merchant of Record'udur (kayıtlı satıcısıdır). Music Journey, Premium ve okullara yönelik planlar bu şartlar kapsamında Mahdi Arabpour Dahouei tarafından sağlanır.
 
 Posta adresi: Gürsel Mahallesi, Çayır Sokak No: 9, Daire: 2, 34400 Kağıthane / İstanbul, Türkiye
 E-posta: support@musicjourney.app
@@ -39,6 +41,7 @@ Aşağıdaki belgeler bu şartların bir parçasıdır:
 - Topluluk Kuralları
 - Çocuk Güvenliği Standartları
 - Premium Abonelik Şartları (yalnızca Premium satın alırsanız)
+- İade Politikası (yalnızca bir şey satın alırsanız)
 - Okul Şartları (yalnızca Music Journey'yi bir müzik okulu için kullanırsanız)
 - Çerez Politikası
 
@@ -97,6 +100,8 @@ Aşağıdaki belgeler bu şartların bir parçasıdır:
 - Birçok özellik ücretsizdir. Premium, daha fazla özelliğin kilidini açan ücretli bir aboneliktir.
 - Premium'u iPhone veya Android uygulamasından satın alırsanız, satın alma işlemi App Store veya Google Play üzerinden yapılır ve onların ödeme, yenileme ve iade kuralları geçerlidir. İadeleri Apple veya Google yürütür.
 - App Store'da satıcı Afterhours Bookings'tir: ücreti Apple sizden tahsil eder ve parayı Afterhours Bookings'e öder. Google Play'de satıcı Mahdi Arabpour Dahouei'dir. Her iki durumda da Premium'u bu şartlar kapsamında biz sunarız.
+- Premium'u veya bir okul planını web sitemizden satın alırsanız (bunu sunduğumuz yerlerde), Paddle.com o siparişte çevrim içi satıcımız ve Merchant of Record'dur. Satın alma işlemini Paddle'dan yaparsınız: ödemeyi Paddle tahsil eder, geçerli olduğu yerlerde KDV veya satış vergisi ekler, makbuzu gönderir ve ödeme sorularıyla ilgilenir; ödemeye Paddle'ın alıcı şartları uygulanır. Premium'u veya planı bu şartlar kapsamında biz sağlarız.
+- İadeler İade Politikamızda (musicjourney.app/refunds) açıklanır. Web sitemizden yapılan satın almalarda her ödemeden sonraki 14 gün içinde tam iade isteyebilirsiniz.
 - Daha fazla ayrıntı Premium Abonelik Şartları'nda yer alır. Müzik okullarının kendi planları Okul Şartları'nda yer alır.
 - Öğrenciler, okullar ve öğretmenler arasındaki ödemeler uygulamada kullanıma sunulduğunda ek şartlar geçerli olacaktır. Bu özellikleri kullanmadan önce bunları size göstereceğiz.
 

@@ -1,6 +1,6 @@
 # School Terms
 
-Last updated: 30 December 2026
+Last updated: 1 January 2027
 
 These terms apply to music schools, studios and other organisations ("schools") that use Music Journey to run their school, and to the people who use Music Journey for Schools (the dashboard in the web browser at schools.musicjourney.app) or the School space of the Music Journey app for them. They add to our Terms of Service. If these terms and the Terms of Service differ, these terms apply for the school.
 
@@ -35,6 +35,8 @@ The person who creates or claims a school confirms that they may act for it. The
 - **Free Premium for your students:** while your school has a paid plan or a trial, students whose accounts are linked to your school and who have an active enrollment or had a lesson in the last 30 days get Premium for free. You can turn this off in Settings.
 - **Teacher Premium for your teachers (School Team plan):** with the School Team plan, teachers who accepted your staff invitation get Teacher Premium for free, up to the number of seats in your plan. By default every teacher who joins gets a free seat until all seats are used; you can change who has one in Settings. When a teacher leaves your school or your plan ends, their free Teacher Premium continues for 14 more days and then stops.
 - Plans renew automatically each month, 3 months or year until you cancel. You can cancel at any time in Music Journey for Schools; the plan then ends at the end of the paid period.
+- **Paying on the web:** plans paid in Music Journey for Schools or on our website (where we offer this) are sold through Paddle. Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders made on the web. Paddle charges the school, adds VAT or sales tax where it applies, issues the invoice and handles payment questions, and Paddle's buyer terms apply to the payment.
+- **Refunds:** a school can ask for a full refund within 14 days of any plan payment made on the web, without giving a reason, through the link in the email from Paddle, at paddle.net or at support@musicjourney.app. See our Refund Policy (musicjourney.app/refunds). After 14 days, a paid period is not refunded, unless these terms say otherwise (for example section 11) or the law requires it; you can always cancel for the end of the paid period.
 - If a payment fails, we try again and tell you. If it still fails after 14 days, we may move the school back to the free features. Your data stays.
 - We may change prices with at least 30 days' notice. You can cancel before the new price applies.
 - **Plans given for free on request:** an owner or admin can ask us for the School plan, School Team, or more branches or seats for free in Music Journey for Schools. Nobody has a right to a free plan, and we may say no. A plan we give for free works like the paid plan (including free Premium for your students and teachers) but is never charged. You can end it at any time, and it ends at once. We may end it with at least 14 days' notice, or at once if it is misused. When it ends, the rules above for an ended plan apply. If we give you a higher plan for free while you pay for a lower one, your paid plan is set to stop at the end of the period you already paid for; nothing more is charged.

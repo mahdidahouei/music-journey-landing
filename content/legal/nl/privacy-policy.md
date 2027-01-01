@@ -1,6 +1,6 @@
 # Privacybeleid
 
-Laatst bijgewerkt: 31 december 2026
+Laatst bijgewerkt: 1 januari 2027
 
 Dit beleid legt uit welke persoonsgegevens Music Journey verzamelt, waarom, hoe lang we ze bewaren en wat je rechten zijn. We hebben het in eenvoudige woorden geschreven. Als iets niet duidelijk is, mail dan naar privacy@musicjourney.app.
 
@@ -49,7 +49,7 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 - Schoolvermelding: naam, adres, locatie op de kaart, contactgegevens, foto's, cursussen en openingsinformatie.
 
 **Betalingsgegevens**
-- Welk abonnement je hebt, wanneer het wordt verlengd, en facturen. Betalingen worden verwerkt door de App Store, Google Play of onze betaalprovider. We zien of bewaren nooit je volledige kaartnummer.
+- Welk abonnement je hebt, wanneer het wordt verlengd, en facturen. Betalingen worden verwerkt door de App Store, Google Play of onze betaalprovider. We zien of bewaren nooit je volledige kaartnummer. Op onze website is Paddle onze wederverkoper en handelt de betaling af (zie artikel 5).
 - Gratis Premium van een docent of school: wie het geeft, sinds wanneer, en controles tegen misbruik (bijvoorbeeld of de twee accounts hetzelfde apparaat gebruiken). De docent of school ziet dat je gratis Premium van hen hebt.
 - Verzoeken om een gratis abonnement: het abonnement dat je vraagt, je optionele bericht, ons besluit en de gegevens die we bekijken om te beslissen (hoe lang je je account hebt, je ruimtes, activiteitscijfers zoals oefendagen, eerdere verzoeken en abonnementen, en tekenen van misbruik zoals hetzelfde apparaat dat een ander account met een gratis abonnement gebruikt). Alleen ons team leest ze, om te beslissen.
 
@@ -112,8 +112,11 @@ We nemen geen besluiten over jou die alleen gebaseerd zijn op geautomatiseerde v
 | Apple (Inloggen met Apple, pushmeldingen) | Inloggen met Apple, pushmeldingen | Verenigde Staten en EU |
 | Mapbox | Kaarten tonen | Verenigde Staten |
 | Apple App Store en Google Play | Premium-abonnementen in de app verkopen en beheren, betalingen en terugbetalingen | Verenigde Staten en EU |
+| Paddle (Paddle.com Market Ltd) | Premium en abonnementen voor scholen op onze website verkopen als onze wederverkoper en Merchant of Record: afrekenen, betalingen, belastingen, facturen en terugbetalingen | Verenigd Koninkrijk, en waar zijn betaalpartners zijn |
 
 **Afterhours Bookings**, dat de Music Journey-app voor ons in de App Store publiceert en de verkoper is van Premium dat daar wordt gekocht. Apple geeft de verkoper alleen wat het elke verkoper in de App Store geeft: opgetelde verkoop- en betalingsrapporten, gebruiksstatistieken van de app en crashrapporten zonder namen of contactgegevens, en de beoordelingen en recensies die je in de App Store plaatst. Afterhours Bookings ontvangt je accountgegevens niet, heeft geen toegang tot Music Journey of onze servers, en wij sturen het geen persoonsgegevens. Het is niet verantwoordelijk voor je persoonsgegevens in Music Journey; dat zijn wij.
+
+**Paddle** (Paddle.com Market Limited, Verenigd Koninkrijk; voor kopers in de Verenigde Staten Paddle.com Inc., in Canada Paddle.com (Canada) Ltd.). Als je op onze website koopt, is Paddle onze wederverkoper en de Merchant of Record voor de bestelling. Paddle verzamelt wat het nodig heeft voor de bestelling, zoals je naam, e-mailadres, land, postcode of adres, een btw-nummer voor bedrijven en je betaalgegevens, en is voor deze gegevens verantwoordelijk volgens zijn eigen privacyverklaring (paddle.com/legal/privacy). We zien nooit je volledige kaart- of bankgegevens. Paddle geeft ons wat we nodig hebben om je toegang te geven en onze administratie bij te houden: je e-mailadres, land, wat je kocht, de prijs, de belasting en de status van betalingen, verlengingen en terugbetalingen.
 
 **Anderen**, alleen als dat nodig is:
 - autoriteiten, als de wet dat vereist, of om iemand in gevaar te beschermen, in het bijzonder een kind;

@@ -1,8 +1,10 @@
 # Condiciones de la Suscripción Premium
 
-Última actualización: 30 de diciembre de 2026
+Última actualización: 1 de enero de 2027
 
 Estas condiciones se aplican cuando usted compra una suscripción Premium en la aplicación Music Journey. Complementan nuestras Condiciones del Servicio. Los planes para escuelas de música figuran en las Condiciones para Escuelas.
+
+También se aplican si compra Premium en nuestro sitio web, donde lo ofrecemos.
 
 En una versión gratuita de Music Journey (consulte las Condiciones del Servicio), no existe Premium y no hay nada que comprar. La aplicación indica cuándo es así.
 
@@ -30,6 +32,7 @@ En una versión gratuita de Music Journey (consulte las Condiciones del Servicio
 
 - **iPhone y iPad:** Ajustes, su nombre, Suscripciones, Music Journey. O en la aplicación: Ajustes, Premium, Gestionar suscripción.
 - **Android:** Google Play, Perfil, Pagos y suscripciones, Suscripciones, Music Journey.
+- **Comprado en nuestro sitio web:** use el enlace "Manage subscription" del correo de Paddle, o vaya a paddle.net, o escriba a support@musicjourney.app.
 - Eliminar la aplicación o su cuenta no cancela una suscripción comprada a través de App Store o Google Play. Cancélela también en la tienda.
 - Después de cancelar, conserva Premium hasta el final del periodo que ha pagado. Después, su cuenta vuelve a las funciones gratuitas. Sus datos se conservan.
 
@@ -43,10 +46,14 @@ En una versión gratuita de Music Journey (consulte las Condiciones del Servicio
   - **Google Play** (Android): el vendedor es **Mahdi Arabpour Dahouei**. Google le cobra a usted y le paga el dinero a él.
   - En ambas tiendas, Premium y Music Journey los presta Mahdi Arabpour Dahouei, el operador de Music Journey, según estas condiciones y las Condiciones del Servicio.
 - No podemos reembolsar ni cambiar nosotros mismos un pago hecho en una tienda. Para preguntas sobre un cargo, un reembolso o su método de pago, contacte con Apple o Google como se indica arriba. Para preguntas sobre las funciones de Premium, escriba a support@musicjourney.app.
+- **En nuestro sitio web:** nuestro proceso de pedidos lo lleva a cabo nuestro revendedor en línea Paddle.com. Paddle.com es el Merchant of Record de todos nuestros pedidos realizados en nuestro sitio web. Paddle le cobra, añade el IVA o el impuesto sobre las ventas cuando corresponde, envía el recibo y atiende las preguntas sobre el pago. Al pago se aplican las condiciones para compradores de Paddle (paddle.com/legal/checkout-buyer-terms).
+- **Reembolsos de compras en nuestro sitio web:** puede pedir un reembolso completo dentro de los 14 días siguientes a cualquier pago realizado en nuestro sitio web, el primer pago y cada renovación, sin dar ningún motivo. Pídalo con el enlace del correo de Paddle, en paddle.net o en support@musicjourney.app. Los detalles están en nuestra Política de Reembolsos (musicjourney.app/refunds).
 
 ## 6. Derecho de desistimiento
 
 En muchos países, incluidos la Unión Europea y Türkiye, los consumidores disponen normalmente de 14 días para desistir de una compra en línea. Como Premium es un contenido digital que comienza de inmediato, al comprar usted nos pide que empecemos inmediatamente y acepta que pierde el derecho de desistimiento una vez que el servicio comienza. Esto no afecta a su derecho a un reembolso si Premium no funciona como se prometió, ni a sus derechos conforme a las normas de reembolso de la tienda.
+
+**Compras en nuestro sitio web:** la pérdida del derecho de desistimiento descrita arriba no se aplica a ellas. Durante los 14 días siguientes a cada pago en nuestro sitio web puede desistir y recibir un reembolso completo, sin dar ningún motivo (sección 5 y nuestra Política de Reembolsos). Tras un reembolso, el Premium comprado con ese pago termina.
 
 ## 7. Si algo no funciona
 

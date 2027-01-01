@@ -260,6 +260,9 @@ const en = {
     terms: 'Premium Subscription Terms',
     schoolTerms: 'School Terms',
     termsNote: 'Subscriptions renew at the end of each period until you cancel. Read the',
+    webNote: "On our website, prices are charged by Paddle, our reseller and Merchant of Record, and VAT or sales tax is added where it applies. You can get a full refund within 14 days of any payment on the web. Read the",
+    refundPolicy: "Refund Policy",
+    termsOfService: "Terms of Service",
     verifiedTitle: 'Learning with a teacher or a school?',
     verifiedText: 'When your teacher has Teacher Premium or your school has a paid plan, they can verify you and you get Premium for free.',
     plans: {
@@ -588,7 +591,7 @@ const en = {
           {
             id: 'refund',
             q: 'How do I get a refund?',
-            a: 'Purchases in the app go through Apple or Google, and they handle refunds: reportaproblem.apple.com, or Order history in Google Play.',
+            a: 'Purchases in the app go through Apple or Google, and they handle refunds: reportaproblem.apple.com, or Order history in Google Play. If you buy on our website, Paddle handles the payment and you can ask for a full refund within 14 days of any payment, at paddle.net or support@musicjourney.app.',
           },
         ],
       },
@@ -715,7 +718,7 @@ const en = {
   legal: {
     eyebrow: 'Legal',
     title: 'Legal documents',
-    lead: 'The same documents as in the app, in all six languages. Last updated 28 December 2026.',
+    lead: 'The same documents as in the app, in all six languages. Last updated 1 January 2027.',
     everyone: 'For everyone',
     schools: 'For music schools',
     documents: 'Documents',
@@ -726,6 +729,7 @@ const en = {
       community: { title: 'Community Guidelines', text: 'What is allowed, report and block' },
       childSafety: { title: 'Child Safety Standards', text: 'Zero tolerance, how we act' },
       premiumTerms: { title: 'Premium Subscription Terms', text: 'Price, renewal, cancelling, refunds' },
+      refunds: { title: "Refund Policy", text: "14 days to get your money back on the web" },
       deleteAccount: { title: 'Delete Your Account and Data', text: 'How deleting works, what is kept' },
       cookies: { title: 'Cookie Policy', text: 'Only cookies needed to sign in' },
       legalNotice: { title: 'Legal Notice', text: 'Who runs Music Journey, contact' },

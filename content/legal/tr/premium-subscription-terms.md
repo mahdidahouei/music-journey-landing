@@ -1,8 +1,10 @@
 # Premium Abonelik Şartları
 
-Son güncelleme: 30 Aralık 2026
+Son güncelleme: 1 Ocak 2027
 
 Bu şartlar, Music Journey uygulamasında bir Premium abonelik satın aldığınızda geçerlidir. Hizmet Şartlarımızı tamamlar. Müzik okullarına yönelik planlar Okul Şartları'nda yer alır.
+
+Bu şartlar, Premium'u bunu sunduğumuz yerlerde web sitemizden satın aldığınızda da geçerlidir.
 
 Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) Premium yoktur ve satın alınacak bir şey yoktur. Bu durumda uygulama bunu gösterir.
 
@@ -30,6 +32,7 @@ Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) Premi
 
 - **iPhone ve iPad:** Ayarlar, adınız, Abonelikler, Music Journey. Veya uygulamada: Ayarlar, Premium, Aboneliği yönet.
 - **Android:** Google Play, Profil, Ödemeler ve abonelikler, Abonelikler, Music Journey.
+- **Web sitemizden satın aldıysanız:** Paddle'dan gelen e-postadaki "Manage subscription" bağlantısını kullanın, paddle.net adresine gidin veya support@musicjourney.app adresine yazın.
 - Uygulamayı veya hesabınızı silmek, App Store veya Google Play üzerinden satın alınan bir aboneliği iptal etmez. Lütfen aboneliği mağazadan da iptal edin.
 - İptal ettikten sonra, ödemesini yaptığınız dönemin sonuna kadar Premium'u kullanmaya devam edersiniz. Ardından hesabınız ücretsiz özelliklere geri döner. Verileriniz korunur.
 
@@ -43,10 +46,14 @@ Music Journey'nin ücretsiz bir sürümünde (Hizmet Şartları'na bakın) Premi
   - **Google Play** (Android): satıcı **Mahdi Arabpour Dahouei**'dir. Ücreti Google sizden tahsil eder ve parayı ona öder.
   - Her iki mağazada da Premium ve Music Journey, Music Journey'nin işleteni Mahdi Arabpour Dahouei tarafından bu şartlar ve Hizmet Şartları kapsamında sunulur.
 - Bir mağaza ödemesini kendimiz iade edemez veya değiştiremeyiz. Bir ücret, iade veya ödeme yönteminizle ilgili sorular için yukarıda belirtildiği gibi Apple veya Google ile iletişime geçin. Premium özellikleriyle ilgili sorular için support@musicjourney.app adresine yazın.
+- **Web sitemizde:** sipariş sürecimiz çevrim içi satıcımız Paddle.com tarafından yürütülür. Paddle.com, web sitemizde verilen tüm siparişlerimizin Merchant of Record'udur. Ödemeyi Paddle tahsil eder, geçerli olduğu yerlerde KDV veya satış vergisi ekler, makbuzu gönderir ve ödeme sorularıyla ilgilenir. Ödemeye Paddle'ın alıcı şartları (paddle.com/legal/checkout-buyer-terms) uygulanır.
+- **Web sitemizden yapılan satın almalarda iade:** web sitemizde yapılan her ödemeden (ilk ödeme ve her yenileme) sonraki 14 gün içinde, gerekçe göstermeden tam iade isteyebilirsiniz. Bunu Paddle'dan gelen e-postadaki bağlantıyla, paddle.net adresinde veya support@musicjourney.app adresinden isteyin. Ayrıntılar İade Politikamızdadır (musicjourney.app/refunds).
 
 ## 6. Cayma hakkı
 
 Avrupa Birliği ve Türkiye dahil birçok ülkede tüketicilerin normalde çevrim içi bir satın almadan cayma için 14 günü vardır. Premium hemen başlayan dijital içerik olduğundan, satın aldığınızda hizmetin hemen başlamasını talep etmiş olursunuz ve hizmet başladığında cayma hakkınızı kaybettiğinizi kabul edersiniz. Bu durum, Premium vaat edildiği gibi çalışmazsa iade alma hakkınızı veya mağazanın iade kuralları kapsamındaki haklarınızı etkilemez.
+
+**Web sitemizden yapılan satın almalar:** yukarıda açıklanan cayma hakkının kaybı bunlar için geçerli değildir. Web sitemizdeki her ödemeden sonraki 14 gün içinde gerekçe göstermeden cayabilir ve tam iade alabilirsiniz (5. bölüm ve İade Politikamız). İadeden sonra o ödemeyle satın alınan Premium sona erer.
 
 ## 7. Bir sorun olursa
 
