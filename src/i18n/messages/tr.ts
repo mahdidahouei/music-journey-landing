@@ -620,7 +620,7 @@ const tr: Messages = {
         title: "Gizlilik ve hesabınız",
         items: [
           { id: "ads", q: "Reklam gösteriyor veya verilerimi satıyor musunuz?", a: "Hayır. Reklam göstermeyiz ve asla veri satmayız." },
-          { id: "download", q: "Verilerimi indirebilir miyim?", a: "Evet. Ayarlar, ardından Verilerimi indir." },
+          { id: "download", q: "Verilerimi indirebilir miyim?", a: "Evet. Uygulamada: Sen, Ayarlar, Verilerimi indir. Music Journey for Schools'ta: Ayarlar, Verilerimi indir. Hesabın hakkında tuttuğumuz her şeyi içeren tek bir dosya hemen hazır olur. Veli, çocuğun verilerini Aile alanında, çocuğun sayfasından indirir." },
           {
             id: "delete-account",
             q: "Hesabımı nasıl silerim?",

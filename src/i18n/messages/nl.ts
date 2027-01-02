@@ -620,7 +620,7 @@ const nl: Messages = {
         title: 'Privacy en je account',
         items: [
           { id: 'ads', q: 'Tonen jullie advertenties of verkopen jullie mijn gegevens?', a: 'Nee. We tonen geen reclame en verkopen nooit gegevens.' },
-          { id: 'download', q: 'Kan ik mijn gegevens downloaden?', a: 'Ja. Instellingen, dan Mijn gegevens downloaden.' },
+          { id: 'download', q: 'Kan ik mijn gegevens downloaden?', a: 'Ja. In de app: Jij, Instellingen, Mijn gegevens downloaden. In Music Journey for Schools: Instellingen, Mijn gegevens downloaden. Je krijgt meteen één bestand met alles wat we over je account bewaren. Een ouder downloadt de gegevens van een kind in Gezin, op de pagina van het kind.' },
           {
             id: 'delete-account',
             q: 'Hoe verwijder ik mijn account?',

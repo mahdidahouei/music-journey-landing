@@ -621,7 +621,7 @@ const en = {
         title: 'Privacy and your account',
         items: [
           { id: 'ads', q: 'Do you show ads or sell my data?', a: 'No. We show no advertising and never sell data.' },
-          { id: 'download', q: 'Can I download my data?', a: 'Yes. Settings, then Download my data.' },
+          { id: 'download', q: 'Can I download my data?', a: 'Yes. In the app: You, Settings, Download my data. In Music Journey for Schools: Settings, Download my data. You get one file with everything we keep about your account, ready at once. A parent downloads a child\'s data in Family, on the child\'s page.' },
           {
             id: 'delete-account',
             q: 'How do I delete my account?',

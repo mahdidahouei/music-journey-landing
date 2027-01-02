@@ -620,7 +620,7 @@ const es: Messages = {
         title: 'Privacidad y su cuenta',
         items: [
           { id: 'ads', q: '¿Muestran anuncios o venden mis datos?', a: 'No. No mostramos publicidad y nunca vendemos datos.' },
-          { id: 'download', q: '¿Puedo descargar mis datos?', a: 'Sí. Ajustes y luego Descargar mis datos.' },
+          { id: 'download', q: '¿Puedo descargar mis datos?', a: 'Sí. En la app: Tú, Ajustes, Descargar mis datos. En Music Journey for Schools: Ajustes, Descargar mis datos. Recibes al momento un archivo con todo lo que guardamos sobre tu cuenta. Un padre o una madre descarga los datos de su hijo en Familia, en la página del hijo.' },
           {
             id: 'delete-account',
             q: '¿Cómo elimino mi cuenta?',
