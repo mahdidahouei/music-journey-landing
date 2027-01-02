@@ -401,7 +401,7 @@ const en = {
           {
             id: 'spaces',
             q: 'What are spaces?',
-            a: 'One account, several spaces: Learn for students, Family for parents, Teach for teachers and School for school staff. Add a space in Settings at any time; your name and photo are the same in every space. Family, Teach and School are for adults only.',
+            a: 'One account, several spaces: Learn for students, Family for parents, Teach for teachers and School for school staff. Every space starts with Home and ends with You, where your account, spaces and Settings are. Switch spaces with your photo at the top of Home, or touch and hold You, and add a space there at any time. Your name and photo are the same in every space. Family, Teach and School are for adults only.',
           },
           {
             id: 'languages',
@@ -412,6 +412,11 @@ const en = {
             id: 'share-device',
             q: 'Can my family share one phone or tablet?',
             a: "Yes. Up to 5 accounts can be signed in on the same device, each with its own data. Young children without their own login use the child view on a parent's phone.",
+          },
+          {
+            id: 'notifications',
+            q: 'Which notifications will I get?',
+            a: 'The app asks before it sends notifications, on each device. Choose which ones you get in You, Settings, Notifications. Devices in Settings shows each signed-in device and whether it allows notifications. Everything also stays in the bell on Home.',
           },
         ],
       },
@@ -439,6 +444,21 @@ const en = {
             id: 'metronome',
             q: 'Is there a metronome?',
             a: 'Yes. A mechanical metronome you can touch, with sample-accurate sound. The practice button on every screen opens it, and a practice bar stays visible while it runs. It is also a free app of its own.',
+          },
+          {
+            id: 'start-practice',
+            q: 'How do I start practising?',
+            a: 'On Home, Start practising on the practice card starts the timer at once. Tap the card itself to see your plan first, change or reorder the items, then press Start. While you practise, tap another item to switch to it: the one before goes down one place, and if it ran for less than a minute its time moves with you. Done, Skip for now and every change can be undone.',
+          },
+          {
+            id: 'routines',
+            q: 'What is a routine?',
+            a: 'Your own saved list of things to practise, for example "Scales, Hanon 21, Bach Minuet", with minutes and tempo if you like. Make one under Routines in the Practice tab; a name is enough to save it. Drag routines into the order you want: when your teacher has given no homework, Home suggests the first routine for your instrument.',
+          },
+          {
+            id: 'progress-charts',
+            q: 'What do the Progress charts show?',
+            a: 'How long you practised each day (each month in the Year view), with minutes on the axis; tap a column for the exact time. A dashed line shows your daily goal when your routine has minutes. The calendar shows which days you practised: the stronger the colour of a day, the more minutes, as its legend explains. Tap a day to see its sessions.',
           },
           {
             id: 'invite-teacher',
@@ -605,7 +625,7 @@ const en = {
           {
             id: 'delete-account',
             q: 'How do I delete my account?',
-            a: 'Settings, Account, Delete account. Without the app, email privacy@musicjourney.app from your account address. You can change your mind for 30 days; after that your personal data is deleted.',
+            a: 'You, Settings, Delete account. Without the app, email privacy@musicjourney.app from your account address. You can change your mind for 30 days; after that your personal data is deleted.',
           },
           {
             id: 'report',
@@ -836,10 +856,10 @@ const en = {
 
   emailSettings: {
     title: 'Email settings',
-    intro: 'For {email}. The same switches are in the app under Settings, Notifications. Email is off for every kind until you turn it on.',
+    intro: 'For {email}. The same switches are in the app under You, Settings, Notifications. Email is off for every kind until you turn it on.',
     loading: 'Loading your settings...',
     invalidTitle: 'This link does not work anymore',
-    invalidText: 'Email links work for 60 days. Open the newest email from us, or change your emails in the app under Settings, Notifications.',
+    invalidText: 'Email links work for 60 days. Open the newest email from us, or change your emails in the app under You, Settings, Notifications.',
     offDone: 'Done. You get no more emails about "{type}".',
     onlyThis: 'This link changes only "{type}". To change the others, use the "Email settings" link at the end of any email from us.',
     offAll: 'Turn off all emails',

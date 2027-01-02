@@ -400,7 +400,7 @@ const es: Messages = {
           {
             id: 'spaces',
             q: '¿Qué son los espacios?',
-            a: 'Una cuenta, varios espacios: Learn para alumnos, Family para padres, Teach para profesores y School para el personal de escuelas. Añada un espacio en Ajustes cuando quiera; su nombre y su foto son los mismos en todos los espacios. Family, Teach y School son solo para adultos.',
+            a: 'Una cuenta, varios espacios: Learn para alumnos, Family para padres, Teach para profesores y School para el personal de escuelas. Cada espacio empieza con Inicio y termina con Tú, donde están su cuenta, sus espacios y Ajustes. Cambie de espacio con su foto arriba en Inicio o manteniendo pulsado Tú, y añada ahí un espacio cuando quiera. Su nombre y su foto son los mismos en todos los espacios. Family, Teach y School son solo para adultos.',
           },
           {
             id: 'languages',
@@ -411,6 +411,11 @@ const es: Messages = {
             id: 'share-device',
             q: '¿Puede mi familia compartir un teléfono o una tableta?',
             a: 'Sí. Puede haber hasta 5 cuentas con la sesión iniciada en el mismo dispositivo, cada una con sus propios datos. Los niños pequeños sin acceso propio usan la vista infantil en el teléfono de un padre o una madre.',
+          },
+          {
+            id: 'notifications',
+            q: '¿Qué notificaciones recibiré?',
+            a: 'La app pregunta antes de enviar notificaciones, en cada dispositivo. Elija cuáles recibe en Tú, Ajustes, Notificaciones. Dispositivos, en Ajustes, muestra cada dispositivo con la sesión iniciada y si permite notificaciones. Todo queda también en la campana de Inicio.',
           },
         ],
       },
@@ -438,6 +443,21 @@ const es: Messages = {
             id: 'metronome',
             q: '¿Hay un metrónomo?',
             a: 'Sí. Un metrónomo mecánico que puede tocar, con un sonido preciso a nivel de muestra. El botón de práctica de cada pantalla lo abre, y una barra de práctica queda visible mientras suena. También es una app gratuita independiente.',
+          },
+          {
+            id: 'start-practice',
+            q: '¿Cómo empiezo a practicar?',
+            a: 'En Inicio, Empezar a practicar en la tarjeta de práctica pone el temporizador en marcha al momento. Toque la tarjeta para ver antes su plan, cambie o reordene los elementos y pulse Iniciar. Mientras practica, toque otro elemento para cambiar a él: el anterior baja un puesto y, si duró menos de un minuto, su tiempo pasa con usted. Hecho, Saltar por ahora y cada cambio se pueden deshacer.',
+          },
+          {
+            id: 'routines',
+            q: '¿Qué es una rutina?',
+            a: 'Su propia lista guardada de cosas para practicar, por ejemplo "Escalas, Hanon 21, Minueto de Bach", con minutos y tempo si quiere. Créela en Rutinas, en la pestaña Práctica; basta con un nombre para guardarla. Arrastre las rutinas al orden que quiera: cuando su profesor no le ha puesto deberes, Inicio propone la primera rutina de su instrumento.',
+          },
+          {
+            id: 'progress-charts',
+            q: '¿Qué muestran los gráficos de Progreso?',
+            a: 'Cuánto practicó cada día (cada mes en la vista Año), con los minutos en el eje; toque una columna para ver el tiempo exacto. Una línea discontinua muestra su objetivo diario cuando su rutina tiene minutos. El calendario muestra qué días practicó: cuanto más intenso el color del día, más minutos, como explica su leyenda. Toque un día para ver sus sesiones.',
           },
           {
             id: 'invite-teacher',
@@ -604,7 +624,7 @@ const es: Messages = {
           {
             id: 'delete-account',
             q: '¿Cómo elimino mi cuenta?',
-            a: 'Ajustes, Cuenta, Eliminar cuenta. Sin la app, escriba a privacy@musicjourney.app desde la dirección de su cuenta. Puede cambiar de opinión durante 30 días; después, sus datos personales se eliminan.',
+            a: 'Tú, Ajustes, Eliminar cuenta. Sin la app, escriba a privacy@musicjourney.app desde la dirección de su cuenta. Puede cambiar de opinión durante 30 días; después, sus datos personales se eliminan.',
           },
           {
             id: 'report',
@@ -835,10 +855,10 @@ const es: Messages = {
 
   emailSettings: {
     title: 'Ajustes de correo',
-    intro: 'Para {email}. Los mismos interruptores están en la app en Ajustes, Notificaciones. El correo está desactivado para cada tipo hasta que lo actives.',
+    intro: 'Para {email}. Los mismos interruptores están en la app en Tú, Ajustes, Notificaciones. El correo está desactivado para cada tipo hasta que lo actives.',
     loading: 'Cargando tus ajustes...',
     invalidTitle: 'Este enlace ya no funciona',
-    invalidText: 'Los enlaces de correo funcionan 60 días. Abre nuestro correo más reciente o cambia tus correos en la app en Ajustes, Notificaciones.',
+    invalidText: 'Los enlaces de correo funcionan 60 días. Abre nuestro correo más reciente o cambia tus correos en la app en Tú, Ajustes, Notificaciones.',
     offDone: 'Listo. Ya no recibirás correos sobre "{type}".',
     onlyThis: 'Este enlace solo cambia "{type}". Para cambiar los demás, usa el enlace "Ajustes de correo" al final de cualquier correo nuestro.',
     offAll: 'Desactivar todos los correos',

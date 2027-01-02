@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 1 Ocak 2027
+Son güncelleme: 2 Ocak 2027
 
 Bu politika, Music Journey'nin hangi kişisel verileri topladığını, neden topladığını, ne kadar süre sakladığımızı ve haklarınızın neler olduğunu açıklar. Basit bir dille yazdık. Anlaşılmayan bir şey olursa privacy@musicjourney.app adresine yazın.
 
@@ -39,7 +39,8 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 - Çocuk görünümü: bir çocuğun profilini yöneten ebeveyn, uygulamayı kendi telefonunda bu çocuk olarak açabilir. Bu durumda çocuk için, ebeveynin oturumuna bağlı ayrı bir oturum oluştururuz. Çocuk görünümünde yapılanlar çocuğun verileri olarak kaydedilir ve güvenlik kaydımız, ebeveynin çocuk görünümünü açtığını ve ne zaman açtığını kaydeder. Ebeveyn oturumu kapattığında veya artık çocuğun yönetici velisi olmadığında çocuk görünümü sona erer.
 
 **Öğrenme verileri**
-- Çalışma kayıtları: tarih, saat, süre, enstrüman, çalışma maddeleri ve notlar.
+- Çalışma kayıtları: tarih, saat, süre, enstrüman, çalışma maddeleri (eklerseniz bir maddeye not, örneğin nasıl geçtiği) ve notlar.
+- Kaydettiğiniz rutinler: adları, enstrümanları, maddeleri ve sıraları.
 - Eklediğiniz ses ve video kayıtları, fotoğraflar ve dosyalar.
 - Bir sınıf içindeki hedefler, ödevler, geri bildirimler, puanlar ve sıralamalar.
 - Bir okulda öğrendiğinizde veya öğrettiğinizde dersler, kayıtlar, ders programları ve devam durumu; okulunuz kullanıyorsa okul binasına giriş kayıtları, derslik rezervasyonları, size ödünç verilen enstrümanlar, ders paketleriniz (kullanılan ve kalan dersler, telafiler, duraklatmalar) ve okulda yaptığınız ödemeler.
@@ -54,7 +55,7 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 - Ücretsiz plan istekleri: istediğiniz plan, isteğe bağlı mesajınız, kararımız ve karar verirken baktığımız bilgiler (hesabınızın ne zamandır var olduğu, alanlarınız, çalışma günleri gibi etkinlik sayıları, önceki istekler ve planlar ve aynı cihazın ücretsiz planı olan başka bir hesapça kullanılması gibi kötüye kullanım işaretleri). Bunları yalnızca ekibimiz, karar vermek için okur.
 
 **Cihaz ve güvenlik verileri**
-- Oturum açtığınız cihazlar: cihaz türü, uygulama ve sürümü, IP adresi, bundan çıkardığımız ülke ve cihazın en son ne zaman kullanıldığı.
+- Oturum açtığınız cihazlar: cihaz türü, uygulama ve sürümü, IP adresi, bundan çıkardığımız ülke ve cihazın en son ne zaman kullanıldığı ve o cihazda uygulamanın bildirimlerine izin verip vermediğiniz (hangi cihazların bildirim alabileceğini bilmek için).
 - Bir cihazda birden fazla hesap: aynı telefonda veya tablette en fazla 5 hesapla oturum açabilirsiniz. Her hesabın kendi oturumu ve kendi oturum açılmış cihaz listesi vardır. Bir hesaptan çıkış yapmak diğerlerinin oturumunu kapatmaz.
 - Oturum açmalar, hatalı kodlar, oturum açma yöntemlerindeki değişiklikler, ebeveyn onayları, bir ebeveynin çocuk görünümünü açması ve hesap silme gibi önemli olayların güvenlik kaydı. Bu kayıtta kodlarınızı asla saklamayız.
 - Hata raporları: uygulama, yönetim paneli veya sunucumuz bir hatayla karşılaştığında, hata izleme hizmetimize teknik bir rapor gönderilir (neyin ters gittiği, uygulama veya yönetim paneli ve sürümü, cihaz türü ve işletim sistemi ve dahili bir kullanıcı numarası). Bu raporlar adınızı, e-posta adresinizi, telefon numaranızı, mesajlarınızı, notlarınızı veya kayıtlarınızı asla içermez ve ekranınızı asla kaydetmeyiz.
@@ -66,9 +67,13 @@ Music Journey ileride bir şirkete geçerse, o şirket veri sorumlusu olur. Bunu
 **İletişim**
 - Bize gönderdiğiniz e-postalar ve web sitemizdeki iletişim formundan gelen mesajlar (adınız, e-posta adresiniz, konu ve mesajınız) ile yanıtlarımız.
 - İçerik veya kullanıcılar hakkında gönderdiğiniz bildirimler.
+- Uygulamada ve cihazlarınıza gönderdiğimiz uygulama bildirimleri ve bunları okuyup okumadığınız. Buna ekibimizin size gönderebileceği kişisel bir mesaj da dahildir (örneğin destek veya hesabınız hakkında); bu mesaj ekibimizin işlem kaydında da saklanır.
 
 **Herkese açık ticari bilgiler**
 - Haritamızı doldurmak için müzik okulları hakkında ad, adres, telefon numarası, web sitesi ve fotoğraflar gibi herkese açık bilgileri web siteleri, haritalar ve işletme rehberleri gibi herkese açık kaynaklardan toplarız. Bir okul tek bir kişi tarafından işletiliyorsa, bu bilgiler o kişinin adını içerebilir. 6. bölüme bakın.
+
+**Uygulama mağazası incelemesi için örnek veriler**
+- Apple ve Google'ın uygulamalarımızı yayınlamadan önce inceleyebilmesi için ekibimiz uydurma örnek kişiler, çocuklar, çalışmalar ve okullar içeren test hesapları oluşturur. Bu örnek veriler gerçek kişilere ait değildir, Music Journey içinde kalır, örnek veri olarak işaretlenir, haritada, aramalarda, sıralamalarda veya istatistiklerimizde asla görünmez ve test hesabı kaldırıldığında silinir.
 
 ## 4. Verilerinizi neden kullanıyoruz ve hukuki dayanağımız
 
@@ -110,7 +115,7 @@ Music Journey'yi çalıştırmamıza yardımcı olan **hizmet sağlayıcılar**.
 | Twilio | Telefon numaralarını doğrulamak için SMS kodları göndermek | Amerika Birleşik Devletleri |
 | Google (oturum açma, Firebase Cloud Messaging) | Google ile oturum açma, anlık bildirimler | Amerika Birleşik Devletleri ve AB |
 | Apple (Apple ile Giriş Yap, anlık bildirimler) | Apple ile oturum açma, anlık bildirimler | Amerika Birleşik Devletleri ve AB |
-| Mapbox | Haritaları göstermek | Amerika Birleşik Devletleri |
+| Mapbox | Haritaları göstermek ve bir okulun kaydı için adresinin haritadaki yerini bulmak (yalnızca okul adresleri, asla senin konumun değil) | Amerika Birleşik Devletleri |
 | Apple App Store ve Google Play | Uygulamada Premium aboneliklerin satışı ve yönetimi, ödemeler ve iadeler | Amerika Birleşik Devletleri ve AB |
 | Paddle (Paddle.com Market Ltd) | Satıcımız ve Merchant of Record olarak web sitemizde Premium ve okul planlarının satışı: ödeme ekranı, ödemeler, vergiler, faturalar ve iadeler | Birleşik Krallık ve ödeme ortaklarının bulunduğu yerler |
 
@@ -160,6 +165,7 @@ Haritamız, henüz Music Journey'yi kullanmayan okullar dahil müzik okulların�
 | Sona eren ücretsiz Premium kayıtları | 1 yıl |
 | Ücretsiz plan istekleri ve kararlarımız, istek üzerine verdiğimiz planlar | karardan veya planın sona ermesinden 2 yıl sonra |
 | Okul yorumları | Siz tuttuğunuz sürece. Hesabınızı sildiğinizde hemen gizlenir, 30 gün sonra silinir |
+| Uygulamadaki bildirimler | 90 gün |
 | İçerik şikâyetleri | Ekibimiz ele aldıktan 1 yıl sonra. Hesabı olmadan şikâyet edenin e-postası: 30 gün sonra |
 | Yedekler | Yenilenene kadar, en fazla 30 gün |
 

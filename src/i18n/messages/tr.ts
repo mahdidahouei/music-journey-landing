@@ -400,7 +400,7 @@ const tr: Messages = {
           {
             id: "spaces",
             q: "Alanlar nedir?",
-            a: "Tek hesap, birden fazla alan: öğrenciler için Öğren, veliler için Aile, öğretmenler için Öğret ve okul çalışanları için Okul. Ayarlar'dan istediğiniz zaman alan ekleyin; adınız ve fotoğrafınız her alanda aynıdır. Aile, Öğret ve Okul yalnızca yetişkinler içindir.",
+            a: "Tek hesap, birden fazla alan: öğrenciler için Öğren, veliler için Aile, öğretmenler için Öğret ve okul çalışanları için Okul. Her alan Ana sayfa ile başlar ve hesabınızın, alanlarınızın ve Ayarlar'ın bulunduğu Sen ile biter. Alan değiştirmek için Ana sayfanın üstündeki fotoğrafınıza dokunun ya da Sen'e basılı tutun; oradan istediğiniz zaman alan ekleyebilirsiniz. Adınız ve fotoğrafınız her alanda aynıdır. Aile, Öğret ve Okul yalnızca yetişkinler içindir.",
           },
           {
             id: "languages",
@@ -411,6 +411,11 @@ const tr: Messages = {
             id: "share-device",
             q: "Ailem tek bir telefonu veya tableti paylaşabilir mi?",
             a: "Evet. Aynı cihazda her biri kendi verileriyle en fazla 5 hesap açık olabilir. Kendi girişi olmayan küçük çocuklar, bir velinin telefonunda çocuk görünümünü kullanır.",
+          },
+          {
+            id: "notifications",
+            q: "Hangi bildirimleri alacağım?",
+            a: "Uygulama bildirim göndermeden önce her cihazda izin ister. Hangilerini alacağınızı Sen, Ayarlar, Bildirimler bölümünden seçin. Ayarlar'daki Cihazlar, oturum açık her cihazı ve bildirimlere izin verip vermediğini gösterir. Hepsi Ana sayfadaki zilde de kalır.",
           },
         ],
       },
@@ -438,6 +443,21 @@ const tr: Messages = {
             id: "metronome",
             q: "Metronom var mı?",
             a: "Evet. Dokunabileceğiniz mekanik bir metronom, örnek hassasiyetinde sesle. Her ekrandaki çalışma düğmesi onu açar ve metronom çalarken bir çalışma çubuğu görünür kalır. Ayrıca kendi başına ücretsiz bir uygulamadır.",
+          },
+          {
+            id: "start-practice",
+            q: "Çalışmaya nasıl başlarım?",
+            a: "Ana sayfada, çalışma kartındaki Çalışmaya başla zamanlayıcıyı hemen başlatır. Önce planınızı görmek için kartın kendisine dokunun, maddeleri değiştirin ya da sıralayın, sonra Başlat'a basın. Çalışırken başka bir maddeye dokunarak ona geçin: önceki madde bir sıra aşağı iner, bir dakikadan kısa sürdüyse süresi de sizinle gelir. Bitti, Şimdilik atla ve her değişiklik geri alınabilir.",
+          },
+          {
+            id: "routines",
+            q: "Rutin nedir?",
+            a: "Çalışacağınız şeylerin kaydettiğiniz kendi listesi, örneğin \"Gamlar, Hanon 21, Bach Menuet\", isterseniz dakika ve tempoyla. Çalışma sekmesindeki Rutinler bölümünde oluşturun; kaydetmek için bir ad yeterlidir. Rutinleri istediğiniz sıraya sürükleyin: öğretmeniniz ödev vermediyse Ana sayfa, enstrümanınız için ilk rutini önerir.",
+          },
+          {
+            id: "progress-charts",
+            q: "İlerleme grafikleri neyi gösterir?",
+            a: "Her gün ne kadar çalıştığınızı (Yıl görünümünde her ay), eksende dakikalarla; tam süre için bir sütuna dokunun. Rutininizde dakika varsa kesikli bir çizgi günlük hedefinizi gösterir. Takvim hangi günler çalıştığınızı gösterir: günün rengi ne kadar güçlüyse o kadar çok dakika, açıklaması altında. Oturumlarını görmek için bir güne dokunun.",
           },
           {
             id: "invite-teacher",
@@ -604,7 +624,7 @@ const tr: Messages = {
           {
             id: "delete-account",
             q: "Hesabımı nasıl silerim?",
-            a: "Ayarlar, Hesap, Hesabı sil. Uygulama olmadan, hesabınızın adresinden privacy@musicjourney.app adresine e-posta gönderin. 30 gün boyunca fikrinizi değiştirebilirsiniz; sonrasında kişisel verileriniz silinir.",
+            a: "Sen, Ayarlar, Hesabı sil. Uygulama olmadan, hesabınızın adresinden privacy@musicjourney.app adresine e-posta gönderin. 30 gün boyunca fikrinizi değiştirebilirsiniz; sonrasında kişisel verileriniz silinir.",
           },
           {
             id: "report",
@@ -835,10 +855,10 @@ const tr: Messages = {
 
   emailSettings: {
     title: 'E-posta ayarları',
-    intro: '{email} için. Aynı anahtarlar uygulamada Ayarlar, Bildirimler altında. Sen açana kadar her tür için e-posta kapalıdır.',
+    intro: '{email} için. Aynı anahtarlar uygulamada Sen, Ayarlar, Bildirimler altında. Sen açana kadar her tür için e-posta kapalıdır.',
     loading: 'Ayarların yükleniyor...',
     invalidTitle: 'Bu bağlantı artık çalışmıyor',
-    invalidText: 'E-posta bağlantıları 60 gün çalışır. Bizden gelen en yeni e-postayı aç ya da e-postalarını uygulamada Ayarlar, Bildirimler altından değiştir.',
+    invalidText: 'E-posta bağlantıları 60 gün çalışır. Bizden gelen en yeni e-postayı aç ya da e-postalarını uygulamada Sen, Ayarlar, Bildirimler altından değiştir.',
     offDone: 'Tamam. Artık "{type}" hakkında e-posta almayacaksın.',
     onlyThis: 'Bu bağlantı yalnızca "{type}" ayarını değiştirir. Diğerleri için e-postalarımızın sonundaki "E-posta ayarları" bağlantısını kullan.',
     offAll: 'Tüm e-postaları kapat',

@@ -1,6 +1,6 @@
 # Privacybeleid
 
-Laatst bijgewerkt: 1 januari 2027
+Laatst bijgewerkt: 2 januari 2027
 
 Dit beleid legt uit welke persoonsgegevens Music Journey verzamelt, waarom, hoe lang we ze bewaren en wat je rechten zijn. We hebben het in eenvoudige woorden geschreven. Als iets niet duidelijk is, mail dan naar privacy@musicjourney.app.
 
@@ -39,7 +39,8 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 - Kindweergave: een ouder die het profiel van een kind beheert, kan de app als dat kind openen op de eigen telefoon van de ouder. We maken dan een aparte sessie voor het kind aan, gekoppeld aan de sessie van de ouder. Wat in de kindweergave gebeurt, wordt opgeslagen als gegevens van het kind, en ons beveiligingslogboek legt vast dat de ouder de kindweergave heeft geopend en wanneer. De kindweergave stopt wanneer de ouder uitlogt of geen beherende voogd van het kind meer is.
 
 **Leergegevens**
-- Oefenlogboeken: datum, tijd, duur, instrument, oefenonderdelen en notities.
+- Oefenlogboeken: datum, tijd, duur, instrument, oefenonderdelen (met een notitie bij een onderdeel als je die toevoegt, bijvoorbeeld hoe het ging) en notities.
+- Routines die je opslaat: hun naam, instrument, onderdelen en volgorde.
 - Opnames, foto's en bestanden die je toevoegt.
 - Doelen, huiswerk, feedback, scores en ranglijsten binnen een klas.
 - Lessen, inschrijvingen, roosters en aanwezigheid als je les krijgt of lesgeeft bij een school, en, als je school ze gebruikt, aanmeldingen in het schoolgebouw, lokaalreserveringen, instrumenten die aan je zijn uitgeleend, je lespakketten (gebruikte en resterende lessen, inhaallessen, pauzes) en betalingen die je op de school hebt gedaan.
@@ -54,7 +55,7 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 - Verzoeken om een gratis abonnement: het abonnement dat je vraagt, je optionele bericht, ons besluit en de gegevens die we bekijken om te beslissen (hoe lang je je account hebt, je ruimtes, activiteitscijfers zoals oefendagen, eerdere verzoeken en abonnementen, en tekenen van misbruik zoals hetzelfde apparaat dat een ander account met een gratis abonnement gebruikt). Alleen ons team leest ze, om te beslissen.
 
 **Apparaat- en beveiligingsgegevens**
-- Je ingelogde apparaten: type apparaat, app en versie, IP-adres, het land dat we daarvan afleiden, en wanneer het apparaat voor het laatst is gebruikt.
+- Je ingelogde apparaten: type apparaat, app en versie, IP-adres, het land dat we daarvan afleiden, en wanneer het apparaat voor het laatst is gebruikt, en of je meldingen van de app op dat apparaat toestaat (zodat we weten welke apparaten een melding kunnen ontvangen).
 - Meerdere accounts op één apparaat: je kunt met maximaal 5 accounts ingelogd zijn op dezelfde telefoon of tablet. Elk account heeft een eigen sessie en een eigen lijst van ingelogde apparaten. Als je bij één account uitlogt, blijven de andere ingelogd.
 - Een beveiligingslogboek van belangrijke gebeurtenissen, zoals inloggen, mislukte codes, wijzigingen in inlogmethoden, goedkeuringen door ouders, het openen van de kindweergave door een ouder, en het verwijderen van accounts. We bewaren nooit je codes in dit logboek.
 - Foutmeldingen: als de app, het dashboard of onze server een fout tegenkomt, gaat er een technisch rapport naar onze dienst voor foutbewaking (wat er misging, de app of het dashboard en de versie, het type apparaat en besturingssysteem, en een intern gebruikersnummer). Er staan nooit je naam, e-mailadres, telefoonnummer, berichten, notities of opnames in, en we nemen je scherm nooit op.
@@ -66,9 +67,13 @@ Als Music Journey later overgaat naar een bedrijf, wordt dat bedrijf de verwerki
 **Communicatie**
 - E-mails en berichten via het contactformulier op onze website die je ons stuurt (je naam, e-mailadres, onderwerp en bericht), en onze antwoorden.
 - Meldingen die je stuurt over inhoud of gebruikers.
+- Notificaties die we je in de app en op je apparaten sturen, en of je ze hebt gelezen. Daarbij hoort ook een persoonlijk bericht dat ons team je kan sturen (bijvoorbeeld over ondersteuning of je account); dat wordt ook bewaard in het logboek van de acties van ons team.
 
 **Openbare bedrijfsinformatie**
 - Om onze kaart te vullen, verzamelen we openbare informatie over muziekscholen, zoals naam, adres, telefoonnummer, website en foto's, uit openbare bronnen zoals websites, kaarten en bedrijvengidsen. Als een school door één persoon wordt gerund, kan daar ook de naam van die persoon bij horen. Zie artikel 6.
+
+**Voorbeeldgegevens voor de controle door app-winkels**
+- Zodat Apple en Google onze apps kunnen controleren voordat ze die publiceren, maakt ons team testaccounts met verzonnen voorbeeldpersonen, -kinderen, -oefensessies en -scholen. Deze voorbeeldgegevens gaan niet over echte mensen, blijven binnen Music Journey, zijn gemarkeerd als voorbeeldgegevens, verschijnen nooit op de kaart, in zoekresultaten, in ranglijsten of in onze statistieken, en worden verwijderd als het testaccount wordt verwijderd.
 
 ## 4. Waarom we je gegevens gebruiken, en onze rechtsgrond
 
@@ -110,7 +115,7 @@ We nemen geen besluiten over jou die alleen gebaseerd zijn op geautomatiseerde v
 | Twilio | Sms-codes sturen om telefoonnummers te controleren | Verenigde Staten |
 | Google (inloggen, Firebase Cloud Messaging) | Inloggen met Google, pushmeldingen | Verenigde Staten en EU |
 | Apple (Inloggen met Apple, pushmeldingen) | Inloggen met Apple, pushmeldingen | Verenigde Staten en EU |
-| Mapbox | Kaarten tonen | Verenigde Staten |
+| Mapbox | Kaarten tonen, en het punt op de kaart vinden bij het adres van een school voor haar vermelding (alleen adressen van scholen, nooit jouw locatie) | Verenigde Staten |
 | Apple App Store en Google Play | Premium-abonnementen in de app verkopen en beheren, betalingen en terugbetalingen | Verenigde Staten en EU |
 | Paddle (Paddle.com Market Ltd) | Premium en abonnementen voor scholen op onze website verkopen als onze wederverkoper en Merchant of Record: afrekenen, betalingen, belastingen, facturen en terugbetalingen | Verenigd Koninkrijk, en waar zijn betaalpartners zijn |
 
@@ -160,6 +165,7 @@ Onze kaart toont muziekscholen, ook scholen die Music Journey nog niet gebruiken
 | Gegevens over beëindigd gratis Premium | 1 jaar |
 | Verzoeken om een gratis abonnement en onze besluiten, en abonnementen die we op verzoek gaven | 2 jaar na het besluit of na het einde van het abonnement |
 | Reviews van scholen | Zolang je ze bewaart. Meteen verborgen als je je account verwijdert, na 30 dagen verwijderd |
+| Notificaties in de app | 90 dagen |
 | Meldingen over inhoud | 1 jaar nadat ons team ze heeft afgehandeld. Het e-mailadres van iemand die zonder account meldde: na 30 dagen |
 | Back-ups | Tot ze worden vervangen, maximaal 30 dagen |
 

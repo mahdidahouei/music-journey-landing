@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 1 de enero de 2027
+Última actualización: 2 de enero de 2027
 
 Esta política explica qué datos personales recopila Music Journey, por qué, durante cuánto tiempo los conservamos y cuáles son sus derechos. La hemos redactado con palabras sencillas. Si algo no está claro, escriba a privacy@musicjourney.app.
 
@@ -39,7 +39,8 @@ Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en
 - Vista infantil: un padre o una madre que gestiona el perfil de un niño puede abrir la aplicación como ese niño en su propio teléfono. En ese caso creamos una sesión independiente para el niño, vinculada a la sesión del padre o la madre. Lo que se hace en la vista infantil se guarda como datos del niño, y nuestro registro de seguridad anota que el padre o la madre abrió la vista infantil y cuándo. La vista infantil termina cuando el padre o la madre cierra la sesión o deja de ser un tutor gestor del niño.
 
 **Datos de aprendizaje**
-- Registros de práctica: fecha, hora, duración, instrumento, elementos de práctica y notas.
+- Registros de práctica: fecha, hora, duración, instrumento, elementos de práctica (con una nota en un elemento si la añade, por ejemplo cómo le fue) y notas.
+- Las rutinas que guarda: su nombre, instrumento, elementos y orden.
 - Grabaciones, fotos y archivos que adjunte.
 - Objetivos, deberes, comentarios, puntuaciones y clasificaciones dentro de una clase.
 - Clases, inscripciones, horarios y asistencia cuando aprende o enseña en una escuela y, si su escuela los utiliza, los registros de entrada en el edificio de la escuela, las reservas de salas, los instrumentos que se le prestan, sus paquetes de clases (clases usadas y restantes, recuperaciones, pausas) y los pagos que hizo en la escuela.
@@ -54,7 +55,7 @@ Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en
 - Solicitudes de planes gratuitos: el plan que pide, su mensaje opcional, nuestra decisión y los datos que miramos para decidir (desde cuándo tiene su cuenta, sus espacios, cifras de actividad como los días de práctica, solicitudes y planes anteriores, y señales de abuso como el mismo dispositivo usado por otra cuenta con un plan gratuito). Solo nuestro equipo las lee, para decidir.
 
 **Datos del dispositivo y de seguridad**
-- Sus dispositivos con la sesión iniciada: tipo de dispositivo, aplicación y versión, dirección IP, el país que deducimos de ella y cuándo se utilizó el dispositivo por última vez.
+- Sus dispositivos con la sesión iniciada: tipo de dispositivo, aplicación y versión, dirección IP, el país que deducimos de ella y cuándo se utilizó el dispositivo por última vez, y si permite las notificaciones de la aplicación en ese dispositivo (para saber qué dispositivos pueden recibir una notificación).
 - Varias cuentas en un dispositivo: puede iniciar sesión en hasta 5 cuentas en el mismo teléfono o tableta. Cada cuenta tiene su propia sesión y su propia lista de dispositivos con la sesión iniciada. Cerrar la sesión de una cuenta no cierra la de las demás.
 - Un registro de seguridad de eventos importantes, como los inicios de sesión, los códigos fallidos, los cambios en los métodos de inicio de sesión, las aprobaciones de los padres, la apertura de la vista infantil por un padre o una madre y la eliminación de la cuenta. Nunca guardamos sus códigos en este registro.
 - Informes de errores: cuando la aplicación, el panel o nuestro servidor se encuentran con un error, se envía un informe técnico a nuestro servicio de supervisión de errores (qué ha fallado, la aplicación o el panel y su versión, el tipo de dispositivo y el sistema operativo, y un número de usuario interno). Nunca contiene su nombre, dirección de correo electrónico, número de teléfono, mensajes, notas ni grabaciones, y nunca grabamos su pantalla.
@@ -66,9 +67,13 @@ Si más adelante Music Journey pasa a una empresa, esa empresa se convertirá en
 **Comunicación**
 - Los correos electrónicos y los mensajes del formulario de contacto de nuestro sitio web que nos envía (su nombre, dirección de correo electrónico, tema y mensaje), y nuestras respuestas.
 - Las denuncias que envía sobre contenidos o usuarios.
+- Las notificaciones que le enviamos en la aplicación y a sus dispositivos, y si las ha leído. Esto incluye un mensaje personal que nuestro equipo puede enviarle (por ejemplo sobre soporte o su cuenta); también se guarda en el registro de acciones de nuestro equipo.
 
 **Información comercial pública**
 - Para completar nuestro mapa, recopilamos información pública sobre escuelas de música, como el nombre, la dirección, el número de teléfono, el sitio web y fotos, de fuentes públicas como sitios web, mapas y directorios de empresas. Si una escuela la dirige una sola persona, esto puede incluir su nombre. Consulte la sección 6.
+
+**Datos de muestra para la revisión de las tiendas de aplicaciones**
+- Para que Apple y Google puedan revisar nuestras aplicaciones antes de publicarlas, nuestro equipo crea cuentas de prueba con personas, niños, prácticas y escuelas de muestra inventados. Estos datos de muestra no son de personas reales, se quedan dentro de Music Journey, están marcados como datos de muestra, nunca aparecen en el mapa, en las búsquedas, en las clasificaciones ni en nuestras estadísticas, y se eliminan cuando se elimina la cuenta de prueba.
 
 ## 4. Por qué utilizamos sus datos y nuestra base jurídica
 
@@ -110,7 +115,7 @@ No tomamos decisiones sobre usted basadas únicamente en un tratamiento automati
 | Twilio | Envío de códigos por SMS para verificar números de teléfono | Estados Unidos |
 | Google (inicio de sesión, Firebase Cloud Messaging) | Iniciar sesión con Google, notificaciones push | Estados Unidos y UE |
 | Apple (Iniciar sesión con Apple, notificaciones push) | Iniciar sesión con Apple, notificaciones push | Estados Unidos y UE |
-| Mapbox | Mostrar mapas | Estados Unidos |
+| Mapbox | Mostrar mapas y encontrar el punto en el mapa de la dirección de una escuela para su ficha (solo direcciones de escuelas, nunca tu ubicación) | Estados Unidos |
 | Apple App Store y Google Play | Venta y gestión de las suscripciones Premium en la aplicación, pagos y reembolsos | Estados Unidos y UE |
 | Paddle (Paddle.com Market Ltd) | Venta de Premium y de planes para escuelas en nuestro sitio web como nuestro revendedor y Merchant of Record: pago, impuestos, facturas y reembolsos | Reino Unido, y donde estén sus socios de pago |
 
@@ -160,6 +165,7 @@ Nuestro mapa muestra escuelas de música, incluidas escuelas que todavía no uti
 | Registros de Premium gratis finalizado | 1 año |
 | Solicitudes de planes gratuitos y nuestras decisiones, y planes que dimos a petición | 2 años después de la decisión o del fin del plan |
 | Reseñas de escuelas | Mientras usted las mantenga. Se ocultan al momento cuando borra su cuenta y se eliminan después de 30 días |
+| Notificaciones en la aplicación | 90 días |
 | Denuncias sobre contenido | 1 año después de que nuestro equipo las gestionó. El email de quien denunció sin cuenta: 30 días después |
 | Copias de seguridad | Hasta que se sustituyan, como máximo 30 días |
 

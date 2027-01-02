@@ -400,7 +400,7 @@ const nl: Messages = {
           {
             id: 'spaces',
             q: 'Wat zijn ruimtes?',
-            a: 'Eén account, meerdere ruimtes: Leren voor leerlingen, Gezin voor ouders, Lesgeven voor docenten en School voor schoolmedewerkers. Voeg op elk moment een ruimte toe in Instellingen; je naam en foto zijn in elke ruimte hetzelfde. Gezin, Lesgeven en School zijn alleen voor volwassenen.',
+            a: 'Eén account, meerdere ruimtes: Leren voor leerlingen, Gezin voor ouders, Lesgeven voor docenten en School voor schoolmedewerkers. Elke ruimte begint met Start en eindigt met Jij, waar je account, je ruimtes en Instellingen staan. Wissel van ruimte met je foto bovenaan Start of door Jij ingedrukt te houden, en voeg daar op elk moment een ruimte toe. Je naam en foto zijn in elke ruimte hetzelfde. Gezin, Lesgeven en School zijn alleen voor volwassenen.',
           },
           {
             id: 'languages',
@@ -411,6 +411,11 @@ const nl: Messages = {
             id: 'share-device',
             q: 'Kan mijn gezin één telefoon of tablet delen?',
             a: 'Ja. Er kunnen tot 5 accounts op hetzelfde apparaat ingelogd zijn, elk met eigen gegevens. Jonge kinderen zonder eigen login gebruiken de kinderweergave op de telefoon van een ouder.',
+          },
+          {
+            id: 'notifications',
+            q: 'Welke meldingen krijg ik?',
+            a: 'De app vraagt het voordat hij meldingen stuurt, op elk apparaat. Kies welke je krijgt in Jij, Instellingen, Meldingen. Apparaten in Instellingen toont elk ingelogd apparaat en of het meldingen toestaat. Alles staat ook onder de bel op Start.',
           },
         ],
       },
@@ -438,6 +443,21 @@ const nl: Messages = {
             id: 'metronome',
             q: 'Is er een metronoom?',
             a: 'Ja. Een mechanische metronoom die je kunt aanraken, met samplenauwkeurig geluid. De oefenknop op elk scherm opent hem, en een oefenbalk blijft zichtbaar zolang hij loopt. Het is ook een losse gratis app.',
+          },
+          {
+            id: 'start-practice',
+            q: 'Hoe begin ik met oefenen?',
+            a: 'Op Start zet Begin met oefenen op de oefenkaart de timer meteen aan. Tik op de kaart zelf om eerst je plan te zien, verander of herschik de onderdelen en druk dan op Start. Tik tijdens het oefenen op een ander onderdeel om ernaar te wisselen: het vorige gaat één plek omlaag, en liep het korter dan een minuut, dan gaat de tijd mee. Gedaan, Nu overslaan en elke wijziging kun je ongedaan maken.',
+          },
+          {
+            id: 'routines',
+            q: 'Wat is een routine?',
+            a: 'Je eigen opgeslagen lijst met dingen om te oefenen, bijvoorbeeld "Toonladders, Hanon 21, Menuet van Bach", met minuten en tempo als je wilt. Maak er een onder Routines in het tabblad Oefenen; een naam is genoeg om op te slaan. Sleep routines in de volgorde die je wilt: als je docent geen huiswerk heeft gegeven, stelt Start de eerste routine voor je instrument voor.',
+          },
+          {
+            id: 'progress-charts',
+            q: 'Wat laten de grafieken in Voortgang zien?',
+            a: 'Hoe lang je elke dag hebt geoefend (elke maand in de weergave Jaar), met minuten op de as; tik op een kolom voor de precieze tijd. Een stippellijn toont je dagdoel als je routine minuten heeft. De kalender toont op welke dagen je hebt geoefend: hoe sterker de kleur van een dag, hoe meer minuten, zoals de legenda uitlegt. Tik op een dag voor de sessies.',
           },
           {
             id: 'invite-teacher',
@@ -604,7 +624,7 @@ const nl: Messages = {
           {
             id: 'delete-account',
             q: 'Hoe verwijder ik mijn account?',
-            a: 'Instellingen, Account, Account verwijderen. Zonder de app mail je naar privacy@musicjourney.app vanaf het adres van je account. Je kunt 30 dagen van gedachten veranderen; daarna worden je persoonsgegevens verwijderd.',
+            a: 'Jij, Instellingen, Account verwijderen. Zonder de app mail je naar privacy@musicjourney.app vanaf het adres van je account. Je kunt 30 dagen van gedachten veranderen; daarna worden je persoonsgegevens verwijderd.',
           },
           {
             id: 'report',
@@ -835,10 +855,10 @@ const nl: Messages = {
 
   emailSettings: {
     title: 'E-mailinstellingen',
-    intro: 'Voor {email}. Dezelfde schakelaars staan in de app onder Instellingen, Meldingen. E-mail staat voor elk soort uit tot je hem aanzet.',
+    intro: 'Voor {email}. Dezelfde schakelaars staan in de app onder Jij, Instellingen, Meldingen. E-mail staat voor elk soort uit tot je hem aanzet.',
     loading: 'Je instellingen laden...',
     invalidTitle: 'Deze link werkt niet meer',
-    invalidText: 'E-maillinks werken 60 dagen. Open onze nieuwste e-mail, of wijzig je e-mails in de app onder Instellingen, Meldingen.',
+    invalidText: 'E-maillinks werken 60 dagen. Open onze nieuwste e-mail, of wijzig je e-mails in de app onder Jij, Instellingen, Meldingen.',
     offDone: 'Klaar. Je krijgt geen e-mails meer over "{type}".',
     onlyThis: 'Deze link wijzigt alleen "{type}". Gebruik voor de andere de link "E-mailinstellingen" onderaan elke e-mail van ons.',
     offAll: 'Alle e-mails uitzetten',

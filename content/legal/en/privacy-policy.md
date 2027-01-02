@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 1 January 2027
+Last updated: 2 January 2027
 
 This policy explains which personal data Music Journey collects, why, how long we keep it and what your rights are. We wrote it in simple words. If something is not clear, write to privacy@musicjourney.app.
 
@@ -39,7 +39,8 @@ If Music Journey moves to a company later, that company will become the controll
 - Child view: a parent who manages a child's profile can open the app as that child on the parent's own phone. We then create a separate session for the child, linked to the parent's session. What is done in the child view is saved as the child's data, and our security log records that the parent opened the child view and when. The child view ends when the parent signs out or is no longer a managing guardian of the child.
 
 **Learning data**
-- Practice logs: date, time, duration, instrument, practice items and notes.
+- Practice logs: date, time, duration, instrument, practice items (with a note on an item if you add one, for example how it went) and notes.
+- Routines you save: their name, instrument, items and order.
 - Recordings, photos and files you attach.
 - Goals, homework, feedback, scores and rankings within a class.
 - Lessons, enrollments, schedules and attendance when you learn or teach at a school, and, if your school uses them, check-ins at the school building, room bookings, instruments lent to you, your lesson packages (lessons used and left, make-ups, pauses) and payments you made at the school.
@@ -54,7 +55,7 @@ If Music Journey moves to a company later, that company will become the controll
 - Free plan requests: the plan you ask for, your optional message, our decision, and the facts we look at to decide (how long you have had your account, your spaces, activity counts such as practice days, earlier requests and plans, and signs of abuse such as the same device used by another account with a free plan). Only our team reads them, to decide.
 
 **Device and security data**
-- Your signed-in devices: device type, app and version, IP address, the country we derive from it, and when the device was last used.
+- Your signed-in devices: device type, app and version, IP address, the country we derive from it, and when the device was last used, and whether you allow notifications from the app on that device (so we know which devices can receive a notification).
 - Several accounts on one device: you can sign in to up to 5 accounts on the same phone or tablet. Each account has its own session and its own list of signed-in devices. Signing out of one account does not sign out the others.
 - A security log of important events, such as sign-ins, failed codes, changes to sign-in methods, approvals by parents, a parent opening the child view, and account deletion. We never store your codes in this log.
 - Error reports: when the app, the dashboard or our server runs into an error, a technical report is sent to our error monitoring service (what went wrong, the app or dashboard and its version, device type and operating system, and an internal user number). It never contains your name, email address, phone number, messages, notes or recordings, and we never record your screen.
@@ -66,9 +67,13 @@ If Music Journey moves to a company later, that company will become the controll
 **Communication**
 - Emails and messages from the contact form on our website that you send us (your name, email address, topic and message), and our replies.
 - Reports you send about content or users.
+- Notifications we send you in the app and to your devices, and whether you read them. This includes a personal message our team may send you (for example about support or your account); it is also kept in our team's log of actions.
 
 **Public business information**
 - To fill our map, we collect public information about music schools, such as name, address, phone number, website and photos, from public sources such as websites, maps and business directories. If a school is run by a single person, this can include their name. See section 6.
+
+**Sample data for app store review**
+- So that Apple and Google can check our apps before they publish them, our team makes test accounts with made-up sample people, children, practice and schools. This sample data is not about real people, stays inside Music Journey, is marked as sample data, never appears on the map, in search, in rankings or in our statistics, and is deleted when the test account is removed.
 
 ## 4. Why we use your data, and our legal basis
 
@@ -110,7 +115,7 @@ We do not make decisions about you that are based only on automated processing a
 | Twilio | Sending SMS codes to check phone numbers | United States |
 | Google (sign-in, Firebase Cloud Messaging) | Sign in with Google, push notifications | United States and EU |
 | Apple (Sign in with Apple, push notifications) | Sign in with Apple, push notifications | United States and EU |
-| Mapbox | Showing maps | United States |
+| Mapbox | Showing maps, and finding the map point of a school's address for its listing (only school addresses, never your location) | United States |
 | Apple App Store and Google Play | Selling and managing Premium subscriptions in the app, payments and refunds | United States and EU |
 | Paddle (Paddle.com Market Ltd) | Selling Premium and plans for schools on our website as our reseller and Merchant of Record: checkout, payments, taxes, invoices and refunds | United Kingdom, and where its payment partners are |
 
@@ -160,6 +165,7 @@ Our map shows music schools, including schools that do not use Music Journey yet
 | Ended free Premium records | 1 year |
 | Free plan requests and our decisions, and plans we gave on request | 2 years after the decision or after the plan ended |
 | Reviews of schools | As long as you keep them. Hidden at once when you delete your account, removed after 30 days |
+| Notifications in the app | 90 days |
 | Reports about content | 1 year after our team handled them. The email of someone who reported without an account: 30 days after |
 | Backups | Until they are replaced, at most 30 days |
 
